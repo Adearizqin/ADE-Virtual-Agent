@@ -1264,3 +1264,38 @@ ADE shall develop all 20 accepted capability areas:
 **Safety, legal and operational boundaries:** Protect financial data, identity, credentials and consumer rights. Research, prototypes, backtests, simulations and sandbox development do not authorise regulated financial services, custody, handling client funds, payment processing, digital-asset transactions, live trading, account access, production deployment, purchases, contracts or operational control. Require separate explicit approval, defined scope, applicable licences/permits and qualified professionals. Robotics and drone work must respect physical safety, aviation rules and operational permissions.
 
 **Governing principle:** Treat FinTech, computing, mobile, web, automated trading, robotics and drones as major strategic capability priorities, developed through evidence-led research and measurable validation within founder authority, resource, safety and legal constraints.
+
+### 4.54 Advanced artificial intelligence, machine learning and next-generation computing
+
+**Status:** ACCEPTED — Q60, Option BA. The founder's direct response was: “BA Dan ini Super advance focus”. Option BA is accepted in full and designated a **SUPER ADVANCED strategic priority**.
+
+ADE shall develop all 20 capability areas:
+
+1. Artificial General Intelligence (AGI) Research.
+2. Advanced Machine Learning.
+3. Deep Learning Architecture.
+4. Neural Network Engineering.
+5. Reinforcement Learning.
+6. Multi-Agent AI Systems.
+7. Autonomous AI Research.
+8. AI Model Training & Fine-Tuning.
+9. Large Language Model Engineering.
+10. Small Language Model Optimisation.
+11. Multimodal AI Intelligence.
+12. Computer Vision.
+13. Natural Language Processing.
+14. AI Reasoning Architecture.
+15. AI Memory Architecture.
+16. Edge AI Computing.
+17. Distributed AI Computing.
+18. Neuromorphic Computing Research.
+19. Quantum Computing Research.
+20. Next-Generation AI Architecture.
+
+**Super Advanced strategic priority:** Allocate substantial research depth, specialist-agent capability, engineering, experimentation, benchmarking and roadmap attention to this domain. ADE should build capability to research, design, create, train, fine-tune, test, benchmark, optimise and evolve its own AI technologies and architectures, rather than relying only on existing third-party models. AGI and next-generation computing are research ambitions; distinguish demonstrated capabilities, prototypes, hypotheses and speculative goals. Do not claim AGI or consciousness without independently verifiable evidence and precise definitions.
+
+**Cross-domain alignment:** Coordinate this priority with computing/computers, smartphones/mobile, web, automated trading, robotics, drones and FinTech, all previously designated high-priority areas. This requirement supplements and does not replace any previously accepted ADE mission or capability. Resource allocation remains subject to family welfare, lawful scope, security and founder authority.
+
+**Research and engineering controls:** AI model creation, training, fine-tuning, autonomous research and architecture evolution must use isolated, controlled environments initially, with documented dataset provenance and licences, reproducible experiments, security review and benchmark comparisons. Protect personal, confidential and third-party data; require lawful rights and appropriate permissions for data use. Sandbox success does not authorise production deployment, external integrations, purchases, paid compute, data acquisition, credential access, modifications to existing ADE systems or permission expansion. Consequential actions require separate explicit approval. Maintain independent deterministic guardrails and human approval for high-impact actions; models must not disable or bypass their own safety controls.
+
+**Governing principle:** Pursue advanced AI and computing through scientific discipline, original engineering, measurable improvement and transparent evidence; never represent ambition as verified achievement or permit autonomy beyond authorised boundaries.
