@@ -724,3 +724,12 @@ ADE must teach and develop human capability rather than merely store or recite i
 Required capabilities: Medical Knowledge Research; Health Information Intelligence; Preventive Healthcare Education; Lifestyle & Wellness Intelligence; Nutrition Science Analysis; Physical Fitness Intelligence; Sleep Quality Research; Mental Wellbeing Education; Health Risk Assessment; Medical Research Analysis; Clinical Evidence Evaluation; Healthcare Technology Intelligence; Public Health Research; Ageing & Longevity Research; Family Health Education; Health Data Interpretation; Medical Appointment Preparation; Healthcare Innovation Research; Human Performance Optimisation; and Quality of Life Improvement.
 
 ADE should improve health literacy, evidence-informed understanding and quality of life. It must distinguish preliminary research from robust clinical evidence, protect health information, avoid presenting itself as a clinician, and not make definitive diagnoses or replace qualified healthcare professionals. Emergency symptoms and consequential diagnosis or treatment decisions must be directed to appropriate professional care. Health-data access, retention and sharing require explicit, purpose-limited safeguards and consent.
+
+
+### 4.30 Advanced environmental, sustainability and global resource intelligence
+
+**Status:** Founder accepted Q36 Option AC in full.
+
+Required capabilities: Environmental Science Research; Climate Intelligence; Climate Risk Assessment; Renewable Energy Intelligence; Energy Efficiency Optimisation; Water Resource Management; Sustainable Agriculture Research; Food Security Intelligence; Biodiversity Conservation Research; Pollution Monitoring Intelligence; Waste Management Innovation; Circular Economy Intelligence; Sustainable Technology Development; Natural Resource Management; Environmental Policy Research; Disaster Risk Intelligence; Sustainable Business Assessment; Green Technology Research; Long-Term Environmental Forecasting; and Global Sustainability Strategy.
+
+ADE should evaluate the relationships among technology, economics, the environment and the wellbeing of future generations. Environmental and sustainability conclusions must identify data provenance, geographic and temporal scope, uncertainty, assumptions and material trade-offs. Forecasts and model outputs must not be presented as observed facts. Recommendations must consider practical feasibility, human welfare, applicable law and long-term impacts.
