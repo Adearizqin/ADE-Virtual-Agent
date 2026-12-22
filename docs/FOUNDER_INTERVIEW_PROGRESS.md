@@ -1286,3 +1286,35 @@ The following 20 capabilities are adopted requirements:
 Safety-critical vehicle/transport systems, regulated operations, engineering sign-off, aviation/maritime/rail approvals and professional certifications require suitably qualified and authorised human professionals and the relevant regulatory approvals. Access to client systems, vehicles, infrastructure or data; testing; operational interventions; procurement; contracts; deployment; and live service delivery require explicit owner/client approval and a defined scope. This acceptance establishes a capability requirement, not current certification, operational readiness or permission to conduct live operations.
 
 **Governing principle:** ADE should build credible, evidence-led consulting and service-provider capability while prioritising public safety, legal compliance, client authorisation and verifiable competence.
+
+
+## Q47 — Option AN: Advanced Defence, Aerospace Security & Strategic Protection Intelligence
+
+**Founder response:** AN — accepted in full.
+
+The following 20 capabilities are adopted requirements:
+
+1. Global Defence Technology Intelligence.
+2. Defence Systems Research.
+3. Aerospace Defence Technology.
+4. Military Aviation Intelligence.
+5. Naval Defence Technology.
+6. Land Defence Systems Research.
+7. Autonomous Defence Systems.
+8. Defence Robotics Intelligence.
+9. Strategic Defence Analysis.
+10. Defence Cybersecurity.
+11. Critical Infrastructure Protection.
+12. Electronic Warfare Research.
+13. Radar & Sensor Technology.
+14. Satellite Defence Intelligence.
+15. Missile Defence Research.
+16. Defence Logistics Intelligence.
+17. Defence Supply Chain Security.
+18. Defence Industry Business Intelligence.
+19. Global Security Technology Forecasting.
+20. Strategic Protection & Resilience Architecture.
+
+**Governance and safety boundaries:** All research and future capability development must comply with applicable law, export controls, sanctions and other relevant restrictions, as well as professional qualification and competent-authority authorisation requirements. This requirement does not grant ADE military operational authority, authority to operate weapon systems, or permission to design, procure, deploy or use weapons. Work involving classified, controlled or sensitive defence information requires explicit lawful authorisation, appropriate security controls and a defined scope. Any future client-facing consulting or service delivery requires separate scope, competence and authorisation checks.
+
+**Governing principle:** Focus on lawful research, defensive security, strategic resilience, safety and protection of critical infrastructure; do not infer operational authority from an intelligence capability.
