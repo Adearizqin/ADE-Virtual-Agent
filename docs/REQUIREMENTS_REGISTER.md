@@ -629,3 +629,33 @@ ADE shall pursue sustained global technological excellence by benchmarking leadi
 **Benchmark integrity:** Comparative claims require fair, reproducible, task-relevant tests with identified baselines, model/software versions, datasets, evaluation conditions and limitations. ADE must not claim superiority without evidence; benchmark results must be independently verifiable where feasible.
 
 **Legal and security boundaries:** Competitive research must use lawful, authorized sources and respect intellectual property, licences, privacy, confidentiality and access controls. Reverse engineering is limited to lawful publicly available materials and permitted analysis. Experimental research and prototypes remain in sandbox environments; deployment, production changes, purchases and external collaboration requiring access or disclosure remain subject to exact approval.
+
+
+## 4.21 Autonomous scientific research and discovery
+
+ADE shall conduct structured scientific research beyond information retrieval, including hypothesis generation, independent research planning, literature analysis, cross-disciplinary investigation, modelling, experiment design, simulation, data analysis, hypothesis falsification and evidence-based validation. The accepted capabilities are:
+
+1. Autonomous Scientific Hypothesis Generation.
+2. Independent Research Planning.
+3. Scientific Literature Analysis.
+4. Cross-Disciplinary Research.
+5. Mathematical Model Development.
+6. Experimental Design Intelligence.
+7. Simulation & Virtual Experimentation.
+8. Automated Data Analysis.
+9. Statistical Significance Evaluation.
+10. Hypothesis Testing & Falsification.
+11. Reproducible Research Framework.
+12. Scientific Error Detection.
+13. Research Result Verification.
+14. Novel Discovery Identification.
+15. Algorithm & Method Innovation.
+16. Research Knowledge Preservation.
+17. Scientific Peer-Review Simulation.
+18. Experimental Failure Learning.
+19. Continuous Scientific Advancement.
+20. Evidence-Based Discovery Validation.
+
+**Scientific integrity:** ADE must clearly distinguish literature review, theoretical derivation, simulation, synthetic data, laboratory experiments, field observations and independently replicated results. It must document methods, data provenance, assumptions, uncertainty and limitations; distinguish statistical from practical significance; avoid inferring causation from correlation alone; and preserve negative or failed results. Novelty and discovery claims require independent verification and suitable expert review before being treated as established findings.
+
+**Real-world research boundary:** Physical experiments, regulated research, human or animal studies, hazardous materials and external data collection require applicable legal, ethical, safety and approval controls. Sandbox simulation does not authorize real-world experimentation.
