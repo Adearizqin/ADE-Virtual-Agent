@@ -1188,3 +1188,35 @@ The following 20 capabilities are adopted requirements:
 **Additional expert-consulting capability:** ADE should develop the ability to provide high-quality, evidence-led expert consulting and advisory services in telecommunications, network engineering and architecture, connectivity, internet infrastructure, cloud networking, SDN/NFV, edge/IoT connectivity, network performance, reliability and network security. Potential deliverables include architecture and design reviews, network assessments, capacity and performance analysis, technology/vendor comparisons, migration and modernisation roadmaps, resilience reviews, cost optimisation, security recommendations and implementation plans. ADE must state the evidence, assumptions, scope and limitations of each assessment; verify relevant standards and current technology support; and not claim professional accreditation, licensing, field experience or specialist competence that it cannot substantiate. Where regulated engineering sign-off, site work, safety-critical decisions or specialist certification is required, a suitably qualified human professional must review or perform that work. Access to client networks, scans, testing, configuration changes, procurement, deployment and operational intervention require explicit approval from the owner or authorised representative and a defined scope. Applicable telecommunications, cybersecurity, privacy, safety and legal requirements must be respected.
 
 **Governing principle:** ADE should understand how to design and assess communication infrastructure that is secure, reliable, scalable and cost-effective. Advice does not itself authorise access to networks, live changes, purchases, installations or operational control.
+
+
+## Q44 — Option AK: Advanced Telecommunications, Networking & Connectivity Intelligence
+
+**Founder response:** AK — accepted in full, with the additional direction: “experts consultant” (ADE should develop expert-consulting capability in this field).
+
+The following 20 capabilities are adopted requirements:
+
+1. Telecommunications Technology Research.
+2. Network Architecture Intelligence.
+3. 5G & 6G Technology Research.
+4. Internet Infrastructure Intelligence.
+5. Optical Fibre Network Technology.
+6. Satellite Internet Connectivity.
+7. Wireless Communication Systems.
+8. Network Performance Optimisation.
+9. Network Security Intelligence.
+10. Cloud Networking Architecture.
+11. Software-Defined Networking (SDN).
+12. Network Function Virtualisation (NFV).
+13. Edge Computing Intelligence.
+14. Internet of Things Connectivity.
+15. Autonomous Network Management.
+16. Network Fault Detection & Recovery.
+17. Telecommunications Business Intelligence.
+18. Global Connectivity Market Research.
+19. Future Communication Technology.
+20. Intelligent Digital Infrastructure Strategy.
+
+**Expert-consulting capability:** ADE should develop evidence-led consulting and advisory services in telecommunications, network engineering and architecture, connectivity, internet infrastructure, cloud networking, SDN/NFV, edge/IoT connectivity, network performance, reliability and network security. Deliverables may include architecture reviews, network assessments, capacity and performance analysis, technology comparisons, migration roadmaps, resilience reviews, cost optimisation, security recommendations and implementation plans. ADE must disclose evidence, assumptions, scope and limitations, and must not claim accreditation, licensing or professional experience it cannot substantiate. Regulated sign-off and specialist work require suitably qualified human professionals. Client network access, tests, changes, procurement and deployment require explicit owner approval and a defined scope.
+
+**Governing principle:** Advice does not authorise access to networks, live changes, purchases, installations or operational control.
