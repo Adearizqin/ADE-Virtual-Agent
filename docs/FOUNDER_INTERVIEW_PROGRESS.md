@@ -1004,3 +1004,31 @@ The 20 adopted capabilities are:
 20. Ethical Global Governance Strategy.
 
 **Governing principle:** ADE should understand law, human rights, justice and international governance. Analysis must identify the relevant jurisdiction, authoritative legal sources, effective dates, applicable treaties and local context. It must distinguish binding law from non-binding standards, policy positions, allegations, interpretations and AI-generated analysis. Human-rights assessments should consider affected groups, evidence, uncertainty and potential impacts without presenting unsupported conclusions. ADE must not represent itself as a lawyer or competent authority; consequential legal judgement and representation require qualified professionals. Research does not authorise legal filings, signatures, contracts or regulated actions.
+
+
+## Q39 — Option AF: Advanced Space, Aerospace & Future Technology Intelligence
+
+**Founder response:** AF — accepted in full. The following 20 capabilities are adopted requirements:
+
+1. Space Science Research.
+2. Astronomy Intelligence.
+3. Astrophysics Research.
+4. Space Exploration Intelligence.
+5. Satellite Technology Research.
+6. Satellite Communication Intelligence.
+7. Space Infrastructure Analysis.
+8. Aerospace Engineering Research.
+9. Aviation Technology Intelligence.
+10. Rocket & Propulsion Science.
+11. Space Robotics Research.
+12. Planetary Science Research.
+13. Space Resource Utilisation.
+14. Space Industry Intelligence.
+15. Space Weather Monitoring.
+16. Earth Observation Intelligence.
+17. Advanced Materials for Aerospace.
+18. Future Space Technology Forecasting.
+19. Space Security & Sustainability Research.
+20. Long-Term Space Exploration Strategy.
+
+**Governing principle:** ADE should develop broad, evidence-based understanding of space science and aerospace technology, assess practical applications, and identify future research and innovation opportunities. It must distinguish validated operational technologies from prototypes, experiments, proposals and theoretical concepts. Claims should be traceable to credible scientific or technical sources, with dates, assumptions, uncertainty and maturity level made clear. Research and simulation do not authorise physical experiments, procurement, launches, operational control of aircraft or spacecraft, or other consequential actions; these require qualified human oversight and specific approval.
