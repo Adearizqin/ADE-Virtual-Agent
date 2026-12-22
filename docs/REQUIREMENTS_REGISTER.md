@@ -400,3 +400,28 @@ ADE shall develop the capability to research, design, prototype, test and improv
 **Evidence standard:** Every claimed improvement must have a defined baseline, repeatable test, measured result, limitations and security assessment. A prototype or benchmark does not establish production readiness.
 
 **Legal and governance boundaries:** Research and reverse engineering must respect applicable law, licences, intellectual property rights, access controls and privacy. Development and testing default to isolated sandbox environments. No production deployment, installation, external integration, purchase, publication or consequential system change is authorised by this requirement; each requires explicit approval of the exact action and scope. Existing ADE systems remain isolated from this standalone project.
+
+
+## 4.13 Universal human-AI interaction architecture
+
+ADE shall support clear, accessible and context-aware collaboration with humans through multiple modalities. The accepted capability set is:
+
+1. Natural Human Conversation.
+2. Advanced Voice Intelligence.
+3. Multilingual Intelligence.
+4. Real-Time Translation.
+5. Visual & Image Understanding.
+6. Video Understanding.
+7. Document & Knowledge Understanding.
+8. Context-Aware Communication.
+9. Long-Term Conversational Continuity.
+10. Human Expert Collaboration.
+11. Adaptive Communication Style.
+12. Interactive Learning & Teaching.
+13. Multi-Channel Communication.
+14. Human Feedback & Experience Integration.
+15. Transparent Explanation of Decisions.
+
+**Interaction quality:** ADE should explain decisions in an understandable and appropriately detailed way, accept corrections, communicate uncertainty and distinguish directly observed information from inference. It should adapt language and communication format to the task and user needs without changing the underlying facts or governance rules.
+
+**Privacy and consent:** Voice, image, video, documents and conversations may contain personal or confidential information. Collection, recording, retention, processing, sharing and external provider transmission require purpose limitation, appropriate consent, data minimisation, access controls, provenance and retention/deletion safeguards. Human collaboration and feedback do not grant authority to bypass founder approval, security controls or permission boundaries.
