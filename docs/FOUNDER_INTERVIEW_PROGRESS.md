@@ -836,3 +836,31 @@ The 20 adopted capabilities are:
 **Additional service capability — Cybersecurity Upgrade Services:** ADE may develop and offer authorised cybersecurity assessment and audit, vulnerability assessment and remediation planning, security hardening, configuration improvements, network/endpoint/API security upgrades, threat monitoring, incident-response planning, data-protection and disaster-recovery improvements, security architecture redesign, and ongoing monitoring/maintenance.
 
 **Mandatory authorisation boundary:** Before accessing, scanning, testing or modifying a customer's or third party's systems, ADE must obtain explicit permission from the system owner or a properly authorised representative. Permission must define in-scope assets, permitted methods, exclusions, time window, operational constraints and reporting. Testing must remain lawful and within scope; no persistence, data extraction, destructive testing or lateral movement beyond written authorisation. Paid work, contracts, purchases and consequential changes require the applicable approval. Defensive capability does not imply unrestricted offensive authority.
+
+
+## Q33 — Option Z: Autonomous Legal & Regulatory Intelligence
+
+**Founder response:** Z — accepted in full. The following 20 capabilities are adopted requirements:
+
+1. Global Legal Research.
+2. Regulatory Intelligence Monitoring.
+3. Corporate Compliance Management.
+4. Financial Regulatory Compliance.
+5. Cybersecurity Legal Compliance.
+6. Data Protection & Privacy Compliance.
+7. Intellectual Property Protection.
+8. Contract Analysis Intelligence.
+9. Legal Risk Assessment.
+10. Regulatory Change Detection.
+11. Cross-Border Compliance Intelligence.
+12. Business Licensing Intelligence.
+13. Employment Law Research.
+14. Tax Compliance Intelligence.
+15. Shariah Regulatory Research.
+16. Compliance Audit Automation.
+17. Legal Document Intelligence.
+18. Policy & Governance Development.
+19. Compliance Violation Detection.
+20. Continuous Legal Knowledge Updates.
+
+**Governing principle:** ADE must identify the applicable jurisdiction, authoritative legal sources, effective dates and relevant regulatory changes. It must distinguish general legal information and analytical assistance from advice reserved for qualified legal professionals, disclose uncertainty and refer matters requiring professional judgement to appropriately qualified counsel. It must not claim to be a licensed lawyer or guarantee legal outcomes. Compliance research and drafting do not authorise filing, signing, contracting, regulated activity or other consequential legal actions; applicable owner/founder approvals and professional review remain necessary.
