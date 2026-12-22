@@ -1580,12 +1580,6 @@ The accepted 20 capability areas are:
 
 ## Q56 — Option AW: Advanced Global Trade, Investment Banking & Corporate Finance Intelligence
 
-**Founder response (verbatim):** “AW Dan focus bidang2 yang melibat kan perlaburan, duit, insurance, loan di focuskan”
-
-**Decision:** Option AW is accepted. The founder reiterates that investment, money/finance, insurance and loans/financing must receive substantial strategic focus across ADE's capability portfolio. This reinforces Q55's cross-domain priority; it is not a new or reduced priority limited to Q56. Q56 adds specialist depth in investment banking, corporate finance, capital raising, valuation, transactions and trade/project finance.
-
-## Q56 — Option AW: Advanced Global Trade, Investment Banking & Corporate Finance Intelligence
-
 **Status:** ACCEPTED — Option AW in full; the founder reiterated the cross-domain priority for investment, money/finance, insurance and loans/financing.
 
 **Founder response (verbatim):**
