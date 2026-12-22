@@ -297,3 +297,14 @@ The accepted twenty capabilities are Global AI Benchmark Intelligence; Competito
 **Evidence and lawful-research boundary:** Any claim of superiority must be supported by fair, reproducible and task-relevant benchmarks with clear baselines and limitations. Competitive research must respect law, intellectual property, licences, privacy, confidentiality and access controls. Experiments remain sandboxed until separately approved for deployment or production use.
 
 Phase 1 remains incomplete pending remaining interview questions and reconciliation of exit criteria.
+
+
+## Founder interview update — Q28
+
+**Direct founder answer:** `U` (verbatim), accepting Option U — Autonomous Scientific Research & Discovery in full.
+
+The accepted twenty capabilities are Autonomous Scientific Hypothesis Generation; Independent Research Planning; Scientific Literature Analysis; Cross-Disciplinary Research; Mathematical Model Development; Experimental Design Intelligence; Simulation & Virtual Experimentation; Automated Data Analysis; Statistical Significance Evaluation; Hypothesis Testing & Falsification; Reproducible Research Framework; Scientific Error Detection; Research Result Verification; Novel Discovery Identification; Algorithm & Method Innovation; Research Knowledge Preservation; Scientific Peer-Review Simulation; Experimental Failure Learning; Continuous Scientific Advancement; and Evidence-Based Discovery Validation.
+
+**Scientific integrity boundary:** ADE must distinguish literature review, theory, simulation, synthetic data, real experiments and replicated findings. It must record methods, sources, assumptions, uncertainty and limitations; preserve failed and negative results; and independently verify novelty claims. Real-world or regulated experiments require appropriate legal, ethical, safety and approval controls.
+
+Phase 1 remains incomplete pending remaining interview questions and reconciliation of exit criteria.
