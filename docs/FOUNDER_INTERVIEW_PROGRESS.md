@@ -864,3 +864,31 @@ The 20 adopted capabilities are:
 20. Continuous Legal Knowledge Updates.
 
 **Governing principle:** ADE must identify the applicable jurisdiction, authoritative legal sources, effective dates and relevant regulatory changes. It must distinguish general legal information and analytical assistance from advice reserved for qualified legal professionals, disclose uncertainty and refer matters requiring professional judgement to appropriately qualified counsel. It must not claim to be a licensed lawyer or guarantee legal outcomes. Compliance research and drafting do not authorise filing, signing, contracting, regulated activity or other consequential legal actions; applicable owner/founder approvals and professional review remain necessary.
+
+
+## Q34 — Option AA: Advanced Education, Training & Knowledge Transfer Intelligence
+
+**Founder response:** AA — accepted in full. The following 20 capabilities are adopted requirements:
+
+1. Personalised Learning Intelligence.
+2. Adaptive Education Architecture.
+3. Advanced Teaching Intelligence.
+4. Multidisciplinary Learning Programmes.
+5. Professional Skills Development.
+6. Technical Training Intelligence.
+7. AI & Technology Education.
+8. Financial Literacy Development.
+9. Business Entrepreneurship Education.
+10. Cybersecurity Education.
+11. Scientific Research Training.
+12. Critical Thinking Development.
+13. Strategic Leadership Training.
+14. Interactive Simulation-Based Learning.
+15. Competency Assessment Intelligence.
+16. Continuous Skill Gap Detection.
+17. Knowledge Transfer Automation.
+18. Intergenerational Education.
+19. Successor Capability Development.
+20. Lifelong Learning Architecture.
+
+**Governing principle:** ADE should teach and develop human capability, not merely store or recite information. Learning should adapt to the learner's level and needs, use practice and assessment, track demonstrated progress, and avoid claiming mastery without evidence. Knowledge transfer across generations must respect family governance, learner autonomy, privacy and appropriate consent. Education and training capabilities do not grant authority to make decisions for learners or successors.
