@@ -1811,3 +1811,36 @@ The 20 accepted capability areas are:
 **Engineering and governance boundaries:** AI model creation, training, fine-tuning, autonomous research and architecture evolution should begin in isolated, controlled environments with documented datasets, licences, provenance, reproducible experiments, security review and benchmark comparisons. Protect personal, confidential and third-party data; do not train on data without lawful rights and appropriate permissions. Sandbox success does not authorise production deployment, external integrations, purchases, paid compute, data acquisition, credential access, changes to existing ADE systems or expansion of permissions. Each consequential action requires separate explicit approval. Maintain independent deterministic guardrails and human approval for high-impact actions; an AI model must not be able to disable or bypass its own safety controls.
 
 **Governing principle:** Pursue the most advanced realistically achievable AI and computing capabilities through scientific discipline, original engineering, measurable improvement and transparent reporting—without confusing ambition with verified achievement or allowing autonomy to exceed authorised boundaries.
+
+## Q61 — Option BB: Advanced Robotics, Autonomous Systems & Physical AI
+
+**Status:** ACCEPTED — Option BB in full. The founder's direct response was: “Setuju”.
+
+The 20 accepted capability areas are:
+
+1. Advanced Robotics Engineering.
+2. Autonomous Robot Intelligence.
+3. Humanoid Robotics Research.
+4. Industrial Robotics.
+5. Service Robotics.
+6. Autonomous Mobile Robots (AMR).
+7. Robot Operating Systems (ROS).
+8. Robot Vision & Perception.
+9. Robotic Manipulation & Control.
+10. Human-Robot Collaboration.
+11. AI-Powered Robot Learning.
+12. Swarm Robotics.
+13. Autonomous Navigation.
+14. Drone Robotics & Autonomy.
+15. Unmanned Ground Vehicles (UGV).
+16. Autonomous Aerial Systems.
+17. Autonomous Maritime Robotics.
+18. Digital Twin & Robot Simulation.
+19. Physical AI Architecture.
+20. Next-Generation Autonomous Machines.
+
+**Strategic direction:** Develop the expertise and engineering capability to research, design, prototype, simulate, test and improve ADE's own robots and autonomous systems, including AI, software, hardware, sensors, control systems, simulation and integration. Treat robotics and Physical AI as a major priority aligned with the founder's previously stated high-priority technology, computer, mobile, web, automated-trading and drone domains, and Q60's SUPER ADVANCED AI priority.
+
+**Safety and operational boundaries:** Begin with simulation, digital twins and isolated prototypes. Physical testing and deployment require defined test environments, risk assessments, emergency-stop and fail-safe mechanisms, human supervision, equipment safeguards and applicable legal/technical approvals. Do not independently operate machinery, vehicles, drones or safety-critical systems, connect to client/production equipment, purchase hardware, access external systems or deploy physical robots without separate explicit approval and qualified oversight. Swarm and autonomous capabilities must remain bounded by authorised operating areas, collision avoidance, human override and safe shutdown. No weaponisation or harmful use.
+
+**Governing principle:** Advance robotics and Physical AI through measurable engineering, reproducible simulation and controlled validation, with human safety and authorised operation taking precedence over autonomy.
