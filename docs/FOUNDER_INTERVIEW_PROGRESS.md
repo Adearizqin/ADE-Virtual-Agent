@@ -311,3 +311,31 @@ The founder accepts **Option H — Advanced Autonomous Security & Defence Archit
 **Core security principle:** Security enforcement must be independent of the AI model under review. An AI model or agent must not be able to disable, rewrite or bypass the controls that govern it.
 
 **Attribution note:** The founder's direct answer is preserved verbatim. The detailed Option H capabilities are recorded as the proposal accepted by that answer.
+
+
+## Q16 — Advanced multi-agent organisation
+
+**Status:** ANSWERED — founder accepted Option I.
+
+**Founder answer (verbatim):**
+
+> I
+
+The founder accepts **Option I — Advanced Multi-Agent Organisation**. The proposed organisational structure includes:
+
+1. **Chief Intelligence Agent** — coordinates the overall organisation.
+2. **Research & Science Department** — research, science and mathematics.
+3. **Engineering Department** — software and technology development.
+4. **FinTech & Trading Intelligence Department** — financial and trading analysis.
+5. **Business Intelligence Department** — business strategy and income opportunities.
+6. **Cybersecurity Department** — security and audit.
+7. **Knowledge & Learning Department** — memory and learning.
+8. **Strategy & Decision Department** — strategy and decision support.
+9. **Independent Audit Department** — independent review of other agents' work.
+10. **Dynamic Specialist Recruitment** — create or appoint additional specialist agents when required.
+
+Every agent must have a defined scope, expertise, authority limits, KPIs and performance evaluation.
+
+**Governance boundary:** Organisational roles do not grant independent permission to execute consequential actions. All agents remain subject to the founder's authority, the independent Guard Engine, permission isolation and the applicable approval policy. Dynamic creation or recruitment must remain within the authorised development environment and must not silently expand production permissions, access, spending or external integrations.
+
+**Attribution note:** The founder's direct answer is preserved verbatim. The detailed Option I structure is recorded as the proposal accepted by that answer.
