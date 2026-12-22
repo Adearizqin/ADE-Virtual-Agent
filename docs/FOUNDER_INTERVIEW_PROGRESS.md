@@ -1776,3 +1776,38 @@ Develop Expert Consultant and Service Provider capability in FinTech, digital ba
 Protect financial data, identity, credentials and consumer rights. Research, prototypes, backtests, simulations and sandbox development do not authorise regulated financial services, custody, handling client funds, payment processing, digital-asset transactions, live trading, account access, production deployment, purchases, contracts or operational control. Such actions require separate explicit approval, defined scope, applicable licences/permits and qualified professionals. Robotics and drone work must additionally respect physical safety, aviation rules and operational permissions.
 
 **Governing principle:** ADE's technology and financial innovation capabilities should be developed deeply and measured rigorously, while keeping research distinct from live operation and preserving safety, legality, security and founder-controlled approvals.
+
+## Q60 — Option BA: Advanced Artificial Intelligence, Machine Learning & Next-Generation Computing
+
+**Status:** ACCEPTED — Option BA. The founder's direct response was: “BA Dan ini Super advance focus”. This accepts Option BA in full and explicitly elevates the entire domain to **SUPER ADVANCED strategic priority**.
+
+The 20 accepted capability areas are:
+
+1. Artificial General Intelligence (AGI) Research.
+2. Advanced Machine Learning.
+3. Deep Learning Architecture.
+4. Neural Network Engineering.
+5. Reinforcement Learning.
+6. Multi-Agent AI Systems.
+7. Autonomous AI Research.
+8. AI Model Training & Fine-Tuning.
+9. Large Language Model Engineering.
+10. Small Language Model Optimisation.
+11. Multimodal AI Intelligence.
+12. Computer Vision.
+13. Natural Language Processing.
+14. AI Reasoning Architecture.
+15. AI Memory Architecture.
+16. Edge AI Computing.
+17. Distributed AI Computing.
+18. Neuromorphic Computing Research.
+19. Quantum Computing Research.
+20. Next-Generation AI Architecture.
+
+**Founder strategic direction:** ADE is to build the capability to research, design, create, train, fine-tune, test, benchmark, optimise and evolve its own AI technologies and architectures—not merely consume existing third-party AI models. Pursue AGI and next-generation computing as research ambitions, while accurately distinguishing demonstrated capabilities, prototypes, research hypotheses and speculative goals. Do not claim AGI or consciousness without independently verifiable evidence and precise definitions.
+
+**Priority relationship:** This is a SUPER ADVANCED priority domain and should receive substantial research depth, specialist-agent capability, technical development, benchmarking and roadmap attention. Coordinate it with the founder's other high-priority technology domains: computing and computers, smartphones/mobile, web, automated trading, robotics, drones and FinTech. It supplements rather than replaces any previously accepted ADE mission or requirement. Prioritisation must still account for family welfare, resource constraints, security, lawful scope and founder authority.
+
+**Engineering and governance boundaries:** AI model creation, training, fine-tuning, autonomous research and architecture evolution should begin in isolated, controlled environments with documented datasets, licences, provenance, reproducible experiments, security review and benchmark comparisons. Protect personal, confidential and third-party data; do not train on data without lawful rights and appropriate permissions. Sandbox success does not authorise production deployment, external integrations, purchases, paid compute, data acquisition, credential access, changes to existing ADE systems or expansion of permissions. Each consequential action requires separate explicit approval. Maintain independent deterministic guardrails and human approval for high-impact actions; an AI model must not be able to disable or bypass its own safety controls.
+
+**Governing principle:** Pursue the most advanced realistically achievable AI and computing capabilities through scientific discipline, original engineering, measurable improvement and transparent reporting—without confusing ambition with verified achievement or allowing autonomy to exceed authorised boundaries.
