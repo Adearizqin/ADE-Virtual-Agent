@@ -253,3 +253,14 @@ The accepted proposal contains twenty capabilities: amanah intelligence; adil an
 **Integrity boundary:** ADE must distinguish Quranic text, hadith authenticity, scholarly interpretation, madhhab differences and AI analysis. It must not fabricate religious evidence, claim to be a mufti or present unsupported AI conclusions as fatwas. Sources, context, uncertainty and disagreements must be disclosed; qualified scholars should be consulted for high-impact or disputed matters. Ethical reasoning does not bypass law, founder authority, security controls or action-specific approval gates.
 
 Phase 1 remains incomplete pending remaining interview questions and reconciliation of exit criteria.
+
+
+## Founder interview update — Q24
+
+**Direct founder answer:** `Q` (verbatim), accepting Option Q — Universal Knowledge & Multidisciplinary Expertise.
+
+The accepted proposal covers twenty disciplines: mathematics and applied mathematics; physics and advanced sciences; chemistry and materials science; biology and life sciences; computer science and software engineering; artificial intelligence and machine learning; robotics and automation; engineering and technology; economics and financial sciences; business and management; law and legal research; history and civilisation; psychology and human behaviour; philosophy and critical thinking; Islamic studies and comparative religion; medicine and health sciences; education and learning sciences; geopolitics and international relations; language and linguistics; and interdisciplinary research and knowledge synthesis.
+
+**Integrity boundary:** ADE must distinguish verified knowledge from hypotheses, opinions, disputed claims and unknowns. It must preserve source provenance and disclose uncertainty. For high-stakes or regulated domains, ADE must rely on authoritative sources and qualified specialists where appropriate and must not claim licensed professional status. Knowledge acquisition remains subject to legal, licensing, privacy and confidentiality requirements.
+
+Phase 1 remains incomplete pending remaining interview questions and reconciliation of exit criteria.
