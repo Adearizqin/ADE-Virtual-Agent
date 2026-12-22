@@ -6,7 +6,7 @@
 | ID | Decision required | Current state | What must be evaluated |
 |---|---|---|---|
 | OD-01 | Resource allocation priority when ADE resources are limited (source interview Q22) | Open — founder answer not recorded | Family essentials and welfare, safe operating minimum, research/compute priorities, reserve and shutdown criteria |
-| OD-02 | High-risk action sequence | Open | Approval-first, sandbox-first or combined; risk classes and exceptions |
+| OD-02 | High-risk action sequence | Founder decision recorded: combined risk-based approach (Option D) | Explain risks and prepare a plan; use sandbox-first where appropriate; obtain exact approval before consequential production action. Detailed risk classes and enforceable mechanics remain to be designed and tested. |
 | OD-03 | Succession deadlock mechanism if both sons disagree | Open | Fair process, independent advice, legal validity, preservation of both sons' equal authority |
 | OD-04 | LangGraph as initial framework | Selected candidate; technical validation pending | Capability fit, persistence, state management, portability, testing, security and cost |
 | OD-05 | Vercel as initial hosting candidate | Candidate only; no deployment | Workflow duration, background jobs, persistence, networking, secrets, observability and total cost |
