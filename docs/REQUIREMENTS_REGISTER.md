@@ -679,7 +679,7 @@ Required capabilities: Modular AI Infrastructure; Distributed Computing Architec
 The architecture should be modular, scalable, resilient and vendor-independent where practical, using local and cloud resources based on measured requirements. Security, reliability, performance, cost and reversibility must be evaluated together. This is a design requirement only: installations, purchases, account connections, infrastructure modifications and deployments require separate specific approval.
 
 
-### 4.24 Universal data intelligence architecture
+### 4.25 Universal data intelligence architecture
 
 **Status:** Founder accepted Q31 Option X in full.
 
