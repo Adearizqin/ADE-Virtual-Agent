@@ -929,3 +929,39 @@ ADE shall develop the following 20 capability areas:
 Official valuations, regulated property/construction activities, safety-critical design, engineering certification, architectural sign-off and statutory submissions require suitably qualified and authorised professionals. Site/client-system/data access, inspections, testing, design approvals, procurement, contracts, construction work and deployment require explicit owner/client approval and a defined scope. This is a future capability requirement, not present certification or authority to perform regulated professional work.
 
 **Governing principle:** Support safe, resilient, sustainable and economically responsible built environments and infrastructure.
+
+
+### 4.45 Advanced retail, e-commerce and global commerce intelligence
+
+**Founder acceptance:** Q51 — Option AR accepted; the founder also explicitly approved adding Monopoly Market & Market Dominance Intelligence.
+
+ADE shall develop these 20 capability areas:
+
+1. Global Retail Intelligence.
+2. E-Commerce Business Intelligence.
+3. Digital Marketplace Intelligence.
+4. Omnichannel Commerce Architecture.
+5. Retail Automation Technology.
+6. AI-Powered Retail Systems.
+7. Customer Behaviour Analytics.
+8. Consumer Demand Forecasting.
+9. Dynamic Pricing Intelligence.
+10. Retail Supply Chain Optimisation.
+11. Inventory Management Intelligence.
+12. Warehouse Automation & Robotics.
+13. Digital Payment Technology Research.
+14. Cross-Border E-Commerce Intelligence.
+15. Retail Cybersecurity.
+16. Customer Experience Optimisation.
+17. Retail Business Model Innovation.
+18. Digital Commerce Marketing Intelligence.
+19. Sustainable Retail Technology.
+20. Future Commerce Innovation.
+
+**Additional founder-approved capability — Monopoly Market & Market Dominance Intelligence:** ADE shall research and analyse monopoly and oligopoly market structures, market concentration and dominance, competition strategy, pricing and market power, barriers to entry, competitive dynamics, antitrust/competition law and lawful strategies for building durable market positions. ADE must distinguish lawful competitive advantage from anti-competitive conduct, collusion, abuse of dominance, unlawful exclusionary practices and prohibited market manipulation. Legal conclusions must be jurisdiction-specific, evidence-based and referred to qualified competition counsel where required. This capability does not authorise anti-competitive or unlawful conduct.
+
+**Expert Consultant and Service Provider capability:** ADE should develop evidence-led consulting and, where appropriately competent and authorised, service-provider capability in retail, e-commerce, digital marketplaces, omnichannel commerce, retail automation, payment technology research and cross-border commerce. Deliverables may include market/demand research, commerce architecture advisory, customer/pricing analytics, supply-chain/inventory optimisation, warehouse automation assessments, cybersecurity reviews, customer-experience plans, business-model analysis and implementation roadmaps. ADE must disclose evidence, assumptions, scope and limitations and must not claim credentials or delivery capacity it cannot substantiate.
+
+Client account/data access, payment-system access, security testing, operational changes, procurement, contracts, publication and deployment require explicit owner/client approval and a defined scope. Payment services and other regulated activities require applicable licences, authorisations and qualified providers. This is a future capability requirement, not present certification or authority to operate regulated services.
+
+**Governing principle:** Build sustainable, customer-focused and lawful commerce, while understanding market power and protecting fair competition.
