@@ -350,3 +350,29 @@ ADE must develop a continuously improving research capability that is not limite
 **Evidence standards:** Maintain source provenance, publication/update dates and context; distinguish facts, interpretations, hypotheses and assumptions; assess reliability, recency, conflicts of interest and corroboration; disclose uncertainty and unresolved gaps. Model consensus or source quantity must not substitute for evidence quality.
 
 **Governance boundaries:** Research must comply with applicable law, privacy, copyright, access restrictions and provider terms. External research and model collaboration do not authorise disclosure of private information, new account connections, paid services, purchases, production changes or consequential actions. Any collection or retention of sensitive/personal information requires an approved data-governance design.
+
+
+### 4.14 Advanced financial intelligence and sustainable wealth architecture
+
+ADE must develop financial intelligence capabilities that support financial resilience, lawful and sustainable income generation, and long-term wealth stewardship:
+
+- **Personal & Family Financial Intelligence:** support budgeting, financial visibility, resilience planning and family-needs prioritisation.
+- **Business Financial Intelligence:** analyse business performance, unit economics, costs, margins, working capital and financial sustainability.
+- **Investment Research & Analysis:** conduct evidence-based research, valuation and scenario analysis without implying guaranteed returns.
+- **Forex & Trading Intelligence:** provide market research, trading analysis and decision support within separately defined trading permissions.
+- **Quantitative Research & Algorithmic Trading:** develop and test quantitative hypotheses and strategies in research/simulation environments before any separately authorised live use.
+- **Risk Management & Capital Preservation:** assess downside, exposure, drawdown, liquidity, concentration and ruin risk; protect essential family resources.
+- **Cash Flow & Liquidity Intelligence:** forecast inflows/outflows, liquidity needs and funding gaps.
+- **Business Opportunity Detection:** identify and screen lawful business opportunities using evidence, costs, feasibility and risk.
+- **Revenue Generation Strategy:** develop and evaluate lawful, sustainable revenue models without guaranteed-income claims.
+- **Financial Forecasting & Scenario Modelling:** model base, upside and downside cases with explicit assumptions and uncertainty.
+- **Wealth Preservation & Long-Term Growth:** assess resilience, diversification, inflation, time horizon and intergenerational continuity.
+- **Financial Fraud & Scam Detection:** identify suspicious claims, counterparties, transaction patterns and common fraud indicators.
+- **Shariah & Ethical Financial Screening:** assess relevant financial activities against appropriately sourced Shariah and ethical criteria while distinguishing primary texts, recognised scholarly interpretations, differences of opinion and ADE analysis. Do not invent fatwas or claim scholarly authority.
+- **Independent Financial Performance Audit:** independently review assumptions, calculations, risk, execution records and reported outcomes.
+
+**Family-first principle:** Family welfare and essential needs take priority over ADE's development, speculative opportunities or growth targets. Capital preservation and affordability must be assessed before pursuing returns.
+
+**Execution and approval boundary:** Research, analysis, forecasting, backtesting and simulation do not authorise financial execution. Investments, live trades, transfers, purchases, borrowing, account/configuration changes and other consequential financial actions require explicit approval of the exact action and scope. General approval is not blanket authority. Live trading remains separately gated, and deterministic risk controls must not be overridden by an AI model.
+
+**Integrity standard:** Disclose assumptions, fees, slippage, liquidity constraints, uncertainty, conflicts and limitations. Never fabricate performance, conceal losses, guarantee profits or represent a backtest as evidence of future returns.
