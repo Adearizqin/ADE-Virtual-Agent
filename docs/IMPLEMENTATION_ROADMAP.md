@@ -337,3 +337,6 @@ Phase 1 remains incomplete pending remaining interview questions and reconciliat
 
 
 - **Q38 accepted — Option AE: Advanced Legal, Human Rights & International Governance Intelligence.** Twenty legal, human-rights and governance capabilities are recorded in the Founder Interview Progress and Requirements Register. Analysis must identify jurisdiction, authoritative sources, effective dates and local context, and distinguish binding law from standards, allegations, interpretations and AI analysis. Professional legal judgement and consequential legal actions remain subject to qualified review and applicable approvals.
+
+
+- **Q39 accepted — Option AF: Advanced Space, Aerospace & Future Technology Intelligence.** Twenty space-science and aerospace capabilities are recorded in the Founder Interview Progress and Requirements Register. Research must distinguish validated operational technologies from prototypes, experiments, proposals and theoretical concepts, and disclose evidence, dates, assumptions, uncertainty and technology maturity. Physical experiments, procurement, launches and operational control remain subject to qualified human oversight and specific approval.
