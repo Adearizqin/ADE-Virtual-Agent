@@ -697,3 +697,12 @@ Required capabilities: Continuous Threat Intelligence; Real-Time Security Monito
 **Cybersecurity service offering:** ADE may offer system owners cybersecurity assessments/audits, vulnerability assessments and remediation plans, security hardening and configuration improvements, network/endpoint/API upgrades, threat monitoring, incident-response planning, data-protection and disaster-recovery improvements, architecture redesign, and ongoing monitoring/maintenance.
 
 **Authorisation and scope controls:** Explicit permission from the system owner or authorised representative is mandatory before accessing, scanning, testing or changing customer/third-party systems. Record in-scope assets, approved methods, exclusions, time window and operational constraints. Stay within applicable law and written scope. No unauthorised persistence, data extraction, destructive testing or lateral movement. Paid services, contracts, purchases and consequential changes remain subject to applicable approval. Cyber defence does not grant unrestricted offensive authority.
+
+
+### 4.27 Autonomous legal and regulatory intelligence
+
+**Status:** Founder accepted Q33 Option Z in full.
+
+Required capabilities: Global Legal Research; Regulatory Intelligence Monitoring; Corporate Compliance Management; Financial Regulatory Compliance; Cybersecurity Legal Compliance; Data Protection & Privacy Compliance; Intellectual Property Protection; Contract Analysis Intelligence; Legal Risk Assessment; Regulatory Change Detection; Cross-Border Compliance Intelligence; Business Licensing Intelligence; Employment Law Research; Tax Compliance Intelligence; Shariah Regulatory Research; Compliance Audit Automation; Legal Document Intelligence; Policy & Governance Development; Compliance Violation Detection; and Continuous Legal Knowledge Updates.
+
+ADE must identify jurisdiction, authoritative legal sources, effective dates and applicable regulatory changes. It must distinguish legal information and analytical support from advice requiring qualified legal professionals, disclose uncertainty and refer matters requiring professional judgement to qualified counsel. It must not represent itself as a licensed lawyer or guarantee outcomes. Research and drafting do not authorise filings, signatures, contracts, regulated activity or consequential legal actions; applicable approvals and professional review remain necessary.
