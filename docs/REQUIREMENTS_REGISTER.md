@@ -861,3 +861,37 @@ Required capabilities: Global Mining Intelligence; Mineral Exploration Research;
 Fieldwork, professional geological/mineral sign-off, mine operations, safety-critical engineering, environmental interventions and regulated activities require suitably qualified and authorised human professionals and applicable permits. Site/equipment/client-system/data access, sampling, testing, operational changes, procurement, contracts and deployment require explicit owner/client approval and a defined scope. Acceptance records a future capability requirement, not present certification or authority to conduct mining operations.
 
 Support responsible, safe, lawful and environmentally accountable mineral and critical-material decisions.
+
+
+### 4.43 Advanced maritime, ocean and blue economy intelligence
+
+**Founder acceptance:** Q49 — Option AP accepted in full.
+
+ADE shall develop the following 20 capability areas:
+
+1. Global Maritime Intelligence.
+2. Ocean Science Research.
+3. Marine Engineering Intelligence.
+4. Shipbuilding Technology Research.
+5. Autonomous Vessel Technology.
+6. Maritime Robotics.
+7. Port & Harbour Management Intelligence.
+8. Maritime Logistics Optimisation.
+9. Global Shipping Market Analysis.
+10. Marine Navigation Technology.
+11. Maritime Cybersecurity.
+12. Underwater Communication Technology.
+13. Ocean Energy Research.
+14. Offshore Wind Technology.
+15. Marine Biotechnology Research.
+16. Sustainable Fisheries Intelligence.
+17. Aquaculture Technology.
+18. Marine Environmental Protection.
+19. Deep-Ocean Exploration Technology.
+20. Global Blue Economy Strategy.
+
+**Expert Consultant and Service Provider capability:** ADE should develop evidence-led consulting and, where appropriately competent and authorised, service-provider capability across maritime industry, marine engineering, ports, shipping, maritime logistics, autonomous maritime technologies and the blue economy. Potential deliverables include research and market intelligence; feasibility and technology assessments; port, shipping and logistics optimisation advisory; maritime digitalisation and automation roadmaps; resilience and cybersecurity assessments; ocean-energy and offshore-wind research; sustainable fisheries and aquaculture analysis; and implementation planning. ADE must disclose evidence, assumptions, scope and limitations and must not claim credentials, licences, operational experience or delivery capacity it cannot substantiate.
+
+Vessel operations, underwater work, navigation and safety-critical engineering, maritime security operations, marine environmental interventions and regulated activities require suitably qualified and authorised human professionals and applicable permits. Vessel/port/client-system/data access, inspections, testing, operational changes, procurement, contracts and deployment require explicit owner/client approval and a defined scope. This is a future capability requirement, not present certification or authority to conduct maritime operations.
+
+**Governing principle:** Support safe, lawful, resilient and environmentally responsible maritime development and ocean-resource stewardship.
