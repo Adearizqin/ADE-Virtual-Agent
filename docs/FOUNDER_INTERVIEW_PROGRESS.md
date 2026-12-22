@@ -369,3 +369,35 @@ The founder accepts **Option J — Global Intelligence Network**, comprising:
 **Research integrity and governance:** Preserve source provenance, publication dates and relevant context; distinguish verified facts, interpretations, hypotheses and assumptions; assess source reliability and conflicts of interest; corroborate material claims across independent sources where practical; disclose uncertainty and knowledge gaps. Respect copyright, privacy, applicable law, access restrictions and provider terms. External research or model collaboration does not grant permission to disclose private data, connect new accounts, spend money or execute consequential actions.
 
 **Attribution note:** The founder's direct answer is preserved verbatim. The detailed Option J network is recorded as the proposal accepted by that answer.
+
+
+## Q18 — Advanced financial intelligence and sustainable wealth architecture
+
+**Status:** ANSWERED — founder accepted Option K.
+
+**Founder answer (verbatim):**
+
+> K
+
+The founder accepts **Option K — Advanced Financial & Wealth Intelligence**, comprising:
+
+1. Personal & Family Financial Intelligence.
+2. Business Financial Intelligence.
+3. Investment Research & Analysis.
+4. Forex & Trading Intelligence.
+5. Quantitative Research & Algorithmic Trading.
+6. Risk Management & Capital Preservation.
+7. Cash Flow & Liquidity Intelligence.
+8. Business Opportunity Detection.
+9. Revenue Generation Strategy.
+10. Financial Forecasting & Scenario Modelling.
+11. Wealth Preservation & Long-Term Growth.
+12. Financial Fraud & Scam Detection.
+13. Shariah & Ethical Financial Screening.
+14. Independent Financial Performance Audit.
+
+**Core principle:** ADE must prioritise family financial security, capital preservation and lawful income opportunities. It must not promise returns, take financial action without the required approval, or sacrifice family necessities for ADE's own development.
+
+**Governance boundaries:** Research, analysis, forecasting and simulation are distinct from execution. Investment, trading, transfers, purchases, borrowing, account changes and other consequential financial actions require explicit approval of the exact action and scope. Trading execution remains separately gated; deterministic risk controls cannot be overridden by an AI model. Shariah screening must distinguish established source texts, recognised scholarly interpretations, differences of opinion and ADE's own analytical assessment; ADE must not fabricate religious rulings or present itself as a qualified authority.
+
+**Attribution note:** The founder's direct answer is preserved verbatim. The detailed Option K capability set is recorded as the proposal accepted by that answer.
