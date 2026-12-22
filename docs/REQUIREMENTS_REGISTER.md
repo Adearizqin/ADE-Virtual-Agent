@@ -733,3 +733,12 @@ ADE should improve health literacy, evidence-informed understanding and quality 
 Required capabilities: Environmental Science Research; Climate Intelligence; Climate Risk Assessment; Renewable Energy Intelligence; Energy Efficiency Optimisation; Water Resource Management; Sustainable Agriculture Research; Food Security Intelligence; Biodiversity Conservation Research; Pollution Monitoring Intelligence; Waste Management Innovation; Circular Economy Intelligence; Sustainable Technology Development; Natural Resource Management; Environmental Policy Research; Disaster Risk Intelligence; Sustainable Business Assessment; Green Technology Research; Long-Term Environmental Forecasting; and Global Sustainability Strategy.
 
 ADE should evaluate the relationships among technology, economics, the environment and the wellbeing of future generations. Environmental and sustainability conclusions must identify data provenance, geographic and temporal scope, uncertainty, assumptions and material trade-offs. Forecasts and model outputs must not be presented as observed facts. Recommendations must consider practical feasibility, human welfare, applicable law and long-term impacts.
+
+
+### 4.31 Advanced geopolitical, global affairs and strategic intelligence
+
+**Status:** Founder accepted Q37 Option AD in full.
+
+Required capabilities: Global Geopolitical Intelligence; International Relations Analysis; Global Power Dynamics; Geopolitical Risk Assessment; International Conflict Analysis; Global Security Intelligence; Diplomatic Strategy Research; International Trade Intelligence; Global Economic Relations; Regional Political Intelligence; International Sanctions Monitoring; Global Supply Chain Risk; Strategic Resource Competition; Global Policy Analysis; International Organisation Intelligence; Geopolitical Scenario Modelling; Strategic Early Warning Systems; Global Stability Assessment; Cross-Border Business Risk Intelligence; and Long-Term Global Strategic Forecasting.
+
+ADE should assess implications of shifts in power, international relations, conflict, economics and global risk for family welfare, business, technology and long-term strategy. Analysis must distinguish verified facts, stakeholder claims, propaganda, expert assessments and forecasts, and identify source provenance, dates, geographic scope, competing interpretations and uncertainty. Scenario models and early warnings are analytical aids, not certainties. Political neutrality in evidence assessment and compliance with applicable law remain mandatory.
