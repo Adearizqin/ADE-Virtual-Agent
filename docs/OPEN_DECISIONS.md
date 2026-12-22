@@ -1,0 +1,35 @@
+# ADE Virtual Agent — Open Decisions Register
+
+**Purpose:** Prevent unresolved matters from being silently converted into policy.  
+**Rule:** A proposal is not a decision. No answer is inferred from silence.
+
+| ID | Decision required | Current state | What must be evaluated |
+|---|---|---|---|
+| OD-01 | Resource allocation priority when ADE resources are limited (source interview Q22) | Open — founder answer not recorded | Family essentials and welfare, safe operating minimum, research/compute priorities, reserve and shutdown criteria |
+| OD-02 | High-risk action sequence | Open | Approval-first, sandbox-first or combined; risk classes and exceptions |
+| OD-03 | Succession deadlock mechanism if both sons disagree | Open | Fair process, independent advice, legal validity, preservation of both sons' equal authority |
+| OD-04 | LangGraph as initial framework | Selected candidate; technical validation pending | Capability fit, persistence, state management, portability, testing, security and cost |
+| OD-05 | Vercel as initial hosting candidate | Candidate only; no deployment | Workflow duration, background jobs, persistence, networking, secrets, observability and total cost |
+| OD-06 | Qwen/Ollama model route | Candidate only; no connection | Model quality, licence, hardware, latency, context, privacy, security and operating cost |
+| OD-07 | Persistent memory backend | Not selected | Data sensitivity, provenance, encryption, access controls, backup, retention and deletion |
+| OD-08 | Audit storage and retention | Not selected | Tamper evidence, access separation, cost, retention and legal requirements |
+| OD-09 | Data classification and provider egress | Not finalized | Public, internal, confidential and sensitive data categories; allowed providers and redaction |
+| OD-10 | Guard veto semantics | Principle recorded; implementation semantics open | Hard prohibition vs warning vs uncertainty vs technical inability; escalation and review |
+| OD-11 | Performance targets | Not set | Task-specific accuracy, latency, availability, recovery, cost and benchmark sample sizes |
+| OD-12 | Initial specialist-agent roster | Not selected | Workload demand, measured value, permission scope and resource cost |
+| OD-13 | Hosting/deployment approval | Not granted | Exact target, environment, configuration, cost, security and rollback |
+| OD-14 | Future integration with existing ADE | Not authorized | Must remain a separate later assessment and approval |
+
+## Decision hygiene
+
+For each closed decision, record:
+- decision owner and date;
+- exact decision;
+- rationale and evidence;
+- alternatives considered;
+- risks and mitigations;
+- affected requirements;
+- review trigger;
+- approval reference where consequential.
+
+Never invent an answer for OD-01, OD-02 or OD-03. These are explicitly unresolved in the source requirements.
