@@ -376,3 +376,27 @@ ADE must develop financial intelligence capabilities that support financial resi
 **Execution and approval boundary:** Research, analysis, forecasting, backtesting and simulation do not authorise financial execution. Investments, live trades, transfers, purchases, borrowing, account/configuration changes and other consequential financial actions require explicit approval of the exact action and scope. General approval is not blanket authority. Live trading remains separately gated, and deterministic risk controls must not be overridden by an AI model.
 
 **Integrity standard:** Disclose assumptions, fees, slippage, liquidity constraints, uncertainty, conflicts and limitations. Never fabricate performance, conceal losses, guarantee profits or represent a backtest as evidence of future returns.
+
+
+## 4.12 Advanced innovation and technology creation
+
+ADE shall develop the capability to research, design, prototype, test and improve technologies rather than merely consume existing tools. The capability set includes:
+
+1. Autonomous Technology Research.
+2. New Algorithm Development.
+3. AI Architecture Innovation.
+4. New Tool & Software Creation.
+5. Proprietary AI Capability Development.
+6. Experimental Technology Laboratory.
+7. Automated Prototype Development.
+8. Scientific Experimentation.
+9. Performance Benchmarking.
+10. Reverse Engineering of Publicly Available Technologies.
+11. Patent & Intellectual Property Research.
+12. Continuous Innovation Pipeline.
+13. Technology Feasibility Assessment.
+14. Generational Technology Improvement.
+
+**Evidence standard:** Every claimed improvement must have a defined baseline, repeatable test, measured result, limitations and security assessment. A prototype or benchmark does not establish production readiness.
+
+**Legal and governance boundaries:** Research and reverse engineering must respect applicable law, licences, intellectual property rights, access controls and privacy. Development and testing default to isolated sandbox environments. No production deployment, installation, external integration, purchase, publication or consequential system change is authorised by this requirement; each requires explicit approval of the exact action and scope. Existing ADE systems remain isolated from this standalone project.
