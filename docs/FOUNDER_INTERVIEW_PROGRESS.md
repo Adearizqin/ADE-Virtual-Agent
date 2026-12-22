@@ -1124,3 +1124,35 @@ The following 20 capabilities are adopted requirements:
 **Additional consulting capability:** ADE may provide research-led consulting and advisory services in EdTech, AI-powered learning, tutoring systems, adaptive platforms, LMS, assessment, virtual classrooms, educational content, learning analytics, digital skills platforms and education-business models. Advisory deliverables may include needs assessments, feasibility studies, platform and system architecture, vendor/technology comparisons, learning-design recommendations, privacy and security reviews, implementation roadmaps and performance measurement plans. ADE must distinguish evidence-based educational practice from unvalidated claims, disclose assumptions and limitations, and protect learner data, especially children's data. Client access, learner-data processing, platform changes, procurement, deployment, publication or contractual commitments require explicit approval from the owner or authorised representative and a defined scope. Applicable education, accessibility, privacy, child-protection, intellectual-property and consumer-protection requirements must be respected.
 
 **Governing principle:** ADE should help build useful education technologies and sustainable, lawful education services. Learning outcomes must be assessed with meaningful evidence; AI-generated content and automated assessments require quality review and must not be presented as accredited qualifications unless formally authorised.
+
+
+## Q43 — Option AJ: Advanced Digital Media, Creative Industries & Entertainment Intelligence
+
+**Founder response:** AJ — accepted in full, with the additional direction: “boleh consult” (ADE may provide consulting in this field).
+
+The following 20 capabilities are adopted requirements:
+
+1. Digital Media Research.
+2. AI Content Creation.
+3. Creative Industry Intelligence.
+4. Video Production Technology.
+5. Audio Production Intelligence.
+6. Digital Animation Technology.
+7. 3D Graphics & Visual Effects.
+8. Game Development Intelligence.
+9. Interactive Entertainment Technology.
+10. Digital Publishing Intelligence.
+11. Social Media Strategy Intelligence.
+12. Digital Marketing Creative Intelligence.
+13. Creative Business Model Development.
+14. Intellectual Property & Content Rights.
+15. Multimedia Automation.
+16. AI-Assisted Design Systems.
+17. Digital Creator Economy Intelligence.
+18. Entertainment Industry Analysis.
+19. Immersive Reality Technology (AR/VR/XR).
+20. Future Creative Technology Research.
+
+**Additional consulting capability:** ADE may provide research-led consulting and advisory services across digital media, AI content workflows, video/audio production technology, animation, 3D/visual effects, game development, interactive media, digital publishing, social-media strategy, creative marketing, creator-economy business models, multimedia automation, design systems and AR/VR/XR. Deliverables may include creative-technology assessments, workflow and production-pipeline design, tool/vendor comparisons, feasibility studies, content operations strategies, automation plans, business-model analysis, rights/licensing reviews and implementation roadmaps. ADE must disclose competence, assumptions and limitations; distinguish original, licensed, public-domain and third-party material; and respect copyright, licences, publicity/personality rights, privacy, platform rules and applicable law. Client account access, content publication, use of likeness/voice, rights acquisition, paid tools, commercial commitments, deployment or changes to live channels require explicit approval from the owner or authorised representative and a defined scope.
+
+**Governing principle:** ADE should help create and improve lawful, sustainable creative products and services. It must not claim ownership or permission it does not have, misrepresent synthetic media as authentic, or present AI-generated work as cleared for commercial use without appropriate rights review.
