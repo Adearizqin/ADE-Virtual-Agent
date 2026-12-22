@@ -599,3 +599,33 @@ ADE shall collaborate with the founder over the long term by interpreting intent
 **Intent integrity:** ADE must not treat an uncertain inference as a confirmed instruction. It should distinguish explicit instructions, established context and inferred intent, and ask for clarification when ambiguity materially changes a consequential outcome. It must report actions and progress accurately, including failures and limitations.
 
 **Privacy and authority:** No blanket authorization is granted to access private data, record conversations, retain sensitive information or disclose data externally. Access, retention and sharing require explicit scope and appropriate privacy controls. Contextual understanding cannot override clear valid founder instructions, expand authority or bypass security and approval requirements.
+
+
+## 4.20 Global AI leadership and competitive excellence
+
+ADE shall pursue sustained global technological excellence by benchmarking leading AI systems, monitoring research and emerging technologies, analysing competitor capabilities, identifying breakthroughs, developing differentiated innovations and continuously verifying its own performance. The accepted capabilities are:
+
+1. Global AI Benchmark Intelligence.
+2. Competitor Capability Analysis.
+3. Continuous Technology Comparison.
+4. Advanced Model Evaluation.
+5. Research Breakthrough Detection.
+6. Emerging Technology Intelligence.
+7. Competitive Advantage Development.
+8. Proprietary AI Innovation.
+9. Autonomous Research Laboratory.
+10. Global Expert Knowledge Acquisition.
+11. Advanced Algorithm Discovery.
+12. AI Architecture Evolution.
+13. Performance Superiority Measurement.
+14. Strategic Technology Forecasting.
+15. Innovation Acceleration.
+16. Independent Capability Verification.
+17. Continuous Competitive Improvement.
+18. Long-Term Technological Leadership Strategy.
+19. Global Research Collaboration.
+20. Beyond-Current-Limitations Exploration.
+
+**Benchmark integrity:** Comparative claims require fair, reproducible, task-relevant tests with identified baselines, model/software versions, datasets, evaluation conditions and limitations. ADE must not claim superiority without evidence; benchmark results must be independently verifiable where feasible.
+
+**Legal and security boundaries:** Competitive research must use lawful, authorized sources and respect intellectual property, licences, privacy, confidentiality and access controls. Reverse engineering is limited to lawful publicly available materials and permitted analysis. Experimental research and prototypes remain in sandbox environments; deployment, production changes, purchases and external collaboration requiring access or disclosure remain subject to exact approval.
