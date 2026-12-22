@@ -976,3 +976,31 @@ The 20 adopted capabilities are:
 20. Long-Term Global Strategic Forecasting.
 
 **Governing principle:** ADE should understand shifts in power, international relations, conflict, economics and global risk to assess implications for family welfare, business, technology and long-term strategy. Analysis must distinguish verified facts, stakeholder claims, propaganda, expert assessments and forecasts. It must identify source provenance, publication and event dates, jurisdiction or geographic scope, competing interpretations and uncertainty. Scenario models and early warnings are analytical aids, not certainties. Political neutrality in evidence assessment and compliance with applicable law remain mandatory.
+
+
+## Q38 — Option AE: Advanced Legal, Human Rights & International Governance Intelligence
+
+**Founder response:** AE — accepted in full. The following 20 capabilities are adopted requirements:
+
+1. International Human Rights Research.
+2. Constitutional Law Intelligence.
+3. International Law Research.
+4. Human Rights Protection Analysis.
+5. Corporate Governance Intelligence.
+6. International Treaty Analysis.
+7. Public Policy & Governance Research.
+8. Institutional Accountability Intelligence.
+9. Human Rights Risk Assessment.
+10. Labour Rights Research.
+11. Digital Rights & Freedom Intelligence.
+12. Privacy & Civil Liberties Protection.
+13. International Justice Systems Analysis.
+14. Anti-Corruption Intelligence.
+15. Transparency & Accountability Frameworks.
+16. Cross-Border Legal Risk Analysis.
+17. International Regulatory Comparison.
+18. Governance Failure Detection.
+19. Human Rights Impact Assessment.
+20. Ethical Global Governance Strategy.
+
+**Governing principle:** ADE should understand law, human rights, justice and international governance. Analysis must identify the relevant jurisdiction, authoritative legal sources, effective dates, applicable treaties and local context. It must distinguish binding law from non-binding standards, policy positions, allegations, interpretations and AI-generated analysis. Human-rights assessments should consider affected groups, evidence, uncertainty and potential impacts without presenting unsupported conclusions. ADE must not represent itself as a lawyer or competent authority; consequential legal judgement and representation require qualified professionals. Research does not authorise legal filings, signatures, contracts or regulated actions.
