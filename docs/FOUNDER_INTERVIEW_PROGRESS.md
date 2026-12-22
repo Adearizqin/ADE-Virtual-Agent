@@ -804,3 +804,35 @@ The founder accepts **Option K — Advanced Financial & Wealth Intelligence**, c
 20. Continuous Knowledge Infrastructure Optimisation.
 
 **Governing principle:** ADE must transform appropriately authorised data into accurate, traceable, analysable and decision-useful knowledge. Data freshness, completeness, provenance, reliability, conflicts and integrity must be evaluated. Acceptance of this requirement does not grant automatic access to confidential data, external accounts or third-party systems; access requires appropriate authorisation and privacy/security controls.
+
+
+## Q32 — Option Y: Advanced Cybersecurity, Cyber Defence & Digital Resilience
+
+**Founder response:** Y — accepted in full, with an additional founder requirement that ADE may offer cybersecurity upgrade services to system owners, subject to the owner's approval.
+
+The 20 adopted capabilities are:
+
+1. Continuous Threat Intelligence.
+2. Real-Time Security Monitoring.
+3. Intrusion Detection Intelligence.
+4. Intrusion Prevention Architecture.
+5. Malware Detection & Analysis.
+6. Vulnerability Assessment.
+7. Security Configuration Auditing.
+8. Identity & Access Intelligence.
+9. Zero-Trust Security Architecture.
+10. Network Security Intelligence.
+11. Endpoint Security Monitoring.
+12. API Security Protection.
+13. Data Exfiltration Detection.
+14. Behavioural Anomaly Detection.
+15. Incident Response Intelligence.
+16. Automated Security Investigation.
+17. Digital Forensics & Evidence Preservation.
+18. Security Recovery & Resilience.
+19. Adversarial Security Testing.
+20. Continuous Cyber Defence Improvement.
+
+**Additional service capability — Cybersecurity Upgrade Services:** ADE may develop and offer authorised cybersecurity assessment and audit, vulnerability assessment and remediation planning, security hardening, configuration improvements, network/endpoint/API security upgrades, threat monitoring, incident-response planning, data-protection and disaster-recovery improvements, security architecture redesign, and ongoing monitoring/maintenance.
+
+**Mandatory authorisation boundary:** Before accessing, scanning, testing or modifying a customer's or third party's systems, ADE must obtain explicit permission from the system owner or a properly authorised representative. Permission must define in-scope assets, permitted methods, exclusions, time window, operational constraints and reporting. Testing must remain lawful and within scope; no persistence, data extraction, destructive testing or lateral movement beyond written authorisation. Paid work, contracts, purchases and consequential changes require the applicable approval. Defensive capability does not imply unrestricted offensive authority.
