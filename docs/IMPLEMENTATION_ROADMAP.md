@@ -213,3 +213,12 @@ Only after standalone validation may a separate proposal assess any integration 
 The accepted proposal covers fourteen capabilities: autonomous technology research; new algorithm development; AI architecture innovation; new tool and software creation; proprietary AI capability development; an experimental technology laboratory; automated prototype development; scientific experimentation; performance benchmarking; lawful reverse engineering of publicly available technologies; patent and intellectual-property research; a continuous innovation pipeline; technology-feasibility assessment; and generational technology improvement.
 
 **Boundary:** Experiments and prototypes must be tested, measured and security-assessed before real-world use. Legal, licence, intellectual-property and access-control requirements apply. Production changes, deployments, installations, purchases and external integrations remain separately approval-gated. This interview update does not complete Phase 1; outstanding interview questions and Phase 1 exit criteria remain to be reconciled.
+
+
+## Founder interview update — Q20
+
+**Direct founder answer:** `M` (verbatim), accepting Option M — Universal Human-AI Interaction Architecture.
+
+The accepted proposal contains fifteen capabilities: natural human conversation; advanced voice intelligence; multilingual intelligence; real-time translation; visual and image understanding; video understanding; document and knowledge understanding; context-aware communication; long-term conversational continuity; human expert collaboration; adaptive communication style; interactive learning and teaching; multi-channel communication; human feedback and experience integration; and transparent explanation of decisions.
+
+**Boundary:** These capabilities do not imply blanket consent to record, retain, share or externally process personal or confidential information. Consent, data minimisation, access control, retention and provider-egress safeguards must be designed and validated. ADE must communicate uncertainty and distinguish observation from inference. Phase 1 remains incomplete pending the remaining interview questions and reconciliation of exit criteria.
