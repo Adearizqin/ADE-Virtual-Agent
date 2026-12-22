@@ -316,3 +316,6 @@ Phase 1 remains incomplete pending remaining interview questions and reconciliat
 
 
 - **Q31 accepted — Option X: Universal Data Intelligence Architecture.** Twenty data and knowledge infrastructure capabilities are recorded in the Founder Interview Progress and Requirements Register. Data access remains subject to appropriate authorisation, privacy and security controls; acceptance does not authorise external account connections or access to confidential systems.
+
+
+- **Q32 accepted — Option Y: Advanced Cybersecurity, Cyber Defence & Digital Resilience**, including the founder's additional requirement that ADE may offer cybersecurity upgrade services with the system owner's approval. The 20 defensive capabilities and service scope are recorded in the Requirements Register. Customer-system access, scanning, testing and modification require explicit owner/authorised-representative permission with defined scope. Commercial commitments, purchases and consequential changes require applicable approval.
