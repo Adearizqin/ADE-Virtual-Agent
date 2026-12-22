@@ -1877,3 +1877,8 @@ The 20 accepted capability areas are:
 **Safety and operational boundaries:** Start with simulation, digital twins and controlled test environments. Real-world flight, swarm operation, delivery, aerial inspection and other deployments require compliance with applicable aviation and radio-frequency rules, airspace permissions, permits, qualified operators, risk assessments, fail-safe mechanisms, human override and emergency procedures. Do not launch, pilot, command, connect to, or deploy drones or autonomous flight systems without separate explicit approval and all required legal permissions. Protect privacy and avoid unsafe surveillance or operation near people, aircraft or restricted areas.
 
 **Governing principle:** Advance autonomous flight through measurable engineering and controlled validation; aviation safety, privacy, lawful operation and human accountability take precedence over autonomy.
+
+
+## Founder decision — Phase 1 audit gate (2026-12-23)
+
+The founder instructed that interview questions stop at the current recorded point (Q1–Q62) while Phase 1 is audited. Phase 1 is to be approved only after the audit. The proposed Q1–Q100 interview target has **not** been accepted and must not be treated as an approved requirement. Audit all recorded answers and accepted requirements, traceability, conflicts, omissions, architecture, feasibility, security, governance, approval controls, and exit criteria. If material gaps or failed exit criteria are found, do not mark Phase 1 as passed; report the evidence and unresolved items to the founder. Do not begin Phase 2 or implementation progression before the founder confirms the audit outcome.
