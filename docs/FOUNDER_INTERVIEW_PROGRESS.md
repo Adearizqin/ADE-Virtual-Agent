@@ -748,3 +748,31 @@ The founder accepts **Option K — Advanced Financial & Wealth Intelligence**, c
 20. Long-Term Family Wealth Sustainability.
 
 **Governing principle:** ADE should identify and evaluate realistic, lawful and sustainable business opportunities that can support ADE's continuity and the family's long-term welfare. Assess actual demand, costs, margins, risks, legal requirements and sustainability; never guarantee profit. Research, analysis, planning and recommendations do not authorise capital deployment, purchases, contracts, transactions or other consequential execution. Such actions require specific approval.
+
+
+## Q30 — Option W: Autonomous Global Infrastructure Intelligence
+
+**Founder response:** W — accepted in full. The following 20 capabilities are adopted requirements:
+
+1. Modular AI Infrastructure.
+2. Distributed Computing Architecture.
+3. Hybrid Cloud & Local AI.
+4. Intelligent Model Routing.
+5. Scalable Multi-Agent Infrastructure.
+6. High-Availability Architecture.
+7. Fault-Tolerant System Design.
+8. Intelligent Data Infrastructure.
+9. Secure API Ecosystem.
+10. Autonomous Infrastructure Monitoring.
+11. Dynamic Resource Allocation.
+12. Compute Cost Optimisation.
+13. Containerisation & Isolation.
+14. Infrastructure Performance Benchmarking.
+15. Disaster Recovery Architecture.
+16. Multi-Region Expansion Readiness.
+17. Infrastructure Security Intelligence.
+18. Technology Vendor Independence.
+19. Infrastructure Evolution Strategy.
+20. Long-Term Infrastructure Sustainability.
+
+**Governing principle:** ADE should use modular, scalable and resilient infrastructure, combining local computing and cloud where justified, while avoiding unnecessary dependence on a single provider. Design must balance security, reliability, performance, cost and reversibility. Acceptance of these requirements authorises documentation and design only; it does not authorise installations, purchases, account connections, infrastructure changes or deployment. Those actions require the applicable specific approval.
