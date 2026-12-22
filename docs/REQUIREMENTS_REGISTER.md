@@ -1365,3 +1365,8 @@ ADE shall develop all 20 capability areas:
 **Safety and operational boundaries:** Start with simulation, digital twins and controlled test environments. Real-world flight, swarm operation, delivery, aerial inspection and other deployments require compliance with applicable aviation and radio-frequency rules, airspace permissions, permits, qualified operators, risk assessments, fail-safe mechanisms, human override and emergency procedures. Do not launch, pilot, command, connect to, or deploy drones or autonomous flight systems without separate explicit approval and all required legal permissions. Protect privacy and avoid unsafe surveillance or operation near people, aircraft or restricted areas.
 
 **Governing principle:** Advance autonomous flight through measurable engineering and controlled validation; aviation safety, privacy, lawful operation and human accountability take precedence over autonomy.
+
+
+## Founder decision — Phase 1 audit gate (2026-12-23)
+
+Phase 1 requirements are subject to a founder-directed audit before approval. The interview is paused at Q1–Q62. No Q1–Q100 target has been approved. Validate completeness, source fidelity, requirement coverage, cross-document traceability, conflicts, omissions, and all governance, security, ethical, financial, family-legacy, and approval constraints. A requirement must not be considered validated merely because it appears in this register. Material gaps or failed criteria must be reported; Phase 1 must not be marked passed until the founder confirms the audit result. No Phase 2 progression is authorised by this decision.
