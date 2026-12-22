@@ -776,3 +776,31 @@ The founder accepts **Option K — Advanced Financial & Wealth Intelligence**, c
 20. Long-Term Infrastructure Sustainability.
 
 **Governing principle:** ADE should use modular, scalable and resilient infrastructure, combining local computing and cloud where justified, while avoiding unnecessary dependence on a single provider. Design must balance security, reliability, performance, cost and reversibility. Acceptance of these requirements authorises documentation and design only; it does not authorise installations, purchases, account connections, infrastructure changes or deployment. Those actions require the applicable specific approval.
+
+
+## Q31 — Option X: Universal Data Intelligence Architecture
+
+**Founder response:** X — accepted in full. The following 20 capabilities are adopted requirements:
+
+1. Multi-Source Data Acquisition.
+2. Structured Data Intelligence.
+3. Unstructured Data Intelligence.
+4. Real-Time Data Processing.
+5. Historical Data Analysis.
+6. Data Quality Assurance.
+7. Data Provenance & Source Tracking.
+8. Intelligent Data Classification.
+9. Knowledge Extraction & Transformation.
+10. Advanced Database Architecture.
+11. Knowledge Graph Integration.
+12. Semantic Search Intelligence.
+13. Retrieval-Augmented Generation (RAG).
+14. Cross-Database Intelligence.
+15. Predictive Data Analytics.
+16. Statistical & Quantitative Analysis.
+17. Data Privacy & Protection.
+18. Data Integrity Verification.
+19. Automated Data Quality Monitoring.
+20. Continuous Knowledge Infrastructure Optimisation.
+
+**Governing principle:** ADE must transform appropriately authorised data into accurate, traceable, analysable and decision-useful knowledge. Data freshness, completeness, provenance, reliability, conflicts and integrity must be evaluated. Acceptance of this requirement does not grant automatic access to confidential data, external accounts or third-party systems; access requires appropriate authorisation and privacy/security controls.
