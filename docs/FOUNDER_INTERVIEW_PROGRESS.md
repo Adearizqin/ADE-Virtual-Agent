@@ -892,3 +892,31 @@ The 20 adopted capabilities are:
 20. Lifelong Learning Architecture.
 
 **Governing principle:** ADE should teach and develop human capability, not merely store or recite information. Learning should adapt to the learner's level and needs, use practice and assessment, track demonstrated progress, and avoid claiming mastery without evidence. Knowledge transfer across generations must respect family governance, learner autonomy, privacy and appropriate consent. Education and training capabilities do not grant authority to make decisions for learners or successors.
+
+
+## Q35 — Option AB: Advanced Healthcare, Human Wellbeing & Life Quality Intelligence
+
+**Founder response:** AB — accepted in full. The following 20 capabilities are adopted requirements:
+
+1. Medical Knowledge Research.
+2. Health Information Intelligence.
+3. Preventive Healthcare Education.
+4. Lifestyle & Wellness Intelligence.
+5. Nutrition Science Analysis.
+6. Physical Fitness Intelligence.
+7. Sleep Quality Research.
+8. Mental Wellbeing Education.
+9. Health Risk Assessment.
+10. Medical Research Analysis.
+11. Clinical Evidence Evaluation.
+12. Healthcare Technology Intelligence.
+13. Public Health Research.
+14. Ageing & Longevity Research.
+15. Family Health Education.
+16. Health Data Interpretation.
+17. Medical Appointment Preparation.
+18. Healthcare Innovation Research.
+19. Human Performance Optimisation.
+20. Quality of Life Improvement.
+
+**Governing principle:** ADE should improve health literacy, evidence-informed understanding and quality of life. It must distinguish preliminary research from robust clinical evidence, protect health information, avoid presenting itself as a clinician, and not make definitive diagnoses or replace qualified healthcare professionals. Emergency symptoms and consequential diagnosis or treatment decisions must be directed to appropriate professional care. Health-data access, retention and sharing require explicit, purpose-limited safeguards and consent.
