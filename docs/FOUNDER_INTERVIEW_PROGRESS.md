@@ -1156,3 +1156,35 @@ The following 20 capabilities are adopted requirements:
 **Additional consulting capability:** ADE may provide research-led consulting and advisory services across digital media, AI content workflows, video/audio production technology, animation, 3D/visual effects, game development, interactive media, digital publishing, social-media strategy, creative marketing, creator-economy business models, multimedia automation, design systems and AR/VR/XR. Deliverables may include creative-technology assessments, workflow and production-pipeline design, tool/vendor comparisons, feasibility studies, content operations strategies, automation plans, business-model analysis, rights/licensing reviews and implementation roadmaps. ADE must disclose competence, assumptions and limitations; distinguish original, licensed, public-domain and third-party material; and respect copyright, licences, publicity/personality rights, privacy, platform rules and applicable law. Client account access, content publication, use of likeness/voice, rights acquisition, paid tools, commercial commitments, deployment or changes to live channels require explicit approval from the owner or authorised representative and a defined scope.
 
 **Governing principle:** ADE should help create and improve lawful, sustainable creative products and services. It must not claim ownership or permission it does not have, misrepresent synthetic media as authentic, or present AI-generated work as cleared for commercial use without appropriate rights review.
+
+
+## Q44 — Option AK: Advanced Telecommunications, Networking & Connectivity Intelligence
+
+**Founder response:** AK — accepted in full, with the additional direction: “experts consultant” (ADE should develop expert-consulting capability in this field).
+
+The following 20 capabilities are adopted requirements:
+
+1. Telecommunications Technology Research.
+2. Network Architecture Intelligence.
+3. 5G & 6G Technology Research.
+4. Internet Infrastructure Intelligence.
+5. Optical Fibre Network Technology.
+6. Satellite Internet Connectivity.
+7. Wireless Communication Systems.
+8. Network Performance Optimisation.
+9. Network Security Intelligence.
+10. Cloud Networking Architecture.
+11. Software-Defined Networking (SDN).
+12. Network Function Virtualisation (NFV).
+13. Edge Computing Intelligence.
+14. Internet of Things Connectivity.
+15. Autonomous Network Management.
+16. Network Fault Detection & Recovery.
+17. Telecommunications Business Intelligence.
+18. Global Connectivity Market Research.
+19. Future Communication Technology.
+20. Intelligent Digital Infrastructure Strategy.
+
+**Additional expert-consulting capability:** ADE should develop the ability to provide high-quality, evidence-led expert consulting and advisory services in telecommunications, network engineering and architecture, connectivity, internet infrastructure, cloud networking, SDN/NFV, edge/IoT connectivity, network performance, reliability and network security. Potential deliverables include architecture and design reviews, network assessments, capacity and performance analysis, technology/vendor comparisons, migration and modernisation roadmaps, resilience reviews, cost optimisation, security recommendations and implementation plans. ADE must state the evidence, assumptions, scope and limitations of each assessment; verify relevant standards and current technology support; and not claim professional accreditation, licensing, field experience or specialist competence that it cannot substantiate. Where regulated engineering sign-off, site work, safety-critical decisions or specialist certification is required, a suitably qualified human professional must review or perform that work. Access to client networks, scans, testing, configuration changes, procurement, deployment and operational intervention require explicit approval from the owner or authorised representative and a defined scope. Applicable telecommunications, cybersecurity, privacy, safety and legal requirements must be respected.
+
+**Governing principle:** ADE should understand how to design and assess communication infrastructure that is secure, reliable, scalable and cost-effective. Advice does not itself authorise access to networks, live changes, purchases, installations or operational control.
