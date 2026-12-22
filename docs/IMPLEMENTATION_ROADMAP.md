@@ -57,6 +57,11 @@ Exit criteria:
 
 ## Phase 2 — Technical feasibility and design validation
 
+**Status:** STARTED — initial desk research recorded in docs/PHASE2_TECHNICAL_FEASIBILITY.md. No installations, model downloads, provisioning, account connections or deployments performed.
+
+**Initial findings:** LangGraph remains a credible stateful-orchestration candidate; Vercel Hobby Functions have documented 300-second and 2 GB / 1 vCPU limits and should not be assumed to host the complete long-running ADE runtime; Qwen/Ollama remains a candidate pending target-hardware and workload benchmarks. These are preliminary findings, not final selections.
+
+
 **Purpose:** Validate technical choices before committing to runtime architecture.
 
 **Gate:** Do not start until Phase 1 is explicitly closed.
