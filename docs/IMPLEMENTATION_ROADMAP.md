@@ -328,3 +328,6 @@ Phase 1 remains incomplete pending remaining interview questions and reconciliat
 
 
 - **Q35 accepted — Option AB: Advanced Healthcare, Human Wellbeing & Life Quality Intelligence.** Twenty healthcare and wellbeing requirements are recorded in the Founder Interview Progress and Requirements Register. Health guidance must be evidence-calibrated, protect sensitive health information, and remain distinct from professional diagnosis and treatment.
+
+
+- **Q36 accepted — Option AC: Advanced Environmental, Sustainability & Global Resource Intelligence.** Twenty environmental and sustainability capabilities are recorded in the Founder Interview Progress and Requirements Register. Research, monitoring and forecasts must disclose source provenance, scope, uncertainty and material assumptions; modelled forecasts must not be represented as observed facts.
