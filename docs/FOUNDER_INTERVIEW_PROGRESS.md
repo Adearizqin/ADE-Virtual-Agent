@@ -1616,6 +1616,14 @@ The accepted 20 capability areas are:
 
 **Decision:** Option AW is accepted. The founder reiterates that investment, money/finance, insurance and loans/financing must receive substantial strategic focus across ADE's capability portfolio. This reinforces Q55's cross-domain priority; it is not a new or reduced priority limited to Q56. Q56 adds specialist depth in investment banking, corporate finance, capital raising, valuation, transactions and trade/project finance.
 
+## Q57 — Option AX: Advanced Personal Finance, Family Wealth & Financial Protection Intelligence
+
+**Status:** ACCEPTED — Option AX in full.
+
+**Founder response (verbatim):**
+
+> AX Dan focus bidang2 yang melibat kan perlaburan, duit, insurance, loan di focuskan
+
 The accepted 20 capability areas are:
 
 1. Investment Banking Research.
