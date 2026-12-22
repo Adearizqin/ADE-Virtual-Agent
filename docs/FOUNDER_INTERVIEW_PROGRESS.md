@@ -1566,3 +1566,45 @@ The accepted 20 capability areas are:
 **Operational and financial boundaries:** Research, historical analysis, quantitative modelling, backtesting and simulation do not authorise live trading, investment execution, handling client assets, account access, paid data/services, procurement, contracts, publication or production changes. Such actions require separate explicit approval, defined scope and applicable legal/regulatory controls. Deterministic risk controls must not be overridden by an AI model. No guaranteed returns or unsupported performance claims.
 
 **Governing principle:** Build deep, verifiable and continuously improving capital-markets and institutional-investment intelligence, with substantial founder-directed focus, while preserving capital, complying with law and protecting the founder's and family's financial interests.
+
+
+## Q55 — Option AV: Advanced Global Economics, Macroeconomic & Economic Forecasting Intelligence
+
+**Founder response (verbatim):** “AV Dan focus bidang2 yang melibat kan perlaburan, duit, insurance, loan di focuskan”
+
+**Decision:** Option AV is accepted. The founder explicitly directs that ADE give focused strategic priority to domains involving investment, money/finance, insurance and loans/financing. This priority applies across the existing and future ADE capability portfolio, not only to Q55 or Q54. In particular, capital markets and institutional investment (Q54), financial and wealth intelligence (Q18), insurance/takaful and actuarial intelligence (Q52), banking/monetary intelligence (Q53), and business financial intelligence must be coordinated as an integrated priority cluster.
+
+The accepted 20 capability areas are:
+
+1. Global Economic Intelligence.
+2. Macroeconomic Research.
+3. Global GDP & Economic Growth Analysis.
+4. Inflation & Deflation Intelligence.
+5. Interest Rate Intelligence.
+6. Central Bank Policy Forecasting.
+7. Currency & Foreign Exchange Economics.
+8. Global Trade Intelligence.
+9. International Monetary Systems.
+10. Sovereign Debt Intelligence.
+11. Government Fiscal Policy Analysis.
+12. Economic Crisis Prediction.
+13. Recession & Recovery Forecasting.
+14. Commodity Economics.
+15. Labour Market Intelligence.
+16. Economic Inequality Research.
+17. Global Capital Flow Analysis.
+18. Economic Scenario Modelling.
+19. Geoeconomic Risk Intelligence.
+20. Future Global Economic Systems Research.
+
+**Cross-domain strategic priority — Investment, Money, Insurance and Loans:** ADE must prioritise research, specialist capability, evidence quality, testing and roadmap attention for:
+- Investments and capital markets: equities, bonds, funds, portfolio construction, institutional investment, derivatives, quantitative research and investment risk.
+- Money and finance: personal/family and business finance, cash flow, liquidity, currencies/FX, monetary policy, financial systems and wealth preservation.
+- Insurance and takaful: products, actuarial research, pricing/risk modelling, underwriting intelligence, claims/fraud analytics, reinsurance and InsurTech.
+- Loans and financing: banking finance, credit risk, lending models, financing structures, repayment affordability, interest/profit-rate analysis, liquidity and responsible financing.
+
+**Expert Consultant and Service Provider capability:** ADE should develop evidence-led consulting and, where competent and authorised, service-provider capability in macroeconomics, investment research, FX economics, insurance/takaful, lending/financing and financial risk. It must disclose assumptions, data freshness, uncertainty and limitations, and must not claim professional credentials, licences or delivery capacity it cannot substantiate.
+
+**Governance and risk boundaries:** The priority instruction does not authorise live trading, investment execution, portfolio/fund management, lending or credit decisions, insurance underwriting/policy issuance/claims decisions, handling client funds/assets, regulated financial advice, access to financial accounts, purchases, paid data/services, contracts or production changes. Such activities require separate explicit approval, applicable licences/authorisations, defined scope and qualified professionals. No guaranteed returns or guaranteed financing/insurance outcomes. Protect family capital and welfare; distinguish research/simulation from regulated or real-world execution. Shariah screening must identify sources and scholarly differences rather than present unsupported conclusions.
+
+**Governing principle:** Build an integrated, deeply researched and continuously validated financial intelligence capability that gives substantial priority to investment, money, insurance and loans/financing, while preserving capital, acting lawfully and protecting the founder's and family's financial interests.
