@@ -283,3 +283,31 @@ The founder accepts **Option G — Advanced Persistent Knowledge Architecture**.
 **Guiding principle:** Models and technologies may change, but ADE's knowledge and experience must retain continuity, integrity and traceability.
 
 **Attribution note:** The founder's direct answer is preserved verbatim. The detailed Option G capabilities are recorded as the proposal accepted by that answer.
+
+
+## Q15 — Security and defence architecture
+
+**Status:** ANSWERED — founder accepted Option H.
+
+**Founder answer (verbatim):**
+
+> H
+
+The founder accepts **Option H — Advanced Autonomous Security & Defence Architecture**. ADE must include the following security and defence capabilities:
+
+1. **Independent Guard Engine** — security enforcement independent of the AI model being supervised.
+2. **Prompt Injection Defence** — detect and resist malicious or manipulative instructions embedded in prompts, documents, tools or retrieved content.
+3. **Multi-Agent Security Monitoring** — monitor agent behaviour, interactions and attempted boundary violations.
+4. **Identity and Access Control** — verify identities and enforce role-based access.
+5. **Permission Isolation** — keep agents, tools, data and execution environments within explicitly assigned permissions.
+6. **Secrets and Credential Protection** — protect keys, tokens, passwords and other sensitive credentials.
+7. **Data Integrity Verification** — detect unauthorised or unexpected changes to important data and records.
+8. **Behaviour Anomaly Detection** — identify unusual, suspicious or policy-inconsistent behaviour.
+9. **Cyberattack Detection and Response** — detect security incidents and follow a controlled response process.
+10. **Tamper-Evident Audit Trail** — preserve verifiable records of important events and actions.
+11. **Backup and Disaster Recovery** — support restoration after failures or security incidents.
+12. **Founder Emergency Override** — provide the founder with an emergency control path within the system's actual technical capabilities.
+
+**Core security principle:** Security enforcement must be independent of the AI model under review. An AI model or agent must not be able to disable, rewrite or bypass the controls that govern it.
+
+**Attribution note:** The founder's direct answer is preserved verbatim. The detailed Option H capabilities are recorded as the proposal accepted by that answer.
