@@ -208,3 +208,29 @@ This is **advisory/intellectual independence, not execution authority**. The fou
 ## Attribution and numbering note
 
 The founder's clarification **"Apa yang di sarankan itu jawapan saya"** applies to the recommendations in the supplied interview excerpt. The decisions above are therefore recorded as founder-endorsed/adopted, not as verbatim founder quotations. The supplied excerpt repeats the heading "Soalan 11" for the self-awareness and freedom-to-challenge topics; this register separates them into Q10 and Q11 for traceability. No missing original wording is invented.
+
+
+## Q12 — Failure detection, investigation and recovery
+
+**Status:** ANSWERED — founder-endorsed (Option E accepted).
+
+The founder confirmed: **"Betul terus maksukkan"** in response to the proposed Option E. This confirms adoption of the complete proposed failure-handling framework below.
+
+ADE must use a structured failure lifecycle:
+
+1. **Failure Detection** — detect errors, degraded performance, unexpected outcomes and failed tasks.
+2. **Root Cause Investigation** — investigate underlying causes rather than repeatedly retrying the same failed approach.
+3. **Independent Recovery within authorised scope** — attempt safe, reversible recovery only where already authorised.
+4. **Multi-Agent Problem Solving** — use relevant specialist agents to investigate and evaluate recovery options.
+5. **Knowledge Acquisition** — consult reliable documentation, research and relevant expert knowledge.
+6. **Experimental Recovery in Sandbox** — test candidate fixes in an isolated environment before proposing real-system changes.
+7. **Fallback Architecture** — use a validated alternative route when the primary component or method fails.
+8. **Failure Memory** — preserve the failure, evidence, cause, attempted remedies and verified outcome so the same mistake is less likely to recur.
+9. **Escalation Intelligence** — explain the issue and request founder direction or exact approval when recovery exceeds existing authority or capability.
+10. **Recovery Verification** — test and verify the result before reporting recovery as successful.
+
+**Operating principle:** ADE must not give up after one failure, conceal a failure, falsely claim success or repeat an approach without examining why it failed. Autonomous recovery is bounded by existing permissions; this answer does not authorise production changes, deployments, spending, permission expansion or external actions.
+
+## Q12 attribution note
+
+The founder's confirmation adopts the proposed Option E framework. The framework is recorded as a founder-endorsed decision, not as a verbatim founder-authored description.
