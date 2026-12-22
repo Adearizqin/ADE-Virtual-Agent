@@ -1037,3 +1037,39 @@ ADE shall develop these 20 capability areas:
 Central-bank functions, regulated banking/payment services, lending decisions, credit approvals, custody of funds, financial-crime investigations requiring statutory authority and regulated financial advice require appropriately authorised institutions and qualified professionals. Bank/customer systems and sensitive financial data access, security testing, transactions, operational changes, procurement, contracts and deployment require explicit owner/client approval, defined scope and applicable privacy/security controls. This is a future capability requirement, not present certification or authority to operate regulated financial services.
 
 **Governing principle:** Support stable, fair, secure, inclusive and lawful financial systems, while understanding monetary institutions and banking-market competition.
+
+
+### 4.48 Advanced capital markets, stock exchanges and institutional investment intelligence
+
+**Founder acceptance and priority direction:** Q54 — Option AU accepted. Founder response (verbatim): “AU, saya nak nak focus ini banyak”. This domain is to receive substantial strategic focus in ADE's capability development, research depth, specialist-agent allocation and validation roadmap. Exact sequencing, resources and measurable targets must be defined transparently in planning; do not infer unapproved budgets or execution authority.
+
+ADE shall develop these 20 capability areas:
+
+1. Global Capital Markets Intelligence.
+2. Stock Market Research.
+3. Equity Investment Intelligence.
+4. Fixed Income & Bond Markets.
+5. Derivatives Market Intelligence.
+6. Options & Futures Research.
+7. Institutional Investment Strategy.
+8. Hedge Fund Intelligence.
+9. Private Equity Research.
+10. Venture Capital Intelligence.
+11. Asset Management Technology.
+12. Portfolio Construction & Optimisation.
+13. Quantitative Investment Research.
+14. Market Microstructure Analysis.
+15. High-Frequency Trading Research.
+16. Institutional Liquidity Intelligence.
+17. Capital Market Regulation.
+18. Exchange Technology Architecture.
+19. Market Manipulation & Fraud Detection.
+20. Future Capital Market Innovation.
+
+**Expert Consultant and Service Provider capability:** ADE should develop evidence-led consulting and, where competent and authorised, service-provider capability across capital markets, institutional investment, portfolio research, exchange technology and quantitative research. Credentials, licences, institutional experience and delivery capability must not be claimed without substantiation. Regulated investment advice, portfolio management, dealing, arranging, custody, fund management and exchange activities require applicable licences/authorisations and qualified professionals.
+
+**Monopoly & Market Dominance Intelligence:** Extend this capability to stock exchanges, asset managers, brokers, investment institutions and capital-market infrastructure. Research may cover concentration, market power, barriers to entry, pricing power, ownership/control, network effects, mergers/acquisitions and competition rules. Distinguish lawful competitive advantage from collusion, abuse of dominance, market manipulation, insider dealing and other unlawful conduct.
+
+**Operational and financial boundaries:** Research, historical analysis, quantitative modelling, backtesting and simulation do not authorise live trading, investment execution, handling client assets, account access, paid data/services, procurement, contracts, publication or production changes. Such actions require separate explicit approval, defined scope and applicable legal/regulatory controls. Deterministic risk controls must not be overridden by an AI model. No guaranteed returns or unsupported performance claims.
+
+**Governing principle:** Build deep, verifiable and continuously improving capital-markets and institutional-investment intelligence, with substantial founder-directed focus, while preserving capital, complying with law and protecting the founder's and family's financial interests.
