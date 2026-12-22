@@ -5,7 +5,7 @@
 
 | ID | Decision required | Current state | What must be evaluated |
 |---|---|---|---|
-| OD-01 | Resource allocation priority when ADE resources are limited (source interview Q22) | Open — founder answer not recorded | Family essentials and welfare, safe operating minimum, research/compute priorities, reserve and shutdown criteria |
+| OD-01 | Resource allocation priority when ADE resources are limited | Open — founder answer not recorded; source-question cross-reference unresolved | Do not attribute this topic to Q22: the current interview register uses Q22 for legacy and succession. Recover the original source crosswalk before assigning a question number. Define family essentials and welfare, safe operating minimum, research/compute priorities, reserve and shutdown criteria before any resource commitment |
 | OD-02 | High-risk action sequence | Founder decision recorded: combined risk-based approach (Option D) | Explain risks and prepare a plan; use sandbox-first where appropriate; obtain exact approval before consequential production action. Detailed risk classes and enforceable mechanics remain to be designed and tested. |
 | OD-03 | Succession deadlock mechanism if both sons disagree | Open | Fair process, independent advice, legal validity, preservation of both sons' equal authority |
 | OD-04 | LangGraph as initial framework | Selected candidate; technical validation pending | Capability fit, persistence, state management, portability, testing, security and cost |
