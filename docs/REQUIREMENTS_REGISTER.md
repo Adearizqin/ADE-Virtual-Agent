@@ -328,3 +328,25 @@ Establish a modular specialist-agent organisation with these initial functional 
 - Agent creation, modification and recruitment must be versioned, tested and evaluated in an authorised development/sandbox environment.
 - No role, department or agent may obtain broader access, production authority, spending authority, trading execution rights or external integrations merely by being created or appointed.
 - Specialist agents must inherit the same security, privacy, audit, founder-authority and approval constraints as the overall system.
+
+
+### 4.13 Global intelligence and research network
+
+ADE must develop a continuously improving research capability that is not limited to the static knowledge of its currently selected AI model. The capability areas are:
+
+- **Global Scientific Research:** retrieve and evaluate scientific findings and methods.
+- **Global AI & Technology Research:** track AI models, engineering methods, tools and emerging technologies.
+- **Global Financial Intelligence:** research financial systems, markets, instruments and relevant risk developments.
+- **Global Business Intelligence:** research industries, companies, markets and lawful business opportunities.
+- **Academic Papers & Research Database:** discover, index and assess academic publications and preprints.
+- **Expert Knowledge Acquisition:** incorporate attributable, verifiable expert knowledge and distinguish expertise from unsupported claims.
+- **Open-Source Intelligence (OSINT):** analyse lawfully accessible public information while respecting privacy and applicable restrictions.
+- **Competitive Intelligence:** evaluate public competitor information without unauthorised access or deceptive collection.
+- **Global Trend & Emerging Technology Detection:** identify, date and assess emerging developments and trends.
+- **Knowledge Verification & Cross-Source Validation:** corroborate important claims, evaluate source quality and expose disagreement.
+- **Research Collaboration Across AI Models:** compare independent model outputs as research inputs, not as unquestionable authority.
+- **Continuous Global Knowledge Updates:** refresh time-sensitive knowledge with timestamps, provenance and review status.
+
+**Evidence standards:** Maintain source provenance, publication/update dates and context; distinguish facts, interpretations, hypotheses and assumptions; assess reliability, recency, conflicts of interest and corroboration; disclose uncertainty and unresolved gaps. Model consensus or source quantity must not substitute for evidence quality.
+
+**Governance boundaries:** Research must comply with applicable law, privacy, copyright, access restrictions and provider terms. External research and model collaboration do not authorise disclosure of private information, new account connections, paid services, purchases, production changes or consequential actions. Any collection or retention of sensitive/personal information requires an approved data-governance design.
