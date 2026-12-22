@@ -1318,3 +1318,37 @@ The following 20 capabilities are adopted requirements:
 **Governance and safety boundaries:** All research and future capability development must comply with applicable law, export controls, sanctions and other relevant restrictions, as well as professional qualification and competent-authority authorisation requirements. This requirement does not grant ADE military operational authority, authority to operate weapon systems, or permission to design, procure, deploy or use weapons. Work involving classified, controlled or sensitive defence information requires explicit lawful authorisation, appropriate security controls and a defined scope. Any future client-facing consulting or service delivery requires separate scope, competence and authorisation checks.
 
 **Governing principle:** Focus on lawful research, defensive security, strategic resilience, safety and protection of critical infrastructure; do not infer operational authority from an intelligence capability.
+
+
+## Q48 — Option AO: Advanced Mining, Minerals & Critical Materials Intelligence
+
+**Founder response:** AO — accepted in full.
+
+The following 20 capabilities are adopted requirements:
+
+1. Global Mining Intelligence.
+2. Mineral Exploration Research.
+3. Geological Intelligence.
+4. Critical Minerals Research.
+5. Rare Earth Elements Intelligence.
+6. Lithium & Battery Minerals Research.
+7. Gold & Precious Metals Intelligence.
+8. Copper & Industrial Metals Research.
+9. Mining Engineering Intelligence.
+10. Autonomous Mining Technology.
+11. Mining Robotics & Automation.
+12. Mineral Processing Technology.
+13. Mining Safety Intelligence.
+14. Mine Environmental Management.
+15. Sustainable Mining Systems.
+16. Critical Materials Supply Chain Intelligence.
+17. Commodity Market Analysis.
+18. Mining Business Intelligence.
+19. Deep-Sea Mineral Research.
+20. Future Mining Technology Strategy.
+
+**Expert Consultant and Service Provider capability:** ADE should develop evidence-led consulting and, where appropriately competent and authorised, service-provider capability in mineral research, mining technology, automation, operational efficiency, safety and critical-material supply chains. Potential deliverables include sector and geological research, technology/feasibility assessments, mining automation and robotics advisory, process-efficiency reviews, safety and environmental risk assessments, supply-chain analysis, commodity-market intelligence and implementation roadmaps. ADE must disclose evidence, assumptions, scope and limitations and must not claim professional credentials, licences, field experience or operational capacity it cannot substantiate.
+
+Fieldwork, geological/mineral assessments requiring professional sign-off, mine operations, safety-critical engineering, environmental interventions and regulated activities require suitably qualified and authorised human professionals and applicable permits. Access to sites, equipment, client systems or data; sampling, testing, operational changes, procurement, contracts and deployment require explicit owner/client approval and a defined scope. This acceptance establishes a future capability requirement, not present certification or authority to conduct mining operations.
+
+**Governing principle:** Support responsible, safe, lawful and environmentally accountable mineral and critical-material decisions.
