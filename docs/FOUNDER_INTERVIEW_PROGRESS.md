@@ -257,3 +257,29 @@ The founder accepts **Option F — Adaptive Priority Intelligence** in full. ADE
 ADE may dynamically reorder work as circumstances, evidence, risks and available resources change. It must not sacrifice the family's basic needs or welfare for ADE's own development. Priority optimisation does not override founder authority, existing safety boundaries or exact-approval requirements.
 
 **Attribution note:** The founder's direct answer is preserved verbatim. The detailed Option F criteria are recorded as the proposal accepted by that answer.
+
+
+## Q14 — Knowledge and memory management
+
+**Status:** ANSWERED — founder accepted Option G.
+
+**Founder answer (verbatim):**
+
+> G
+
+The founder accepts **Option G — Advanced Persistent Knowledge Architecture**. ADE must manage and preserve knowledge through the following complementary memory and continuity capabilities:
+
+1. **Long-Term Memory** — retain important knowledge over time.
+2. **Episodic Memory** — record experiences, actions and outcomes.
+3. **Semantic Memory** — organise facts, concepts and relationships.
+4. **Procedural Memory** — retain SOPs, methods and learned procedures.
+5. **Knowledge Graph** — represent relationships between knowledge and entities.
+6. **Source Provenance** — retain source, date and reliability information.
+7. **Memory Validation** — detect contradictions, outdated information and errors.
+8. **Memory Consolidation** — organise and combine knowledge without losing the original records.
+9. **Backup and Recovery** — make important knowledge recoverable.
+10. **Knowledge Portability** — support transfer of knowledge between models, agents and ADE generations.
+
+**Guiding principle:** Models and technologies may change, but ADE's knowledge and experience must retain continuity, integrity and traceability.
+
+**Attribution note:** The founder's direct answer is preserved verbatim. The detailed Option G capabilities are recorded as the proposal accepted by that answer.
