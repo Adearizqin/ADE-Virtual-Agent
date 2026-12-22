@@ -4,14 +4,14 @@ A new, standalone ADE agent project. This repository is intentionally isolated f
 
 ## Project status
 
-**Phase:** Foundation / pre-implementation  
+**Phase:** Phase 1 documentation/design gate closed (PASS); Phase 2 technical feasibility research authorised  
 **Primary orchestration framework:** LangGraph (selected; compatibility and version validation pending)  
 **Initial hosting candidate:** Vercel (not configured; deployment not authorized)  
 **Model route to evaluate:** Qwen through Ollama on an existing ADE VPS, subject to compatibility, security, and cost validation  
 **Cost principle:** RM0/free-first  
 **Trading mode:** Research, analysis, simulation and backtesting only; no live execution.
 
-No production agent, model connection, VPS connection, database, deployment, or external integration is implemented by this initial commit.
+No production agent, model connection, VPS connection, database, deployment, or external integration is implemented. Phase 1 closure confirms the documentation/design baseline only; it does not certify working capabilities.
 
 ## Non-negotiable project boundaries
 
