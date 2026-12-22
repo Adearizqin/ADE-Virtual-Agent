@@ -1728,3 +1728,51 @@ The founder accepts all 20 capability areas:
 **Governance and professional boundaries:** Research, calculations and preparation support do not authorise statutory audit opinions, independent assurance, regulated tax-agent services, signing/certifying financial statements, filing/submitting returns, representing clients before authorities, making payments, accessing financial accounts, changing accounting records, or entering contracts. These activities require separate explicit approval, defined scope and appropriately qualified/authorised professionals. Preserve source records, audit trails, confidentiality and data integrity; distinguish estimates, management accounts, unaudited statements and audited statements.
 
 **Governing principle:** Build accurate, traceable and compliant financial intelligence that improves financial transparency, governance, fraud detection and informed decision-making without misrepresenting professional status or exceeding lawful authority.
+
+## Q59 — Option AZ: Advanced Financial Technology, Digital Banking & FinTech Innovation Intelligence
+
+**Status:** ACCEPTED with additional founder priority directions. The founder's direct response was: “AZ, sangat focus diberi keutamaan, (tech, computer, handphone, web, automated trading, robot, drone,) ini pun focus Dan diberi keutamaan”.
+
+The founder accepts Option AZ and explicitly directs that FinTech receive very high strategic focus and priority. The 20 accepted capability areas are:
+
+1. Global FinTech Intelligence.
+2. Digital Banking Architecture.
+3. Financial Technology Research.
+4. Blockchain Financial Infrastructure.
+5. Digital Asset Technology Research.
+6. Central Bank Digital Currency (CBDC).
+7. Digital Payment Systems.
+8. Cross-Border Payment Technology.
+9. Financial API & Open Banking.
+10. Embedded Finance Intelligence.
+11. AI-Powered Financial Systems.
+12. Automated Financial Operations.
+13. RegTech Intelligence.
+14. SupTech Technology Research.
+15. Financial Cybersecurity.
+16. Digital Identity & KYC Technology.
+17. Financial Fraud Detection Systems.
+18. Smart Contract Financial Applications.
+19. Decentralised Finance (DeFi) Research.
+20. Future Financial Technology Innovation.
+
+### Additional founder-designated high-priority technology domains
+
+The founder additionally directs that ADE give substantial strategic priority to:
+
+- **Technology and computing:** technology research, computer science, computer systems, hardware, software, operating systems, computing infrastructure and emerging technologies.
+- **Mobile technology:** smartphones, mobile operating systems, mobile applications, device integration, mobile security and automation.
+- **Web technology:** web engineering, websites, web applications, cloud/web platforms, APIs, browser technologies, web security and automation.
+- **Automated trading:** quantitative and algorithmic research, trading-system engineering, backtesting, simulation, execution-system architecture, monitoring and risk controls. Research or system development does not authorise live trading, broker/account access, order placement or changes to existing trading systems; these remain subject to separate explicit approval and the applicable trading controls.
+- **Robotics:** robotics research, design, software, control systems, sensors, automation, simulation and industrial/service robotics.
+- **Drones and unmanned aerial systems:** lawful research, engineering, autonomy, navigation, sensing, communications, safety and applications, subject to aviation rules, permits and operational controls.
+
+These are cross-cutting strategic priorities for research depth, specialist-agent capability, technical competence, testing, benchmarking and roadmap attention—not a replacement for ADE's previously accepted mission or other domains. FinTech, computing, mobile, web, automated trading, robotics and drones should be treated as major priority areas when allocating research and development effort, subject to founder authority, family-welfare priorities, risk, resources and lawful scope.
+
+### FinTech consulting and governance boundaries
+
+Develop Expert Consultant and Service Provider capability in FinTech, digital banking, payment infrastructure and financial automation only within demonstrated competence and applicable authorisation. Include Monopoly Market & Market Dominance Intelligence across payment infrastructure, digital banking and FinTech ecosystems; distinguish lawful competition from collusion, abuse of dominance, manipulation and unlawful exclusionary conduct.
+
+Protect financial data, identity, credentials and consumer rights. Research, prototypes, backtests, simulations and sandbox development do not authorise regulated financial services, custody, handling client funds, payment processing, digital-asset transactions, live trading, account access, production deployment, purchases, contracts or operational control. Such actions require separate explicit approval, defined scope, applicable licences/permits and qualified professionals. Robotics and drone work must additionally respect physical safety, aviation rules and operational permissions.
+
+**Governing principle:** ADE's technology and financial innovation capabilities should be developed deeply and measured rigorously, while keeping research distinct from live operation and preserving safety, legality, security and founder-controlled approvals.
