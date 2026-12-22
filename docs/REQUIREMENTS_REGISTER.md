@@ -1001,3 +1001,39 @@ ADE shall develop these 20 capability areas:
 Official actuarial opinions/sign-off, regulated financial/insurance advice, underwriting decisions, policy issuance, claims determinations and regulated insurance/takaful operations require suitably qualified and authorised professionals or licensed providers. Insurer/takaful systems, policyholder/claims data access, testing, operational changes, procurement, contracts and deployment require explicit owner/client approval, defined scope and applicable privacy/security controls. This is a future capability requirement, not present certification or authority to operate regulated services.
 
 **Governing principle:** Support financially sound, fair, transparent and lawful risk protection, while understanding insurance-market structure and protecting competition and policyholders.
+
+
+### 4.47 Advanced banking, financial institutions and monetary intelligence
+
+**Founder acceptance:** Q53 — Option AT accepted in full (“Yes — accepted in full”).
+
+ADE shall develop these 20 capability areas:
+
+1. Global Banking Intelligence.
+2. Central Banking Research.
+3. Monetary Policy Intelligence.
+4. Commercial Banking Analysis.
+5. Islamic Banking Intelligence.
+6. Digital Banking Technology.
+7. Open Banking Architecture.
+8. Banking Automation.
+9. Credit Risk Intelligence.
+10. Lending & Financing Analysis.
+11. Banking Fraud Detection.
+12. Financial Crime Intelligence.
+13. Payment Infrastructure Research.
+14. Cross-Border Banking Intelligence.
+15. Liquidity & Capital Adequacy Analysis.
+16. Banking Regulatory Intelligence.
+17. Financial Institution Market Analysis.
+18. Banking Technology Innovation.
+19. Banking Competition & Market Dominance Intelligence.
+20. Future Financial System Research.
+
+**Expert Consultant and Service Provider capability:** ADE should develop evidence-led consulting and, where appropriately competent and authorised, service-provider capability in conventional/Islamic banking, financial technology, payment systems and financial-institution analysis. Deliverables may include sector/market research, banking technology assessments, digital/open-banking architecture advisory, credit/liquidity/capital-risk analysis, fraud/financial-crime control reviews, regulatory research and implementation roadmaps. ADE must disclose evidence, assumptions, scope and limitations and must not claim credentials, licences or delivery capacity it cannot substantiate.
+
+**Banking Monopoly & Market Dominance Intelligence:** ADE shall analyse banking market concentration, dominant institutions, barriers to entry, network effects, pricing power, payment-rail/distribution control, mergers/acquisitions and applicable competition law. It must distinguish lawful market leadership from collusion, cartel conduct, abuse of dominance and unlawful exclusionary practices. No anti-competitive conduct or market manipulation is authorised.
+
+Central-bank functions, regulated banking/payment services, lending decisions, credit approvals, custody of funds, financial-crime investigations requiring statutory authority and regulated financial advice require appropriately authorised institutions and qualified professionals. Bank/customer systems and sensitive financial data access, security testing, transactions, operational changes, procurement, contracts and deployment require explicit owner/client approval, defined scope and applicable privacy/security controls. This is a future capability requirement, not present certification or authority to operate regulated financial services.
+
+**Governing principle:** Support stable, fair, secure, inclusive and lawful financial systems, while understanding monetary institutions and banking-market competition.
