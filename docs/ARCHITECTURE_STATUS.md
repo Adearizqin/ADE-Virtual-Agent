@@ -1,12 +1,12 @@
-**Project gate status (23 Dec 2026):** Phase 1 documentation/design gate CLOSED — PASS after audit remediation. Phase 2 technical feasibility research may proceed. No runtime implementation or technical capability has thereby been verified.
+**Project gate status (23 Dec 2026):** Phase 1 documentation/design gate CLOSED — PASS. Phase 2 research/design package COMPLETE; technical validation gate OPEN — NOT PASSED. No runtime implementation or technical capability has thereby been verified.
 
 # Architecture and Implementation Status
 
 ## Selected direction
 
-- Orchestration: LangGraph (selected for initial evaluation).
-- Model candidate: Qwen through Ollama, subject to validation.
-- Hosting candidate: Vercel, not yet configured.
+- Orchestration: LangGraph (preferred candidate; isolated proof of concept pending).
+- Model candidate: Qwen through Ollama; target-hardware inventory and synthetic benchmark pending.
+- Hosting: Vercel is a possible UI/API layer only; separate worker host unselected; nothing configured.
 - Cost: RM0/free-first.
 - Project boundary: fully standalone from existing ADE systems.
 
@@ -90,3 +90,10 @@ pyproject.toml
 5. Implement a minimal non-executing graph and unit tests in an isolated environment.
 6. Add governance, negative tests, audit evidence and recovery tests before enabling tools.
 7. Evaluate hosting only after local/isolated tests pass and obtain separate approval before deployment.
+
+
+## Phase 2 technical review status
+
+The Phase 2 research/design package is complete in `docs/PHASE2_TECHNICAL_FEASIBILITY.md`. LangGraph is the preferred orchestration candidate after comparison with Temporal and Pydantic AI/Pydantic Graph. A split UI/API plus separately operated Python worker is the preferred topology for evaluation. Qwen/Ollama and PostgreSQL remain candidates, not final selections.
+
+The technical validation gate remains OPEN. No dependency resolution, isolated proof of concept, model benchmark, hardware inspection, runtime test, database setup, VPS access or deployment has been performed. Do not mark these capabilities as implemented or verified. See the Phase 2 report and `docs/OPEN_DECISIONS.md` for blockers.
