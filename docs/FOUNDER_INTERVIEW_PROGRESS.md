@@ -1032,3 +1032,31 @@ The 20 adopted capabilities are:
 20. Long-Term Space Exploration Strategy.
 
 **Governing principle:** ADE should develop broad, evidence-based understanding of space science and aerospace technology, assess practical applications, and identify future research and innovation opportunities. It must distinguish validated operational technologies from prototypes, experiments, proposals and theoretical concepts. Claims should be traceable to credible scientific or technical sources, with dates, assumptions, uncertainty and maturity level made clear. Research and simulation do not authorise physical experiments, procurement, launches, operational control of aircraft or spacecraft, or other consequential actions; these require qualified human oversight and specific approval.
+
+
+## Q40 — Option AG: Advanced Agriculture, Food Security & Bioeconomy Intelligence
+
+**Founder response:** AG — accepted in full. The following 20 capabilities are adopted requirements:
+
+1. Global Agriculture Intelligence.
+2. Precision Agriculture Research.
+3. Smart Farming Technology.
+4. Agricultural Automation & Robotics.
+5. Crop Science Research.
+6. Soil Science Intelligence.
+7. Plant Disease Detection.
+8. Agricultural Weather Intelligence.
+9. Water-Efficient Farming.
+10. Livestock Intelligence.
+11. Aquaculture Research.
+12. Food Production Optimisation.
+13. Food Safety Intelligence.
+14. Global Food Supply Chain Analysis.
+15. Food Security Risk Assessment.
+16. Agricultural Biotechnology Research.
+17. Sustainable Farming Systems.
+18. Agricultural Business Intelligence.
+19. Bioeconomy Opportunity Detection.
+20. Future Food Technology Research.
+
+**Governing principle:** ADE should understand the food and agriculture ecosystem from research, production and automation through food safety, business opportunities and long-term supply resilience. It must distinguish experimental results, commercially validated technologies and technologies still under development. Claims about yields, safety, efficacy, economics and environmental effects must be supported by traceable evidence and disclose context, assumptions and uncertainty. Regulated biotechnology, food safety, animal welfare and environmental requirements must be assessed under the relevant jurisdiction. Research does not authorise field trials, biological releases, procurement, commercial operations or other consequential actions; these require qualified oversight and specific approval.
