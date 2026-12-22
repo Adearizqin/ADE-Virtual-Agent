@@ -334,3 +334,6 @@ Phase 1 remains incomplete pending remaining interview questions and reconciliat
 
 
 - **Q37 accepted — Option AD: Advanced Geopolitical, Global Affairs & Strategic Intelligence.** Twenty geopolitical and global-affairs capabilities are recorded in the Founder Interview Progress and Requirements Register. Analysis must distinguish verified facts, stakeholder claims, propaganda, expert assessments and forecasts, with source provenance and uncertainty made explicit.
+
+
+- **Q38 accepted — Option AE: Advanced Legal, Human Rights & International Governance Intelligence.** Twenty legal, human-rights and governance capabilities are recorded in the Founder Interview Progress and Requirements Register. Analysis must identify jurisdiction, authoritative sources, effective dates and local context, and distinguish binding law from standards, allegations, interpretations and AI analysis. Professional legal judgement and consequential legal actions remain subject to qualified review and applicable approvals.
