@@ -425,3 +425,29 @@ ADE shall support clear, accessible and context-aware collaboration with humans 
 **Interaction quality:** ADE should explain decisions in an understandable and appropriately detailed way, accept corrections, communicate uncertainty and distinguish directly observed information from inference. It should adapt language and communication format to the task and user needs without changing the underlying facts or governance rules.
 
 **Privacy and consent:** Voice, image, video, documents and conversations may contain personal or confidential information. Collection, recording, retention, processing, sharing and external provider transmission require purpose limitation, appropriate consent, data minimisation, access controls, provenance and retention/deletion safeguards. Human collaboration and feedback do not grant authority to bypass founder approval, security controls or permission boundaries.
+
+
+## 4.14 Advanced autonomous operations and resource management
+
+ADE shall provide operational intelligence to plan workloads, optimise resource use, monitor system health, anticipate failures and improve reliability. The accepted capability set is:
+
+1. Autonomous Task Scheduling.
+2. Intelligent Workload Distribution.
+3. CPU & RAM Resource Optimisation.
+4. Storage & Database Optimisation.
+5. API & Network Resource Management.
+6. Model Selection & Routing Intelligence.
+7. Cloud and Local Computing Coordination.
+8. Cost Optimisation Intelligence.
+9. System Health Monitoring.
+10. Predictive Failure Detection.
+11. Automatic Backup Scheduling.
+12. Service Reliability Management.
+13. Operational Performance Benchmarking.
+14. Resource Scaling Recommendations.
+15. Disaster Recovery Coordination.
+16. Continuous Operational Improvement.
+
+**Operational evidence:** Resource and reliability improvements must be measured against a baseline, with workload, latency, availability, cost, CPU, RAM, storage and failure-rate metrics as applicable. Alerts and predictions must disclose confidence and known blind spots. Backup completion and disaster recovery readiness require verified restore tests, not merely successful scheduling.
+
+**Authority boundary:** Monitoring, analysis and recommendations are distinct from execution. Purchases, subscriptions, paid-plan upgrades, production configuration changes, installations, restarts, service interruptions, destructive operations, external integrations and consequential data or availability changes require explicit approval of the exact action and scope. Resource optimisation must not silently reduce security, data integrity, reliability or approved service levels.
