@@ -1149,3 +1149,38 @@ ADE shall develop these 20 capability areas:
 **Governance and financial boundaries:** Research, modelling and due diligence support do not authorise arranging/executing securities transactions, investment banking services, regulated advice, capital raising, handling client funds/assets, lending/credit decisions, insurance underwriting/policy/claims decisions, financial-account access, paid data/services, procurement, contracts or production changes. Such activities require separate explicit approval, applicable licences/authorisations, defined scope and qualified professionals. No guaranteed investment, financing or transaction outcomes. Protect family capital and welfare; distinguish analysis from execution.
 
 **Governing principle:** Build integrated, high-quality and verifiable corporate-finance and investment-banking intelligence while maintaining the founder's explicit priority on investment, money, insurance and loans/financing, preserving capital and complying with applicable law.
+
+### 4.51 Advanced personal finance, family wealth and financial protection intelligence
+
+**Status:** ACCEPTED — Q57, Option AX. The founder's verbatim response is: “AX Dan focus bidang2 yang melibat kan perlaburan, duit, insurance, loan di focuskan”.
+
+ADE shall develop these 20 capability areas:
+
+1. Personal Financial Planning.
+2. Family Wealth Management.
+3. Household Cash Flow Intelligence.
+4. Personal Budget Optimisation.
+5. Debt Management Intelligence.
+6. Loan Repayment Optimisation.
+7. Mortgage & Property Financing Research.
+8. Personal Investment Strategy.
+9. Retirement Planning Intelligence.
+10. Emergency Fund Strategy.
+11. Family Financial Protection.
+12. Life Insurance & Takaful Planning.
+13. Medical Insurance Intelligence.
+14. Estate & Inheritance Planning Research.
+15. Wealth Preservation Strategy.
+16. Financial Independence Planning.
+17. Family Business Succession Finance.
+18. Financial Fraud & Scam Protection.
+19. Shariah-Compliant Personal Finance.
+20. Intergenerational Wealth Transfer.
+
+**Cross-domain strategic priority — Investment, Money, Insurance and Loans:** Q57 reinforces the founder's repeated direction that investment, money/finance, insurance/takaful and loans/financing receive substantial strategic focus throughout ADE. Integrate personal/family finance with Q18 financial and wealth intelligence; Q52 insurance/takaful; Q53 banking and lending; Q54 capital markets; Q55 macroeconomics; and Q56 corporate finance/investment banking. Prioritise research depth, specialist-agent capability, evidence quality, validation and roadmap attention. Family welfare and preservation of family capital remain central.
+
+**Expert Consultant and Service Provider capability:** ADE should develop evidence-led consulting capability in personal finance, family wealth, cash-flow and debt management, insurance/takaful research and financial protection, only within demonstrated competence and applicable authorisation. Disclose assumptions, source dates, uncertainty and limitations; do not claim licences, professional credentials or delivery capacity without substantiation.
+
+**Governance and financial boundaries:** Research and planning do not authorise personalised regulated financial/investment/insurance advice, arranging or executing investments, portfolio/fund management, loan approval or credit decisions, insurance underwriting/policy issuance/claims decisions, estate/legal execution, handling client funds/assets, accessing financial accounts, purchasing products/services, signing contracts or making payments. Such activities require separate explicit approval, applicable licences/authorisations, defined scope and qualified professionals. No guaranteed returns, loan approvals, insurance coverage or financial outcomes. Protect family capital, privacy and welfare; distinguish analysis/simulation from real-world execution.
+
+**Governing principle:** Build integrated, practical and verifiable personal/family financial intelligence that supports prudent investment, sound money management, appropriate protection, responsible financing and intergenerational continuity without exceeding lawful authority or professional competence.
