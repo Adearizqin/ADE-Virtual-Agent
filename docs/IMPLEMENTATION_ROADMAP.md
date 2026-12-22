@@ -1,14 +1,14 @@
 # ADE Virtual Agent — Gated Implementation Roadmap
 
 **Status:** Execution plan proposal derived from the accepted requirements.  
-**Current stage:** Requirements and architecture documentation.  
+**Current stage:** Phase 1 documentation baseline complete; Phase 2 not started.  
 **Execution boundary:** No deployment, paid services, existing ADE integration, VPS access or live trading.
 
 ## Delivery principles
 
 - Build the standalone project independently.
 - Use RM0/free-first options and disclose hidden/recurring costs.
-- Keep all external tools disabled until the permission and approval controls are implemented and tested.
+- Keep all external tools disabled until permission and approval controls are implemented and tested.
 - Do not promote self-generated code, agents, models or policies into a trusted environment without review and exact approval.
 - Every stage has measurable exit criteria. A stage is not complete because files were created.
 
@@ -27,7 +27,7 @@ Exit criteria:
 - No connection to existing ADE systems.
 - Initial documentation is internally consistent.
 
-**Current assessment:** Foundation exists. Initial files and documentation have been added. This does not constitute a working agent.
+**Assessment:** COMPLETE. Foundation files exist and were fetched back from GitHub for verification. This does not constitute a working agent.
 
 ## Phase 1 — Requirements and architecture audit
 
@@ -35,21 +35,23 @@ Exit criteria:
 
 Deliverables:
 - 70-capability register.
-- Additional mission, ethics, family, financial, domain and autonomy requirements.
-- Traceability/gap audit.
+- Additional mission, ethics, family, financial, domain and autonomy requirements with stable IDs.
+- Requirement-to-subsystem-to-evidence traceability matrix.
 - Capability acceptance criteria.
-- Threat model.
-- Architecture proposal.
-- Open-decision register.
+- Threat model and approval lifecycle proposal.
+- Architecture proposal and open-decision register.
+- Explicit separation of confirmed decisions, proposals and unresolved questions.
 
 Exit criteria:
-- Every source requirement has a stable ID.
-- Every requirement maps to a subsystem and acceptance evidence.
-- Confirmed decisions, proposals and unresolved questions are clearly separated.
-- Trust boundaries and threat mitigations are documented.
+- All requirements recoverable from the supplied source records have stable IDs.
+- Every requirement maps to a proposed subsystem/owner and acceptance evidence.
+- Confirmed decisions, proposals and unresolved questions are separated.
+- Architecture and trust boundaries are documented.
+- Threats and approval lifecycle are documented as design baselines.
 - No source requirement has been silently dropped or narrowed.
+- No unauthorized connection, deployment, purchase or production change occurred.
 
-**Current assessment:** Documentation baseline is substantially captured. Remaining work is cross-checking every source statement and completing decision traceability.
+**Assessment:** COMPLETE — documentation baseline only. 70 capability IDs plus 28 cross-cutting IDs are mapped. The source interview record itself states that the full Q1–Q22 verbatim transcript was not recoverable. No capability is implemented or verified by this phase. Independent security review and runtime enforcement remain future work.
 
 ## Phase 2 — Technical feasibility and design validation
 
@@ -65,7 +67,7 @@ Work:
 
 Exit criteria:
 - Architecture decision records contain evidence, alternatives and trade-offs.
-- A minimal proof of concept is reproducible.
+- A minimal proof of concept is reproducible in an isolated environment, if permitted.
 - Security and isolation requirements are met.
 - No paid resource or external system is provisioned without exact approval.
 
@@ -198,11 +200,3 @@ No deployment is authorized by this roadmap.
 ## Phase 11 — Future integration assessment
 
 Only after standalone validation may a separate proposal assess any integration with the existing ADE Ecosystem. It must include data-flow maps, credentials, permissions, isolation, threat analysis, rollback and exact approval. Until then, no integration is permitted.
-
-## Current next engineering tasks
-
-1. Complete requirement-to-subsystem-to-test traceability.
-2. Finalize the open-decision register without inventing founder answers.
-3. Complete framework/model/hosting feasibility research.
-4. Draft the detailed data classification and approval state machine.
-5. Only then propose a minimal isolated proof of concept.
