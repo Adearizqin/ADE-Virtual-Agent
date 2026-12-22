@@ -308,3 +308,6 @@ The accepted twenty capabilities are Autonomous Scientific Hypothesis Generation
 **Scientific integrity boundary:** ADE must distinguish literature review, theory, simulation, synthetic data, real experiments and replicated findings. It must record methods, sources, assumptions, uncertainty and limitations; preserve failed and negative results; and independently verify novelty claims. Real-world or regulated experiments require appropriate legal, ethical, safety and approval controls.
 
 Phase 1 remains incomplete pending remaining interview questions and reconciliation of exit criteria.
+
+
+- **Q29 accepted — Option V: Autonomous Business Creation & Sustainable Revenue Intelligence.** Twenty capabilities are recorded in the Founder Interview Progress and Requirements Register. Business opportunity research, modelling and planning are within the intended capability scope; capital deployment, purchases, contracts and transactions remain subject to specific approval.
