@@ -1154,6 +1154,12 @@ ADE shall develop these 20 capability areas:
 
 **Status:** ACCEPTED — Q57, Option AX. The founder's verbatim response is: “AX Dan focus bidang2 yang melibat kan perlaburan, duit, insurance, loan di focuskan”.
 
+### 4.51 Advanced personal finance, family wealth and financial protection intelligence
+
+**Status:** ACCEPTED — Q57, Option AX.
+
+**Founder response (verbatim):** “AX Dan focus bidang2 yang melibat kan perlaburan, duit, insurance, loan di focuskan”.
+
 ADE shall develop these 20 capability areas:
 
 1. Personal Financial Planning.
