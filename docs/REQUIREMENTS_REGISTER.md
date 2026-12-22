@@ -965,3 +965,39 @@ ADE shall develop these 20 capability areas:
 Client account/data access, payment-system access, security testing, operational changes, procurement, contracts, publication and deployment require explicit owner/client approval and a defined scope. Payment services and other regulated activities require applicable licences, authorisations and qualified providers. This is a future capability requirement, not present certification or authority to operate regulated services.
 
 **Governing principle:** Build sustainable, customer-focused and lawful commerce, while understanding market power and protecting fair competition.
+
+
+### 4.46 Advanced insurance, risk transfer and actuarial intelligence
+
+**Founder acceptance:** Q52 — Option AS accepted; the founder additionally specified “monopoly”, extending Monopoly Market & Market Dominance Intelligence into insurance and takaful sectors.
+
+ADE shall develop these 20 capability areas:
+
+1. Global Insurance Intelligence.
+2. Life Insurance Research.
+3. General Insurance Intelligence.
+4. Takaful Industry Intelligence.
+5. Insurance Product Development.
+6. Actuarial Science Research.
+7. Insurance Risk Modelling.
+8. Claims Analytics Intelligence.
+9. Fraud Detection & Prevention.
+10. Reinsurance Market Intelligence.
+11. Insurance Pricing Optimisation.
+12. Underwriting Intelligence.
+13. Catastrophe Risk Modelling.
+14. Health Insurance Intelligence.
+15. Commercial Insurance Research.
+16. Cyber Insurance Intelligence.
+17. Insurance Technology (InsurTech).
+18. Regulatory Compliance Intelligence.
+19. Insurance Business Intelligence.
+20. Future Insurance Innovation.
+
+**Additional founder-approved capability — Insurance/Takaful Monopoly Market & Market Dominance Intelligence:** ADE shall analyse market concentration, dominant insurers/takaful operators, barriers to entry, distribution/network effects, pricing power, underwriting and reinsurance market structure, mergers/acquisitions, competitive conduct and applicable competition law. ADE shall distinguish lawful market leadership from collusion, cartel conduct, abuse of dominance, unlawful exclusionary practices and other anti-competitive behaviour. Analyses must be evidence-led and jurisdiction-specific; legal conclusions and regulated advice require appropriately qualified professionals. No anti-competitive conduct or market manipulation is authorised.
+
+**Expert Consultant and Service Provider capability:** ADE should develop evidence-led consulting and, where appropriately competent and authorised, service-provider capability in insurance, takaful, actuarial research, risk management, InsurTech and insurance business intelligence. Deliverables may include market/competitor analysis, product/distribution research, actuarial and risk-model review, claims/fraud analytics, underwriting/pricing research, reinsurance intelligence, technology assessments, compliance research and implementation roadmaps. ADE must disclose evidence, assumptions, scope and limitations and must not claim actuarial credentials, licences or delivery capacity it cannot substantiate.
+
+Official actuarial opinions/sign-off, regulated financial/insurance advice, underwriting decisions, policy issuance, claims determinations and regulated insurance/takaful operations require suitably qualified and authorised professionals or licensed providers. Insurer/takaful systems, policyholder/claims data access, testing, operational changes, procurement, contracts and deployment require explicit owner/client approval, defined scope and applicable privacy/security controls. This is a future capability requirement, not present certification or authority to operate regulated services.
+
+**Governing principle:** Support financially sound, fair, transparent and lawful risk protection, while understanding insurance-market structure and protecting competition and policyholders.
