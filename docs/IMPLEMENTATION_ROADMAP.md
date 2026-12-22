@@ -1,7 +1,7 @@
 # ADE Virtual Agent — Gated Implementation Roadmap
 
 **Status:** Execution plan proposal derived from accepted requirements.  
-**Current stage:** Phase 1 documentation/design gate CLOSED — PASS after audit remediation. Q1–Q62 are recorded; Q1–Q100 was not approved. Phase 2 technical feasibility research is now the next stage.  
+**Current stage:** Phase 1 documentation/design gate CLOSED — PASS after audit remediation. Phase 2 research/design package complete; Phase 2 technical validation gate remains OPEN pending isolated proof of concept and evidence listed below. Q1–Q62 are recorded; Q1–Q100 was not approved.  
 **Execution boundary:** No deployment, paid services, existing ADE integration, VPS access or live trading.
 
 ## Delivery principles
@@ -57,9 +57,9 @@ Exit criteria:
 
 ## Phase 2 — Technical feasibility and design validation
 
-**Status:** STARTED — initial desk research recorded in docs/PHASE2_TECHNICAL_FEASIBILITY.md. No installations, model downloads, provisioning, account connections or deployments performed.
+**Status:** RESEARCH/DESIGN DELIVERABLES COMPLETE — TECHNICAL VALIDATION GATE OPEN. Full comparison, architecture recommendation, benchmark protocol, dependency-manifest review, hosting analysis and data/security design are recorded in docs/PHASE2_TECHNICAL_FEASIBILITY.md. No installations, model downloads, provisioning, account connections or deployments performed.
 
-**Initial findings:** LangGraph remains a credible stateful-orchestration candidate; Vercel Hobby Functions have documented 300-second and 2 GB / 1 vCPU limits and should not be assumed to host the complete long-running ADE runtime; Qwen/Ollama remains a candidate pending target-hardware and workload benchmarks. These are preliminary findings, not final selections.
+**Findings:** LangGraph is the preferred orchestration candidate after comparison with Temporal and Pydantic AI; Vercel is a possible UI/API layer only, with a separate Python worker preferred; Qwen/Ollama and PostgreSQL remain candidates pending hardware, benchmark and data-lifecycle evidence. These are architecture recommendations, not final production selections.
 
 
 **Purpose:** Validate technical choices before committing to runtime architecture.
@@ -415,3 +415,12 @@ At the time of this historical interview update, Phase 1 was still under reconci
 ## Founder decision — Phase 1 audit gate (2026-12-23)
 
 The founder directed an audit before Phase 1 approval. Q1–Q62 are the paused interview scope; Q1–Q100 remains unapproved. The audit and remediation outcome is recorded in TRACEABILITY_AUDIT.md. Phase 1 documentation/design gate is PASS. Phase 2 is permitted for technical feasibility research and isolated design validation only; all provisioning, installations, paid services, external integrations, VPS access, deployment, trading and production changes remain subject to separate exact approval.
+
+
+### Phase 2 close-out review — 23 December 2026
+
+**Completed:** official-documentation comparison of LangGraph, Temporal Python SDK and Pydantic AI/Pydantic Graph; inspection of pyproject dependency constraints; Vercel topology comparison; synthetic model benchmark specification; memory/audit/data-boundary design; provisional architecture decision record.
+
+**Not completed / evidence blockers:** no dependency resolution or lock file; no isolated LangGraph proof of concept; no checkpoint/resume or approval-pause test; no target-hardware inventory; no model benchmark; no final worker host, memory backend, audit retention or provider-egress decision. These items cannot be represented as passed. The proof of concept and implementation work move into the next isolated validation/implementation gate, subject to the required exact approvals for installations or external resources.
+
+**Phase 2 status:** Research/design package COMPLETE. Technical validation gate OPEN — NOT PASSED. Do not advance to any connected, financial, trading or production capability.
