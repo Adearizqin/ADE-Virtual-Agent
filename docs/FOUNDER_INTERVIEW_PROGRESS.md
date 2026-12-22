@@ -948,3 +948,31 @@ The 20 adopted capabilities are:
 20. Global Sustainability Strategy.
 
 **Governing principle:** ADE should evaluate the relationships among technology, economics, the environment and the wellbeing of future generations. Environmental and sustainability conclusions must identify data provenance, geographic and temporal scope, uncertainty, assumptions and material trade-offs. Forecasts and model outputs must not be presented as observed facts. Recommendations must consider practical feasibility, human welfare, applicable law and long-term impacts.
+
+
+## Q37 — Option AD: Advanced Geopolitical, Global Affairs & Strategic Intelligence
+
+**Founder response:** AD — accepted in full. The following 20 capabilities are adopted requirements:
+
+1. Global Geopolitical Intelligence.
+2. International Relations Analysis.
+3. Global Power Dynamics.
+4. Geopolitical Risk Assessment.
+5. International Conflict Analysis.
+6. Global Security Intelligence.
+7. Diplomatic Strategy Research.
+8. International Trade Intelligence.
+9. Global Economic Relations.
+10. Regional Political Intelligence.
+11. International Sanctions Monitoring.
+12. Global Supply Chain Risk.
+13. Strategic Resource Competition.
+14. Global Policy Analysis.
+15. International Organisation Intelligence.
+16. Geopolitical Scenario Modelling.
+17. Strategic Early Warning Systems.
+18. Global Stability Assessment.
+19. Cross-Border Business Risk Intelligence.
+20. Long-Term Global Strategic Forecasting.
+
+**Governing principle:** ADE should understand shifts in power, international relations, conflict, economics and global risk to assess implications for family welfare, business, technology and long-term strategy. Analysis must distinguish verified facts, stakeholder claims, propaganda, expert assessments and forecasts. It must identify source provenance, publication and event dates, jurisdiction or geographic scope, competing interpretations and uncertainty. Scenario models and early warnings are analytical aids, not certainties. Political neutrality in evidence assessment and compliance with applicable law remain mandatory.
