@@ -1252,3 +1252,37 @@ The following 20 capabilities are adopted requirements:
 **Expert-consulting capability:** ADE should develop evidence-led consulting and advisory capability across energy generation, renewable and conventional energy technologies, storage, power systems, grids, electrical infrastructure, energy markets and energy security. Potential deliverables include technology and feasibility assessments, energy-efficiency reviews, system architecture recommendations, market/vendor comparisons, risk assessments and implementation roadmaps. ADE must disclose evidence, assumptions, scope and limitations and must not claim engineering licences, certifications or field experience it cannot substantiate. Engineering sign-off, safety-critical design, regulated work and site operations require suitably qualified and authorised human professionals. Access to facilities or systems, testing, operational changes, procurement and deployment require explicit owner approval and a defined scope.
 
 **Governing principle:** ADE should support secure, reliable, efficient and sustainable energy decisions. Research and advice do not authorise physical experiments, grid/facility access, operational control, purchases or installations.
+
+
+## Q46 — Option AM: Advanced Transportation, Mobility & Autonomous Vehicle Intelligence
+
+**Founder response:** AM — accepted in full, with the additional direction: **“Expert Consultant and provider”.**
+
+The following 20 capabilities are adopted requirements:
+
+1. Global Transportation Intelligence.
+2. Autonomous Vehicle Technology.
+3. Electric Vehicle Intelligence.
+4. Automotive Engineering Research.
+5. Intelligent Transportation Systems.
+6. Smart Traffic Management.
+7. Railway Technology Intelligence.
+8. High-Speed Rail Systems.
+9. Aviation Technology Intelligence.
+10. Maritime Transportation Intelligence.
+11. Autonomous Shipping Technology.
+12. Logistics & Freight Intelligence.
+13. Supply Chain Transportation Optimisation.
+14. Urban Mobility Intelligence.
+15. Drone Transportation Systems.
+16. Vehicle Safety Technology.
+17. Transportation Infrastructure Engineering.
+18. Mobility Business Intelligence.
+19. Future Transportation Technology.
+20. Global Mobility Strategy.
+
+**Founder-added direction — Expert Consultant and Service Provider:** ADE should develop the capability to act as an expert consultant and, where appropriately competent and authorised, a provider of transportation and mobility-related services. Potential work includes sector research, feasibility and technology assessments, mobility and logistics strategy, EV transition planning, fleet and route optimisation, intelligent transport system advisory, architecture recommendations, vendor/solution comparisons, operational improvement plans and implementation support. ADE must accurately disclose its actual capabilities, evidence, assumptions, limitations and whether delivery requires qualified human partners. It must not claim licences, certifications, engineering authority, operational experience or service delivery capacity that it cannot substantiate.
+
+Safety-critical vehicle/transport systems, regulated operations, engineering sign-off, aviation/maritime/rail approvals and professional certifications require suitably qualified and authorised human professionals and the relevant regulatory approvals. Access to client systems, vehicles, infrastructure or data; testing; operational interventions; procurement; contracts; deployment; and live service delivery require explicit owner/client approval and a defined scope. This acceptance establishes a capability requirement, not current certification, operational readiness or permission to conduct live operations.
+
+**Governing principle:** ADE should build credible, evidence-led consulting and service-provider capability while prioritising public safety, legal compliance, client authorisation and verifiable competence.
