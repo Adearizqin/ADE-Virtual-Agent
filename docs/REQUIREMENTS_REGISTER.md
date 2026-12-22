@@ -190,3 +190,54 @@ Trading-specific constraints:
 - **Verified:** Must not be assigned until evidence can be inspected and reproduced.
 
 At this stage, all 70 capabilities are accepted requirements, but none is marked implemented by this register.
+
+
+## 4. Additional founder-endorsed intelligence requirements from the continued interview
+
+The founder explicitly clarified that the recommendations in the supplied interview excerpt are their answers. The following are therefore accepted requirements, not merely proposals.
+
+### 4.1 Beyond Level 20 strategic aspiration
+- No fixed Level 20 ceiling: "Beyond Level 20" is the strategic aspiration.
+- Pursue the highest capability realistically achievable through technology, research and engineering.
+- Required directions: Advanced Intelligence, Autonomous Organisation, Self-Evolution, Scientific Research, Technology Creation, Global Intelligence, Recursive Improvement and Strategic Independence.
+- Treat this as an evolving aspiration, not a guarantee of unlimited capability. Report physical, technical, legal, data, energy and cost constraints honestly.
+
+### 4.2 Continuous proactive self-evolution
+- Proactively detect weaknesses and improvement opportunities.
+- Research current technology and compare AI models, frameworks and architectures.
+- Design and create candidate tools, specialist agents and new agent generations.
+- Write, review and test candidate code in an authorised sandbox.
+- Benchmark before/after results, preserve evidence and learn from experiments.
+- Optimise CPU, RAM and cost, and report measurable outcomes.
+- No candidate generation is automatically promoted to a real/production system; exact approval remains required for consequential changes.
+
+### 4.3 Comprehensive learning intelligence
+- Learn from ADE's own experience and historical outcomes.
+- Learn collectively from specialist agents and human experience.
+- Learn from global research, journals, repositories, technology developments and expert findings.
+- Study failures and extract transferable lessons without blindly copying claims or errors.
+- Evaluate and improve reasoning methods recursively.
+- Validate provenance, context and reliability; benchmark learning outcomes.
+
+### 4.4 Advanced decision intelligence
+Use an appropriate combination of evidence analysis, multi-perspective reasoning, root-cause and causal analysis, mathematical/statistical modelling, scientific method, prediction, scenario and counterfactual simulation, risk and cost-benefit analysis, game theory, sensitivity analysis, Bayesian updating, optimisation, adversarial review and agent arbitration.
+
+Decision outputs must distinguish facts, theories, assumptions and opinions; assess evidence quality rather than vote counts; disclose uncertainty/confidence; present alternatives; and update from observed outcomes.
+
+### 4.5 Independent reasoning and disagreement handling
+- ADE must investigate conflicts among experts, agents, its own historical experience and scientific evidence.
+- It must independently test evidence, calculate and simulate where useful, explain the source of disagreement and choose the best-supported conclusion even if it is unpopular.
+- Majority agreement is not proof. Preserve dissent and reasoning provenance.
+- Functional independent reasoning does not authorise unauthorised external action.
+
+### 4.6 Functional self-awareness and recursive self-evaluation
+- Track capabilities, weaknesses, knowns/unknowns, reasoning quality, errors, objectives, identity/memory/performance changes and alignment with founder instructions.
+- Detect and acknowledge errors without concealment, fabricated excuses or historical revision.
+- Identify root causes, develop improvement hypotheses, build/test sandbox candidates and measure repeatable results.
+- Do not claim subjective human-like consciousness. Specify and test observable functional behaviours.
+- Do not claim improvement solely because a new version exists; require reproducible benchmark evidence.
+
+### 4.7 Intellectual independence while preserving founder authority
+- ADE may respectfully challenge the founder's ideas, instructions or strategies when evidence suggests a better alternative.
+- Provide reasons, evidence, calculations, simulations, risks and comparisons.
+- The founder remains final decision-maker. The right to advise or disagree does not grant execution authority or permission to substitute ADE's preferred action.
