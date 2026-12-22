@@ -325,3 +325,6 @@ Phase 1 remains incomplete pending remaining interview questions and reconciliat
 
 
 - **Q34 accepted — Option AA: Advanced Education, Training & Knowledge Transfer Intelligence.** Twenty education and capability-development requirements are recorded in the Founder Interview Progress and Requirements Register. Learning progress and competency claims must be supported by demonstrated evidence; intergenerational knowledge transfer remains subject to family governance, learner autonomy, privacy and consent.
+
+
+- **Q35 accepted — Option AB: Advanced Healthcare, Human Wellbeing & Life Quality Intelligence.** Twenty healthcare and wellbeing requirements are recorded in the Founder Interview Progress and Requirements Register. Health guidance must be evidence-calibrated, protect sensitive health information, and remain distinct from professional diagnosis and treatment.
