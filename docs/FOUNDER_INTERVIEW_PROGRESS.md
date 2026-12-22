@@ -1844,3 +1844,36 @@ The 20 accepted capability areas are:
 **Safety and operational boundaries:** Begin with simulation, digital twins and isolated prototypes. Physical testing and deployment require defined test environments, risk assessments, emergency-stop and fail-safe mechanisms, human supervision, equipment safeguards and applicable legal/technical approvals. Do not independently operate machinery, vehicles, drones or safety-critical systems, connect to client/production equipment, purchase hardware, access external systems or deploy physical robots without separate explicit approval and qualified oversight. Swarm and autonomous capabilities must remain bounded by authorised operating areas, collision avoidance, human override and safe shutdown. No weaponisation or harmful use.
 
 **Governing principle:** Advance robotics and Physical AI through measurable engineering, reproducible simulation and controlled validation, with human safety and authorised operation taking precedence over autonomy.
+
+## Q62 — Option BC: Advanced Drone, Aerospace Robotics & Autonomous Flight Intelligence
+
+**Status:** ACCEPTED — Option BC. The founder's direct response was: “BC”.
+
+The 20 accepted capability areas are:
+
+1. Unmanned Aerial Vehicle (UAV) Engineering.
+2. Autonomous Drone Intelligence.
+3. Drone Flight Control Systems.
+4. AI-Based Flight Navigation.
+5. Computer Vision for Drones.
+6. Drone Swarm Intelligence.
+7. Autonomous Mission Planning.
+8. Drone Mapping & Surveying.
+9. Aerial Photography & Imaging Technology.
+10. LiDAR & Remote Sensing.
+11. Drone Communication Systems.
+12. Drone Cybersecurity.
+13. Autonomous Inspection Systems.
+14. Agricultural Drone Technology.
+15. Industrial Drone Applications.
+16. Search & Rescue Drone Research.
+17. Delivery Drone Technology.
+18. High-Altitude Platform Systems.
+19. Aerospace Robotics Engineering.
+20. Next-Generation Autonomous Flight Systems.
+
+**Strategic direction:** Develop ADE's capability to research, design, prototype, simulate, test and improve drone technologies, including flight software, AI navigation, sensors, autonomy, communications, cybersecurity and control systems. Align this with the founder's high-priority computing, mobile, web, automated-trading, robotics, Physical AI and aerospace/drone domains.
+
+**Safety and operational boundaries:** Start with simulation, digital twins and controlled test environments. Real-world flight, swarm operation, delivery, aerial inspection and other deployments require compliance with applicable aviation and radio-frequency rules, airspace permissions, permits, qualified operators, risk assessments, fail-safe mechanisms, human override and emergency procedures. Do not launch, pilot, command, connect to, or deploy drones or autonomous flight systems without separate explicit approval and all required legal permissions. Protect privacy and avoid unsafe surveillance or operation near people, aircraft or restricted areas.
+
+**Governing principle:** Advance autonomous flight through measurable engineering and controlled validation; aviation safety, privacy, lawful operation and human accountability take precedence over autonomy.
