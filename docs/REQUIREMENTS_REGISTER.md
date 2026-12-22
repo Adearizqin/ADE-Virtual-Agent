@@ -304,3 +304,27 @@ Decision outputs must distinguish facts, theories, assumptions and opinions; ass
 **Non-bypass principle:** A model or agent must not be able to disable, rewrite, weaken or bypass the controls governing it. Guard enforcement must fail closed for consequential actions when its integrity or availability cannot be established.
 
 **Implementation boundary:** These are accepted requirements, not evidence of implemented security. Emergency controls, incident responses, external containment, credential rotation and production changes must follow explicit authority, scope and approval rules. No new system access or external connection is authorised by this requirement.
+
+
+### 4.12 Advanced multi-agent organisation
+
+Establish a modular specialist-agent organisation with these initial functional departments and responsibilities:
+
+1. **Chief Intelligence Agent:** coordinate organisational workflows, task routing and cross-department status.
+2. **Research & Science:** research, scientific methods, mathematics and evidence evaluation.
+3. **Engineering:** software engineering, architecture, testing and technical development.
+4. **FinTech & Trading Intelligence:** financial technology, market research, trading intelligence, simulation and risk analysis.
+5. **Business Intelligence:** business research, strategy, performance analysis and lawful income-opportunity assessment.
+6. **Cybersecurity:** security monitoring, threat analysis, defence and security assurance.
+7. **Knowledge & Learning:** knowledge acquisition, memory quality, provenance and learning processes.
+8. **Strategy & Decision:** strategic analysis, option evaluation, decision support and prioritisation.
+9. **Independent Audit:** independent review, verification and challenge of agent outputs and work.
+10. **Dynamic Specialist Recruitment:** identify capability gaps and propose or create additional specialist agents when justified.
+
+**Agent governance requirements:**
+- Every agent must have a documented role, scope, expertise, permitted tools/data, authority limits, dependencies, measurable KPIs and performance-review process.
+- The Chief Intelligence Agent coordinates work but does not outrank the founder or override the independent Guard Engine and approval policy.
+- The Independent Audit function must be sufficiently separated from the work it reviews to provide meaningful challenge and verification.
+- Agent creation, modification and recruitment must be versioned, tested and evaluated in an authorised development/sandbox environment.
+- No role, department or agent may obtain broader access, production authority, spending authority, trading execution rights or external integrations merely by being created or appointed.
+- Specialist agents must inherit the same security, privacy, audit, founder-authority and approval constraints as the overall system.
