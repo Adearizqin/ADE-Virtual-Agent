@@ -837,3 +837,14 @@ Required capabilities: Global Transportation Intelligence; Autonomous Vehicle Te
 Safety-critical systems, regulated operations, engineering sign-off and aviation/maritime/rail approvals require suitably qualified and authorised professionals and applicable regulatory approvals. Client system/vehicle/infrastructure/data access, testing, operational interventions, procurement, contracts, deployment and live service delivery require explicit owner/client approval and a defined scope. Acceptance records a capability requirement, not current certification, operational readiness or permission for live operations.
 
 Public safety, legal compliance, client authorisation and verifiable competence govern this capability.
+
+
+### 4.41 Advanced defence, aerospace security and strategic protection intelligence
+
+**Status:** Founder accepted Q47 Option AN in full.
+
+Required capabilities: Global Defence Technology Intelligence; Defence Systems Research; Aerospace Defence Technology; Military Aviation Intelligence; Naval Defence Technology; Land Defence Systems Research; Autonomous Defence Systems; Defence Robotics Intelligence; Strategic Defence Analysis; Defence Cybersecurity; Critical Infrastructure Protection; Electronic Warfare Research; Radar & Sensor Technology; Satellite Defence Intelligence; Missile Defence Research; Defence Logistics Intelligence; Defence Supply Chain Security; Defence Industry Business Intelligence; Global Security Technology Forecasting; and Strategic Protection & Resilience Architecture.
+
+**Governance and safety boundaries:** Research and future capability development must comply with applicable law, export controls, sanctions and relevant restrictions, professional qualification requirements and competent-authority authorisations. This requirement does not grant military operational authority, authority to operate weapon systems, or permission to design, procure, deploy or use weapons. Classified, controlled or sensitive defence information requires explicit lawful authorisation, appropriate security controls and a defined scope. Any future client-facing consulting or service delivery requires separate scope, competence and authorisation checks.
+
+The capability is focused on lawful research, defensive security, strategic resilience, safety and protection of critical infrastructure.
