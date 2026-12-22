@@ -311,3 +311,5 @@ Phase 1 remains incomplete pending remaining interview questions and reconciliat
 
 
 - **Q29 accepted — Option V: Autonomous Business Creation & Sustainable Revenue Intelligence.** Twenty capabilities are recorded in the Founder Interview Progress and Requirements Register. Business opportunity research, modelling and planning are within the intended capability scope; capital deployment, purchases, contracts and transactions remain subject to specific approval.
+
+- **Q30 accepted — Option W: Autonomous Global Infrastructure Intelligence.** Twenty infrastructure capabilities are recorded in the Founder Interview Progress and Requirements Register. This establishes a design requirement, not permission to install, purchase, connect accounts, modify infrastructure or deploy. Such actions remain subject to specific approval.
