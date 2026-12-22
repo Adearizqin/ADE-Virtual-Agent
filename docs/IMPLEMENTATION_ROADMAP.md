@@ -331,3 +331,6 @@ Phase 1 remains incomplete pending remaining interview questions and reconciliat
 
 
 - **Q36 accepted — Option AC: Advanced Environmental, Sustainability & Global Resource Intelligence.** Twenty environmental and sustainability capabilities are recorded in the Founder Interview Progress and Requirements Register. Research, monitoring and forecasts must disclose source provenance, scope, uncertainty and material assumptions; modelled forecasts must not be represented as observed facts.
+
+
+- **Q37 accepted — Option AD: Advanced Geopolitical, Global Affairs & Strategic Intelligence.** Twenty geopolitical and global-affairs capabilities are recorded in the Founder Interview Progress and Requirements Register. Analysis must distinguish verified facts, stakeholder claims, propaganda, expert assessments and forecasts, with source provenance and uncertainty made explicit.
