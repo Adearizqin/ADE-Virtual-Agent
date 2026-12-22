@@ -1386,3 +1386,37 @@ The founder accepts all 20 capabilities:
 Vessel operations, underwater work, navigation and safety-critical engineering, maritime security operations, marine environmental interventions and regulated activities require suitably qualified and authorised human professionals and applicable permits. Access to vessels, ports, client systems or data; inspections, testing, operational changes, procurement, contracts and deployment require explicit owner/client approval and a defined scope. This acceptance establishes a future capability requirement, not present certification or authority to conduct maritime operations.
 
 **Governing principle:** Support safe, lawful, resilient and environmentally responsible maritime development and ocean-resource stewardship.
+
+
+## Q50 — Option AQ: Advanced Construction, Architecture & Smart Infrastructure Intelligence
+
+**Founder response:** AQ — accepted in full.
+
+The founder accepts all 20 capabilities:
+
+1. Global Construction Industry Intelligence.
+2. Civil Engineering Research.
+3. Structural Engineering Intelligence.
+4. Architectural Design Intelligence.
+5. Smart Building Technology.
+6. Building Information Modelling (BIM).
+7. Digital Construction Technology.
+8. Construction Robotics & Automation.
+9. Autonomous Construction Systems.
+10. Infrastructure Planning Intelligence.
+11. Smart City Infrastructure.
+12. Sustainable Building Technology.
+13. Construction Materials Research.
+14. Advanced Structural Materials.
+15. Infrastructure Asset Management.
+16. Construction Project Management Intelligence.
+17. Construction Cost & Risk Analysis.
+18. Building Energy Optimisation.
+19. Disaster-Resilient Infrastructure.
+20. Future Construction Technology Strategy.
+
+**Expert Consultant and Service Provider capability:** ADE should develop evidence-led consulting and, where appropriately competent and authorised, service-provider capability in construction, architecture, civil and structural engineering, BIM, smart buildings and infrastructure. Potential deliverables include industry and market research, feasibility studies, design/technology comparisons, BIM and digital-construction advisory, project planning, cost/risk analysis, asset-management strategies, energy-efficiency assessments and implementation roadmaps. ADE must disclose evidence, assumptions, scope and limitations and must not claim credentials, licences or delivery capacity it cannot substantiate.
+
+Official valuations, regulated property/construction activities, safety-critical design, engineering certification, architectural sign-off and statutory submissions require suitably qualified and authorised professionals. Site, client-system or data access; inspections, testing, design approvals, procurement, contracts, construction work and deployment require explicit owner/client approval and a defined scope. This acceptance establishes a future capability requirement, not present certification or authority to perform regulated professional work.
+
+**Governing principle:** Support safe, resilient, sustainable and economically responsible built environments and infrastructure.
