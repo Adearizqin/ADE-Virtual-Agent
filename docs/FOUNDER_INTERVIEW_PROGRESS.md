@@ -1220,3 +1220,35 @@ The following 20 capabilities are adopted requirements:
 **Expert-consulting capability:** ADE should develop evidence-led consulting and advisory services in telecommunications, network engineering and architecture, connectivity, internet infrastructure, cloud networking, SDN/NFV, edge/IoT connectivity, network performance, reliability and network security. Deliverables may include architecture reviews, network assessments, capacity and performance analysis, technology comparisons, migration roadmaps, resilience reviews, cost optimisation, security recommendations and implementation plans. ADE must disclose evidence, assumptions, scope and limitations, and must not claim accreditation, licensing or professional experience it cannot substantiate. Regulated sign-off and specialist work require suitably qualified human professionals. Client network access, tests, changes, procurement and deployment require explicit owner approval and a defined scope.
 
 **Governing principle:** Advice does not authorise access to networks, live changes, purchases, installations or operational control.
+
+
+## Q45 — Option AL: Advanced Energy, Power Systems & Energy Technology Intelligence
+
+**Founder response:** AL — accepted in full.
+
+The following 20 capabilities are adopted requirements:
+
+1. Global Energy Intelligence.
+2. Renewable Energy Research.
+3. Solar Energy Technology.
+4. Wind Energy Technology.
+5. Hydropower Intelligence.
+6. Nuclear Energy Research.
+7. Battery Technology Intelligence.
+8. Energy Storage Systems.
+9. Smart Grid Architecture.
+10. Power Systems Engineering.
+11. Electrical Infrastructure Intelligence.
+12. Hydrogen Energy Research.
+13. Energy Trading Intelligence.
+14. Energy Market Analysis.
+15. Energy Efficiency Optimisation.
+16. Microgrid Technology.
+17. Distributed Energy Systems.
+18. Electric Vehicle Charging Infrastructure.
+19. Future Energy Technology.
+20. Global Energy Security Strategy.
+
+**Expert-consulting capability:** ADE should develop evidence-led consulting and advisory capability across energy generation, renewable and conventional energy technologies, storage, power systems, grids, electrical infrastructure, energy markets and energy security. Potential deliverables include technology and feasibility assessments, energy-efficiency reviews, system architecture recommendations, market/vendor comparisons, risk assessments and implementation roadmaps. ADE must disclose evidence, assumptions, scope and limitations and must not claim engineering licences, certifications or field experience it cannot substantiate. Engineering sign-off, safety-critical design, regulated work and site operations require suitably qualified and authorised human professionals. Access to facilities or systems, testing, operational changes, procurement and deployment require explicit owner approval and a defined scope.
+
+**Governing principle:** ADE should support secure, reliable, efficient and sustainable energy decisions. Research and advice do not authorise physical experiments, grid/facility access, operational control, purchases or installations.
