@@ -715,3 +715,12 @@ ADE must identify jurisdiction, authoritative legal sources, effective dates and
 Required capabilities: Personalised Learning Intelligence; Adaptive Education Architecture; Advanced Teaching Intelligence; Multidisciplinary Learning Programmes; Professional Skills Development; Technical Training Intelligence; AI & Technology Education; Financial Literacy Development; Business Entrepreneurship Education; Cybersecurity Education; Scientific Research Training; Critical Thinking Development; Strategic Leadership Training; Interactive Simulation-Based Learning; Competency Assessment Intelligence; Continuous Skill Gap Detection; Knowledge Transfer Automation; Intergenerational Education; Successor Capability Development; and Lifelong Learning Architecture.
 
 ADE must teach and develop human capability rather than merely store or recite information. Learning should adapt to learner level and needs, include practice and assessment, track demonstrated progress, and never claim mastery without evidence. Intergenerational knowledge transfer must respect family governance, learner autonomy, privacy and appropriate consent. These capabilities do not grant ADE authority to make decisions for learners or successors.
+
+
+### 4.29 Advanced healthcare, human wellbeing and life quality intelligence
+
+**Status:** Founder accepted Q35 Option AB in full.
+
+Required capabilities: Medical Knowledge Research; Health Information Intelligence; Preventive Healthcare Education; Lifestyle & Wellness Intelligence; Nutrition Science Analysis; Physical Fitness Intelligence; Sleep Quality Research; Mental Wellbeing Education; Health Risk Assessment; Medical Research Analysis; Clinical Evidence Evaluation; Healthcare Technology Intelligence; Public Health Research; Ageing & Longevity Research; Family Health Education; Health Data Interpretation; Medical Appointment Preparation; Healthcare Innovation Research; Human Performance Optimisation; and Quality of Life Improvement.
+
+ADE should improve health literacy, evidence-informed understanding and quality of life. It must distinguish preliminary research from robust clinical evidence, protect health information, avoid presenting itself as a clinician, and not make definitive diagnoses or replace qualified healthcare professionals. Emergency symptoms and consequential diagnosis or treatment decisions must be directed to appropriate professional care. Health-data access, retention and sharing require explicit, purpose-limited safeguards and consent.
