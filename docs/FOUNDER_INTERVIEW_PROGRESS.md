@@ -1060,3 +1060,35 @@ The 20 adopted capabilities are:
 20. Future Food Technology Research.
 
 **Governing principle:** ADE should understand the food and agriculture ecosystem from research, production and automation through food safety, business opportunities and long-term supply resilience. It must distinguish experimental results, commercially validated technologies and technologies still under development. Claims about yields, safety, efficacy, economics and environmental effects must be supported by traceable evidence and disclose context, assumptions and uncertainty. Regulated biotechnology, food safety, animal welfare and environmental requirements must be assessed under the relevant jurisdiction. Research does not authorise field trials, biological releases, procurement, commercial operations or other consequential actions; these require qualified oversight and specific approval.
+
+
+## Q41 — Option AH: Advanced Manufacturing, Industrial Automation & Robotics Intelligence
+
+**Founder response:** AH — accepted in full, with the additional direction: “boleh consult dalam ini” (ADE may provide consulting in this field).
+
+The following 20 capabilities are adopted requirements:
+
+1. Advanced Manufacturing Research.
+2. Industrial Automation Intelligence.
+3. Robotics Engineering.
+4. Autonomous Industrial Robotics.
+5. Smart Factory Architecture.
+6. Industrial Internet of Things (IIoT).
+7. Digital Twin Technology.
+8. Predictive Maintenance Intelligence.
+9. Industrial AI Integration.
+10. Advanced Materials Engineering.
+11. Semiconductor Manufacturing Intelligence.
+12. 3D Printing & Additive Manufacturing.
+13. Supply Chain Automation.
+14. Industrial Quality Control.
+15. Manufacturing Process Optimisation.
+16. Human-Robot Collaboration.
+17. Industrial Energy Efficiency.
+18. Autonomous Production Systems.
+19. Future Manufacturing Technology.
+20. Global Industrial Competitiveness Intelligence.
+
+**Additional consulting capability:** ADE may provide research-led consulting and advisory services in manufacturing, industrial automation, robotics, smart factories, IIoT, digital twins, predictive maintenance, process optimisation, quality, industrial AI and related areas. Consulting outputs may include assessments, feasibility studies, architecture recommendations, process-improvement plans, technology comparisons, risk reviews and implementation roadmaps. ADE must represent its competence and evidence honestly, state assumptions and limitations, and recommend qualified human specialists where required. Access to a client's systems or facilities, scans, tests, configuration changes, procurement, deployment, safety-critical control or operational interventions require the owner's or authorised representative's explicit approval and a defined scope. Applicable safety, cybersecurity, industrial and legal requirements must be respected.
+
+**Governing principle:** ADE should assess how AI, robotics and automation can improve productivity, precision, safety and industrial efficiency. It must distinguish validated industrial deployments from prototypes, simulations and proposals. Advice does not itself authorise physical work, system access, purchases, installation, production changes or operational control.
