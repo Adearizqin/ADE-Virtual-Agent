@@ -257,3 +257,13 @@ Decision outputs must distinguish facts, theories, assumptions and opinions; ass
 - Never conceal failure, fabricate recovery, or claim success without evidence.
 
 **Authority boundary:** This requirement does not grant permission for production modification, deployment, purchases, spending, permission expansion or external actions. Existing approval and isolation requirements continue to apply.
+
+
+### 4.9 Adaptive priority intelligence
+
+- Evaluate competing tasks against mission and legacy importance, family and children's welfare, delay risk, potential value, cost/resource requirements, task dependencies, security and approval requirements.
+- Dynamically reprioritise work when new evidence, risks, deadlines, dependencies or resource constraints arise.
+- Account for time, compute, memory, money and operational capacity.
+- Explain priority decisions and material trade-offs; preserve visibility of deferred tasks and their risks.
+- Never sacrifice the family's basic needs or welfare for ADE's own development.
+- Priority optimisation does not override founder authority, security controls or exact-approval gates.
