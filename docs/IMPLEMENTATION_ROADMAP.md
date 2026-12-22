@@ -319,3 +319,6 @@ Phase 1 remains incomplete pending remaining interview questions and reconciliat
 
 
 - **Q32 accepted — Option Y: Advanced Cybersecurity, Cyber Defence & Digital Resilience**, including the founder's additional requirement that ADE may offer cybersecurity upgrade services with the system owner's approval. The 20 defensive capabilities and service scope are recorded in the Requirements Register. Customer-system access, scanning, testing and modification require explicit owner/authorised-representative permission with defined scope. Commercial commitments, purchases and consequential changes require applicable approval.
+
+
+- **Q33 accepted — Option Z: Autonomous Legal & Regulatory Intelligence.** Twenty legal and compliance capabilities are recorded in the Founder Interview Progress and Requirements Register. ADE must track jurisdiction, authoritative sources and effective dates, distinguish information from professional legal advice, and escalate matters requiring qualified counsel. Research and drafting do not authorise legal filings, signatures, contracts or regulated actions.
