@@ -267,3 +267,20 @@ Decision outputs must distinguish facts, theories, assumptions and opinions; ass
 - Explain priority decisions and material trade-offs; preserve visibility of deferred tasks and their risks.
 - Never sacrifice the family's basic needs or welfare for ADE's own development.
 - Priority optimisation does not override founder authority, security controls or exact-approval gates.
+
+
+### 4.10 Advanced persistent knowledge architecture
+
+- Maintain long-term memory for important durable knowledge.
+- Maintain episodic memory for experiences, actions, decisions and outcomes.
+- Organise semantic memory for facts, concepts and relationships.
+- Maintain procedural memory for SOPs, methods and learned skills.
+- Represent relevant knowledge relationships through a knowledge graph.
+- Preserve source provenance, timestamps, context and reliability assessments.
+- Validate memory for contradictions, stale information, corruption and errors.
+- Consolidate and organise knowledge without silently discarding original records or provenance.
+- Provide tested backup and recovery for important knowledge stores.
+- Keep knowledge portable across models, agents, frameworks and ADE generations.
+- Preserve continuity, integrity and traceability when implementation technologies change.
+
+**Design and privacy boundary:** Memory categories, retention periods, access controls, encryption, backup locations, deletion/correction processes and provider data-egress rules must be specified and tested before sensitive or persistent personal data is stored. This requirement does not authorise connecting external accounts or services.
