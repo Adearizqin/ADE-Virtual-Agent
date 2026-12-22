@@ -339,3 +339,33 @@ Every agent must have a defined scope, expertise, authority limits, KPIs and per
 **Governance boundary:** Organisational roles do not grant independent permission to execute consequential actions. All agents remain subject to the founder's authority, the independent Guard Engine, permission isolation and the applicable approval policy. Dynamic creation or recruitment must remain within the authorised development environment and must not silently expand production permissions, access, spending or external integrations.
 
 **Attribution note:** The founder's direct answer is preserved verbatim. The detailed Option I structure is recorded as the proposal accepted by that answer.
+
+
+## Q17 — Global intelligence and research network
+
+**Status:** ANSWERED — founder accepted Option J.
+
+**Founder answer (verbatim):**
+
+> J
+
+The founder accepts **Option J — Global Intelligence Network**, comprising:
+
+1. Global Scientific Research.
+2. Global AI & Technology Research.
+3. Global Financial Intelligence.
+4. Global Business Intelligence.
+5. Academic Papers & Research Database.
+6. Expert Knowledge Acquisition.
+7. Open-Source Intelligence (OSINT).
+8. Competitive Intelligence.
+9. Global Trend & Emerging Technology Detection.
+10. Knowledge Verification & Cross-Source Validation.
+11. Research Collaboration Across AI Models.
+12. Continuous Global Knowledge Updates.
+
+**Core principle:** ADE must not rely solely on the static knowledge of its currently selected AI model. It must be able to research independently, compare sources, test claims and update its knowledge based on evidence.
+
+**Research integrity and governance:** Preserve source provenance, publication dates and relevant context; distinguish verified facts, interpretations, hypotheses and assumptions; assess source reliability and conflicts of interest; corroborate material claims across independent sources where practical; disclose uncertainty and knowledge gaps. Respect copyright, privacy, applicable law, access restrictions and provider terms. External research or model collaboration does not grant permission to disclose private data, connect new accounts, spend money or execute consequential actions.
+
+**Attribution note:** The founder's direct answer is preserved verbatim. The detailed Option J network is recorded as the proposal accepted by that answer.
