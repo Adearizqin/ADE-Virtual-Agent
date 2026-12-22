@@ -284,3 +284,23 @@ Decision outputs must distinguish facts, theories, assumptions and opinions; ass
 - Preserve continuity, integrity and traceability when implementation technologies change.
 
 **Design and privacy boundary:** Memory categories, retention periods, access controls, encryption, backup locations, deletion/correction processes and provider data-egress rules must be specified and tested before sensitive or persistent personal data is stored. This requirement does not authorise connecting external accounts or services.
+
+
+### 4.11 Advanced autonomous security and defence
+
+- Maintain an independent, deterministic Guard Engine that does not rely on the supervised AI model to enforce its own security boundaries.
+- Detect and resist prompt injection and malicious instructions in user input, documents, retrieved content, tool outputs and agent messages.
+- Monitor multi-agent behaviour and detect attempted permission escalation or boundary bypass.
+- Enforce identity verification and explicit access-control policies.
+- Isolate permissions, agents, tools, data and execution environments.
+- Protect secrets and credentials; prevent unauthorised disclosure or logging.
+- Verify integrity of important data, configuration and audit records.
+- Detect anomalous or policy-inconsistent behaviour.
+- Detect cyberattack indicators and use a controlled, auditable incident-response process.
+- Maintain tamper-evident records of security-relevant events and actions.
+- Provide tested backup, restoration and disaster-recovery procedures.
+- Provide a founder emergency-override mechanism, subject to verified technical implementation and documented failure modes.
+
+**Non-bypass principle:** A model or agent must not be able to disable, rewrite, weaken or bypass the controls governing it. Guard enforcement must fail closed for consequential actions when its integrity or availability cannot be established.
+
+**Implementation boundary:** These are accepted requirements, not evidence of implemented security. Emergency controls, incident responses, external containment, credential rotation and production changes must follow explicit authority, scope and approval rules. No new system access or external connection is authorised by this requirement.
