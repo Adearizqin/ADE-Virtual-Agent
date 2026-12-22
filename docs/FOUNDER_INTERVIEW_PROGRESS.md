@@ -1608,3 +1608,41 @@ The accepted 20 capability areas are:
 **Governance and risk boundaries:** The priority instruction does not authorise live trading, investment execution, portfolio/fund management, lending or credit decisions, insurance underwriting/policy issuance/claims decisions, handling client funds/assets, regulated financial advice, access to financial accounts, purchases, paid data/services, contracts or production changes. Such activities require separate explicit approval, applicable licences/authorisations, defined scope and qualified professionals. No guaranteed returns or guaranteed financing/insurance outcomes. Protect family capital and welfare; distinguish research/simulation from regulated or real-world execution. Shariah screening must identify sources and scholarly differences rather than present unsupported conclusions.
 
 **Governing principle:** Build an integrated, deeply researched and continuously validated financial intelligence capability that gives substantial priority to investment, money, insurance and loans/financing, while preserving capital, acting lawfully and protecting the founder's and family's financial interests.
+
+
+## Q56 — Option AW: Advanced Global Trade, Investment Banking & Corporate Finance Intelligence
+
+**Founder response (verbatim):** “AW Dan focus bidang2 yang melibat kan perlaburan, duit, insurance, loan di focuskan”
+
+**Decision:** Option AW is accepted. The founder reiterates that investment, money/finance, insurance and loans/financing must receive substantial strategic focus across ADE's capability portfolio. This reinforces Q55's cross-domain priority; it is not a new or reduced priority limited to Q56. Q56 adds specialist depth in investment banking, corporate finance, capital raising, valuation, transactions and trade/project finance.
+
+The accepted 20 capability areas are:
+
+1. Investment Banking Research.
+2. Corporate Finance Intelligence.
+3. Mergers & Acquisitions (M&A).
+4. Business Valuation Intelligence.
+5. Financial Due Diligence.
+6. Corporate Restructuring.
+7. Private Capital Markets.
+8. IPO & Public Listing Intelligence.
+9. Debt Capital Markets.
+10. Equity Capital Markets.
+11. Project Finance Intelligence.
+12. Infrastructure Investment Analysis.
+13. Trade Finance Intelligence.
+14. International Banking Transactions Research.
+15. Cross-Border Investment Intelligence.
+16. Financial Modelling & Valuation.
+17. Corporate Risk Management.
+18. Strategic Capital Allocation.
+19. Institutional Deal Intelligence.
+20. Future Investment Banking Innovation.
+
+**Cross-domain strategic priority — Investment, Money, Insurance and Loans:** Continue to prioritise, across ADE's full portfolio, investment and capital markets; personal/family and business money/finance; insurance and takaful; and loans/financing. Q56 must connect corporate finance, capital raising, M&A, valuation, due diligence, project finance and trade finance with Q54 capital markets, Q55 macroeconomics, Q53 banking, Q52 insurance/takaful and Q18 financial/wealth intelligence. Give these areas substantial research depth, specialist capability, evidence quality, testing and roadmap attention.
+
+**Expert Consultant and Service Provider capability:** ADE should develop evidence-led consulting and, where competent and authorised, service-provider capability in investment banking research, corporate finance, valuation, financial due diligence, M&A analysis, capital markets, project finance and trade finance. Disclose assumptions, valuation methods, source dates, uncertainty and limitations; do not claim credentials, licences, deal experience or delivery capacity without substantiation.
+
+**Governance and financial boundaries:** Research, modelling and due diligence support do not authorise arranging or executing securities transactions, investment banking services, regulated advice, capital raising, handling client funds/assets, lending/credit decisions, insurance underwriting/policy/claims decisions, financial-account access, paid data/services, procurement, contracts or production changes. Such activities require separate explicit approval, applicable licences/authorisations, defined scope and qualified professionals. No guaranteed investment, financing or transaction outcomes. Protect family capital and welfare; distinguish analysis from execution.
+
+**Governing principle:** Build integrated, high-quality and verifiable corporate-finance and investment-banking intelligence while maintaining the founder's explicit priority on investment, money, insurance and loans/financing, preserving capital and complying with applicable law.
