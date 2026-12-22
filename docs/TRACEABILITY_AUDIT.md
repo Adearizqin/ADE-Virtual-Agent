@@ -86,7 +86,7 @@ The following remain open and must not be inferred:
 
 No open item is silently converted into a founder decision.
 
-## 8. Phase 1 completion assessment
+## 8. Documentation baseline assessment and founder interview gate
 
 | Exit criterion | Result | Evidence / limitation |
 |---|---|---|
@@ -107,12 +107,14 @@ The following are Phase 2 or later and are not prerequisites to closing the docu
 - Proof-of-concept implementation and execution.
 - Penetration testing, recovery drills or production security review.
 
-## 10. Final status
+## 10. Current status
 
-**Phase 1 documentation baseline: COMPLETE.**  
+**Requirements/documentation baseline: COMPLETE.**  
+**Founder interview reconciliation through Q7: INCOMPLETE.** Q7 now has a direct answer confirmed in the current conversation and recorded in `docs/FOUNDER_INTERVIEW_PROGRESS.md`. Exact original Q1–Q6 questions and answers remain unrecovered from the available records; they must not be invented.  
+**Phase 1 overall: NOT COMPLETE.** The interview gate remains open.  
 **Runtime implementation: NOT STARTED.**  
 **Capability verification: NOT PERFORMED.**  
 **Independent security review: NOT PERFORMED.**  
-**Phase 2: NOT STARTED.**
+**Phase 2: NOT STARTED / BLOCKED until Phase 1 is explicitly closed.
 
-Completion means the source-derived requirements recoverable from the two supplied records have been assigned stable IDs and mapped to proposed owners/subsystems and acceptance evidence. It does not mean ADE Virtual Agent is operational or that the original missing verbatim interview transcript has been reconstructed.
+The 98 requirement IDs are a completed documentation baseline for recoverable source requirements. This does not mean ADE Virtual Agent is operational, that the original missing interview transcript has been reconstructed, or that Phase 1 as a whole is complete.
