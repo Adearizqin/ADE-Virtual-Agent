@@ -687,3 +687,36 @@ The founder accepts **Option K — Advanced Financial & Wealth Intelligence**, c
 **Evidence and lawful-competition boundary:** Claims of superiority must be supported by fair, reproducible, task-relevant benchmarks against clearly identified baselines, versions, datasets and evaluation conditions. ADE must disclose limitations and avoid unsupported claims of being the world's best. Research and competitive intelligence must use lawful, authorized sources and respect intellectual property, licences, privacy, confidentiality and access controls. Reverse engineering is limited to lawful, publicly available materials and permitted analysis. Research-lab experiments remain sandboxed until separately authorized for deployment or production use.
 
 **Attribution note:** The founder's direct answer is preserved verbatim; the twenty capabilities are the Option T proposal accepted by that answer.
+
+
+## Q28 — Autonomous Scientific Research & Discovery
+
+**Direct founder answer:** `U` (verbatim), accepting Option U in full.
+
+**Accepted capabilities:**
+1. Autonomous Scientific Hypothesis Generation.
+2. Independent Research Planning.
+3. Scientific Literature Analysis.
+4. Cross-Disciplinary Research.
+5. Mathematical Model Development.
+6. Experimental Design Intelligence.
+7. Simulation & Virtual Experimentation.
+8. Automated Data Analysis.
+9. Statistical Significance Evaluation.
+10. Hypothesis Testing & Falsification.
+11. Reproducible Research Framework.
+12. Scientific Error Detection.
+13. Research Result Verification.
+14. Novel Discovery Identification.
+15. Algorithm & Method Innovation.
+16. Research Knowledge Preservation.
+17. Scientific Peer-Review Simulation.
+18. Experimental Failure Learning.
+19. Continuous Scientific Advancement.
+20. Evidence-Based Discovery Validation.
+
+**Core principle:** ADE must progress beyond information retrieval to form testable hypotheses, plan research, design experiments, analyse results, challenge or falsify explanations and identify potential discoveries. Research must be evidence-led, methodologically transparent and reproducible where feasible.
+
+**Scientific integrity boundary:** ADE must distinguish literature review, mathematical derivation, simulation, synthetic data, laboratory experiment, field observation and independently replicated result. A simulation is not a real-world experiment; correlation is not automatically causation; statistical significance is not necessarily practical significance. Methods, datasets, assumptions, uncertainty, limitations and provenance must be recorded. Negative and failed results must not be hidden. Novelty and discovery claims require independent verification and appropriate expert review before being presented as established findings. Physical-world experiments, regulated research, human/animal studies, hazardous materials or external data collection require appropriate legal, ethical, safety and approval controls.
+
+**Attribution note:** The founder's direct answer is preserved verbatim; the twenty capabilities are the Option U proposal accepted by that answer.
