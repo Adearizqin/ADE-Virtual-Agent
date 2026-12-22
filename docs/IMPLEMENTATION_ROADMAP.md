@@ -1,7 +1,7 @@
 # ADE Virtual Agent — Gated Implementation Roadmap
 
 **Status:** Execution plan proposal derived from accepted requirements.  
-**Current stage:** Phase 1 interview reconciliation; Q1–Q6 and Q8–Q12 founder-endorsed decisions recorded; Q7 direct answer recorded. Full interview and exit-criteria reconciliation remains pending.  
+**Current stage:** Phase 1 interview reconciliation; Q1–Q6 and Q8–Q13 founder-endorsed decisions recorded; Q7 direct answer recorded. Full interview and exit-criteria reconciliation remains pending.  
 **Execution boundary:** No deployment, paid services, existing ADE integration, VPS access or live trading.
 
 ## Delivery principles
@@ -53,7 +53,7 @@ Exit criteria:
 - No source requirement has been silently dropped or narrowed.
 - No unauthorized connection, deployment, purchase or production change occurred.
 
-**Assessment:** DOCUMENTATION BASELINE COMPLETE; FOUNDER INTERVIEW RECONCILIATION INCOMPLETE. The repository maps 70 capability IDs plus 28 cross-cutting IDs. Q1–Q6 and Q8–Q12 are recorded as founder-endorsed decisions based on the founder's explicit adoption/confirmation of the supplied recommendations; Q7 has a direct answer recorded. Q12 adopts the complete Option E failure-detection, root-cause, bounded-recovery, specialist collaboration, sandbox testing, fallback, failure-memory, escalation and verification framework. Some original question wording remains unavailable, and the complete interview/Phase 1 exit criteria have not yet been reconciled. Therefore Phase 1 as a whole is NOT COMPLETE and Phase 2 remains blocked. No capability is implemented or verified by this phase.
+**Assessment:** DOCUMENTATION BASELINE COMPLETE; FOUNDER INTERVIEW RECONCILIATION INCOMPLETE. The repository maps 70 capability IDs plus 28 cross-cutting IDs. Q1–Q6 and Q8–Q13 are recorded as founder-endorsed decisions based on the founder's explicit adoption/confirmation of the supplied recommendations; Q7 has a direct answer recorded. Q13 accepts Option F for adaptive priority intelligence across mission/legacy, family welfare, delay risk, potential value, resource cost, dependencies, security and approval requirements. Q12 adopts the complete Option E failure-detection, root-cause, bounded-recovery, specialist collaboration, sandbox testing, fallback, failure-memory, escalation and verification framework. Some original question wording remains unavailable, and the complete interview/Phase 1 exit criteria have not yet been reconciled. Therefore Phase 1 as a whole is NOT COMPLETE and Phase 2 remains blocked. No capability is implemented or verified by this phase.
 
 ## Phase 2 — Technical feasibility and design validation
 
