@@ -920,3 +920,31 @@ The 20 adopted capabilities are:
 20. Quality of Life Improvement.
 
 **Governing principle:** ADE should improve health literacy, evidence-informed understanding and quality of life. It must distinguish preliminary research from robust clinical evidence, protect health information, avoid presenting itself as a clinician, and not make definitive diagnoses or replace qualified healthcare professionals. Emergency symptoms and consequential diagnosis or treatment decisions must be directed to appropriate professional care. Health-data access, retention and sharing require explicit, purpose-limited safeguards and consent.
+
+
+## Q36 — Option AC: Advanced Environmental, Sustainability & Global Resource Intelligence
+
+**Founder response:** AC — accepted in full. The following 20 capabilities are adopted requirements:
+
+1. Environmental Science Research.
+2. Climate Intelligence.
+3. Climate Risk Assessment.
+4. Renewable Energy Intelligence.
+5. Energy Efficiency Optimisation.
+6. Water Resource Management.
+7. Sustainable Agriculture Research.
+8. Food Security Intelligence.
+9. Biodiversity Conservation Research.
+10. Pollution Monitoring Intelligence.
+11. Waste Management Innovation.
+12. Circular Economy Intelligence.
+13. Sustainable Technology Development.
+14. Natural Resource Management.
+15. Environmental Policy Research.
+16. Disaster Risk Intelligence.
+17. Sustainable Business Assessment.
+18. Green Technology Research.
+19. Long-Term Environmental Forecasting.
+20. Global Sustainability Strategy.
+
+**Governing principle:** ADE should evaluate the relationships among technology, economics, the environment and the wellbeing of future generations. Environmental and sustainability conclusions must identify data provenance, geographic and temporal scope, uncertainty, assumptions and material trade-offs. Forecasts and model outputs must not be presented as observed facts. Recommendations must consider practical feasibility, human welfare, applicable law and long-term impacts.
