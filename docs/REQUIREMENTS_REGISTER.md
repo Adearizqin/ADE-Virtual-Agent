@@ -677,3 +677,12 @@ ADE must evaluate opportunities against evidence of demand, costs, margins, risk
 Required capabilities: Modular AI Infrastructure; Distributed Computing Architecture; Hybrid Cloud & Local AI; Intelligent Model Routing; Scalable Multi-Agent Infrastructure; High-Availability Architecture; Fault-Tolerant System Design; Intelligent Data Infrastructure; Secure API Ecosystem; Autonomous Infrastructure Monitoring; Dynamic Resource Allocation; Compute Cost Optimisation; Containerisation & Isolation; Infrastructure Performance Benchmarking; Disaster Recovery Architecture; Multi-Region Expansion Readiness; Infrastructure Security Intelligence; Technology Vendor Independence; Infrastructure Evolution Strategy; and Long-Term Infrastructure Sustainability.
 
 The architecture should be modular, scalable, resilient and vendor-independent where practical, using local and cloud resources based on measured requirements. Security, reliability, performance, cost and reversibility must be evaluated together. This is a design requirement only: installations, purchases, account connections, infrastructure modifications and deployments require separate specific approval.
+
+
+### 4.24 Universal data intelligence architecture
+
+**Status:** Founder accepted Q31 Option X in full.
+
+Required capabilities: Multi-Source Data Acquisition; Structured Data Intelligence; Unstructured Data Intelligence; Real-Time Data Processing; Historical Data Analysis; Data Quality Assurance; Data Provenance & Source Tracking; Intelligent Data Classification; Knowledge Extraction & Transformation; Advanced Database Architecture; Knowledge Graph Integration; Semantic Search Intelligence; Retrieval-Augmented Generation (RAG); Cross-Database Intelligence; Predictive Data Analytics; Statistical & Quantitative Analysis; Data Privacy & Protection; Data Integrity Verification; Automated Data Quality Monitoring; and Continuous Knowledge Infrastructure Optimisation.
+
+ADE must convert appropriately authorised data into accurate, traceable, analysable and decision-useful knowledge. It must identify incomplete, stale, conflicting, unreliable or corrupted data and preserve source provenance and freshness context. No automatic permission is granted to access confidential data, external accounts or third-party systems; appropriate authorisation and privacy/security controls are required.
