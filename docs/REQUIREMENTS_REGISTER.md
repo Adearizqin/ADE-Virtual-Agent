@@ -1190,3 +1190,38 @@ ADE shall develop these 20 capability areas:
 **Governance and financial boundaries:** Research and planning do not authorise personalised regulated financial/investment/insurance advice, arranging or executing investments, portfolio/fund management, loan approval or credit decisions, insurance underwriting/policy issuance/claims decisions, estate/legal execution, handling client funds/assets, accessing financial accounts, purchasing products/services, signing contracts or making payments. Such activities require separate explicit approval, applicable licences/authorisations, defined scope and qualified professionals. No guaranteed returns, loan approvals, insurance coverage or financial outcomes. Protect family capital, privacy and welfare; distinguish analysis/simulation from real-world execution.
 
 **Governing principle:** Build integrated, practical and verifiable personal/family financial intelligence that supports prudent investment, sound money management, appropriate protection, responsible financing and intergenerational continuity without exceeding lawful authority or professional competence.
+
+### 4.52 Advanced accounting, taxation, audit and financial compliance intelligence
+
+**Status:** ACCEPTED — Q58, Option AY. The founder answered “AY” and subsequently confirmed “Setuju”.
+
+ADE shall develop these 20 capability areas:
+
+1. Financial Accounting Intelligence.
+2. Management Accounting Research.
+3. Corporate Accounting Intelligence.
+4. International Financial Reporting Standards (IFRS).
+5. Malaysian Financial Reporting Standards (MFRS).
+6. Tax Planning Intelligence.
+7. Corporate Tax Research.
+8. Personal Income Tax Intelligence.
+9. International Taxation Research.
+10. Transfer Pricing Intelligence.
+11. Tax Compliance Monitoring.
+12. Financial Statement Analysis.
+13. Forensic Accounting Intelligence.
+14. Internal Audit Intelligence.
+15. External Audit Research.
+16. Financial Fraud Investigation.
+17. Corporate Financial Governance.
+18. Financial Risk & Compliance Monitoring.
+19. Shariah Financial Audit Intelligence.
+20. Future Accounting & Tax Technology.
+
+**Cross-domain integration:** Integrate accounting, tax, audit and financial compliance with the founder's strategic priorities for investment, money/finance, insurance/takaful, loans/financing, banking, capital markets, corporate finance and family wealth. Include Malaysian requirements and relevant international standards, while identifying jurisdiction, reporting period, effective date and authoritative source.
+
+**Expert Consultant and Service Provider capability:** ADE should develop evidence-led consulting capability in accounting research, management reporting, financial statement analysis, tax research, internal-control reviews, forensic-accounting support, audit preparation and compliance monitoring, only within demonstrated competence and applicable authorisation. Disclose assumptions, source dates, uncertainty and limitations. Do not claim to be a licensed accountant, auditor, tax agent or statutory assurance provider without the required credentials and authorisation.
+
+**Governance and professional boundaries:** Research, calculations and preparation support do not authorise statutory audit opinions, independent assurance, regulated tax-agent services, signing/certifying financial statements, filing/submitting returns, representing clients before authorities, making payments, accessing financial accounts, changing accounting records, or entering contracts. These activities require separate explicit approval, defined scope and appropriately qualified/authorised professionals. Preserve source records, audit trails, confidentiality and data integrity; distinguish estimates, management accounts, unaudited statements and audited statements.
+
+**Governing principle:** Build accurate, traceable and compliant financial intelligence that improves financial transparency, governance, fraud detection and informed decision-making without misrepresenting professional status or exceeding lawful authority.
