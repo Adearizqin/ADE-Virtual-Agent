@@ -1,7 +1,7 @@
 # ADE Virtual Agent — Gated Implementation Roadmap
 
-**Status:** Execution plan proposal derived from the accepted requirements.  
-**Current stage:** Phase 1 documentation baseline complete; Phase 2 not started.  
+**Status:** Execution plan proposal derived from accepted requirements.  
+**Current stage:** Phase 1 interview reconciliation; Q7 answer recorded; Q1–Q6 verbatim record not recovered.  
 **Execution boundary:** No deployment, paid services, existing ADE integration, VPS access or live trading.
 
 ## Delivery principles
@@ -29,9 +29,9 @@ Exit criteria:
 
 **Assessment:** COMPLETE. Foundation files exist and were fetched back from GitHub for verification. This does not constitute a working agent.
 
-## Phase 1 — Requirements and architecture audit
+## Phase 1 — Requirements, architecture and founder interview reconciliation
 
-**Purpose:** Translate accepted requirements into testable engineering scope.
+**Purpose:** Translate accepted requirements into testable engineering scope and preserve the founder's interview decisions accurately.
 
 Deliverables:
 - 70-capability register.
@@ -40,22 +40,26 @@ Deliverables:
 - Capability acceptance criteria.
 - Threat model and approval lifecycle proposal.
 - Architecture proposal and open-decision register.
+- Founder interview record with verbatim answers distinguished from interpretations.
 - Explicit separation of confirmed decisions, proposals and unresolved questions.
 
 Exit criteria:
-- All requirements recoverable from the supplied source records have stable IDs.
+- All requirements recoverable from supplied source records have stable IDs.
 - Every requirement maps to a proposed subsystem/owner and acceptance evidence.
 - Confirmed decisions, proposals and unresolved questions are separated.
+- Founder interview through Q7 is reconciled against available original records; missing verbatim content is explicitly marked, never invented.
 - Architecture and trust boundaries are documented.
 - Threats and approval lifecycle are documented as design baselines.
 - No source requirement has been silently dropped or narrowed.
 - No unauthorized connection, deployment, purchase or production change occurred.
 
-**Assessment:** COMPLETE — documentation baseline only. 70 capability IDs plus 28 cross-cutting IDs are mapped. The source interview record itself states that the full Q1–Q22 verbatim transcript was not recoverable. No capability is implemented or verified by this phase. Independent security review and runtime enforcement remain future work.
+**Assessment:** DOCUMENTATION BASELINE COMPLETE; FOUNDER INTERVIEW RECONCILIATION INCOMPLETE. The repository maps 70 capability IDs plus 28 cross-cutting IDs. Q7 has a directly confirmed answer recorded in `docs/FOUNDER_INTERVIEW_PROGRESS.md`. The exact original Q1–Q6 questions and answers have not been recovered from the available records. Therefore Phase 1 as a whole is NOT COMPLETE and Phase 2 remains blocked. No capability is implemented or verified by this phase.
 
 ## Phase 2 — Technical feasibility and design validation
 
 **Purpose:** Validate technical choices before committing to runtime architecture.
+
+**Gate:** Do not start until Phase 1 is explicitly closed.
 
 Work:
 - Compare LangGraph with suitable alternatives for graph orchestration, human approval, persistence, streaming, testing and portability.
