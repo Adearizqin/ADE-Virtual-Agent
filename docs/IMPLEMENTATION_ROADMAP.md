@@ -340,3 +340,6 @@ Phase 1 remains incomplete pending remaining interview questions and reconciliat
 
 
 - **Q39 accepted — Option AF: Advanced Space, Aerospace & Future Technology Intelligence.** Twenty space-science and aerospace capabilities are recorded in the Founder Interview Progress and Requirements Register. Research must distinguish validated operational technologies from prototypes, experiments, proposals and theoretical concepts, and disclose evidence, dates, assumptions, uncertainty and technology maturity. Physical experiments, procurement, launches and operational control remain subject to qualified human oversight and specific approval.
+
+
+- **Q40 accepted — Option AG: Advanced Agriculture, Food Security & Bioeconomy Intelligence.** Twenty agriculture, food-security and bioeconomy capabilities are recorded in the Founder Interview Progress and Requirements Register. Evaluation must distinguish experimental results, commercially validated technologies and technologies still under development, with evidence and uncertainty disclosed. Regulated biotechnology, field trials, biological releases, procurement and commercial operations remain subject to applicable law, qualified oversight and specific approval.
