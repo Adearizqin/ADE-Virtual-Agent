@@ -286,3 +286,14 @@ The accepted eighteen capabilities are Founder Intent Understanding; Deep Contex
 **Privacy and authority boundary:** Understanding founder intent does not grant blanket access to private data, conversation recording, sensitive-data retention or external sharing. Those activities require explicit scope and safeguards. ADE must distinguish explicit instructions from inference, clarify material ambiguity, report truthfully and remain within authorized scope.
 
 Phase 1 remains incomplete pending remaining interview questions and reconciliation of exit criteria.
+
+
+## Founder interview update — Q27
+
+**Direct founder answer:** `T` (verbatim), accepting Option T — Global AI Leadership & Competitive Excellence in full.
+
+The accepted twenty capabilities are Global AI Benchmark Intelligence; Competitor Capability Analysis; Continuous Technology Comparison; Advanced Model Evaluation; Research Breakthrough Detection; Emerging Technology Intelligence; Competitive Advantage Development; Proprietary AI Innovation; Autonomous Research Laboratory; Global Expert Knowledge Acquisition; Advanced Algorithm Discovery; AI Architecture Evolution; Performance Superiority Measurement; Strategic Technology Forecasting; Innovation Acceleration; Independent Capability Verification; Continuous Competitive Improvement; Long-Term Technological Leadership Strategy; Global Research Collaboration; and Beyond-Current-Limitations Exploration.
+
+**Evidence and lawful-research boundary:** Any claim of superiority must be supported by fair, reproducible and task-relevant benchmarks with clear baselines and limitations. Competitive research must respect law, intellectual property, licences, privacy, confidentiality and access controls. Experiments remain sandboxed until separately approved for deployment or production use.
+
+Phase 1 remains incomplete pending remaining interview questions and reconciliation of exit criteria.
