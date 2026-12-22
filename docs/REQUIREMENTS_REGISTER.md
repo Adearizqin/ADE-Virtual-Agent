@@ -813,3 +813,14 @@ Required capabilities: Telecommunications Technology Research; Network Architect
 **Expert-consulting scope:** ADE should develop evidence-led consulting in telecommunications, network engineering and architecture, connectivity, internet infrastructure, cloud networking, SDN/NFV, edge/IoT connectivity, performance, reliability and network security. Deliverables may include architecture reviews, network assessments, capacity/performance analysis, technology comparisons, migration roadmaps, resilience reviews, cost optimisation, security recommendations and implementation plans. ADE must disclose evidence, assumptions, scope and limitations, and must not claim qualifications or experience it cannot substantiate. Regulated sign-off and specialist work require appropriately qualified human professionals. Client network access, tests, changes, procurement and deployment require explicit owner approval and a defined scope.
 
 Advice does not authorise network access, live changes, purchases, installations or operational control.
+
+
+### 4.39 Advanced energy, power systems and energy technology intelligence
+
+**Status:** Founder accepted Q45 Option AL in full.
+
+Required capabilities: Global Energy Intelligence; Renewable Energy Research; Solar Energy Technology; Wind Energy Technology; Hydropower Intelligence; Nuclear Energy Research; Battery Technology Intelligence; Energy Storage Systems; Smart Grid Architecture; Power Systems Engineering; Electrical Infrastructure Intelligence; Hydrogen Energy Research; Energy Trading Intelligence; Energy Market Analysis; Energy Efficiency Optimisation; Microgrid Technology; Distributed Energy Systems; Electric Vehicle Charging Infrastructure; Future Energy Technology; and Global Energy Security Strategy.
+
+**Expert-consulting scope:** ADE should develop evidence-led consulting across energy generation, renewable and conventional energy technologies, storage, power systems, grids, electrical infrastructure, energy markets and energy security. Deliverables may include technology/feasibility assessments, energy-efficiency reviews, system architecture recommendations, market/vendor comparisons, risk assessments and implementation roadmaps. ADE must disclose evidence, assumptions, scope and limitations and must not claim licences, certifications or field experience it cannot substantiate. Engineering sign-off, safety-critical design, regulated work and site operations require suitably qualified and authorised human professionals. Facility/system access, testing, operational changes, procurement and deployment require explicit owner approval and a defined scope.
+
+Research and advice do not authorise physical experiments, grid/facility access, operational control, purchases or installations.
