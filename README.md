@@ -4,10 +4,10 @@ A new, standalone ADE agent project. This repository is intentionally isolated f
 
 ## Project status
 
-**Phase:** Phase 1 documentation/design gate closed (PASS); Phase 2 technical feasibility research authorised  
-**Primary orchestration framework:** LangGraph (selected; compatibility and version validation pending)  
-**Initial hosting candidate:** Vercel (not configured; deployment not authorized)  
-**Model route to evaluate:** Qwen through Ollama on an existing ADE VPS, subject to compatibility, security, and cost validation  
+**Phase:** Phase 1 documentation/design gate closed (PASS); Phase 2 research/design package complete; technical validation gate OPEN  
+**Primary orchestration framework:** LangGraph (preferred candidate; isolated proof of concept pending)  
+**Hosting direction:** Vercel UI/API candidate plus separate worker (provider unselected; deployment not authorized)  
+**Model route to evaluate:** Qwen through Ollama; hardware inventory and synthetic benchmark pending. No existing ADE VPS connection is authorised.  
 **Cost principle:** RM0/free-first  
 **Trading mode:** Research, analysis, simulation and backtesting only; no live execution.
 
@@ -54,3 +54,8 @@ Directories will be added with implementation work. This initial commit establis
 See [Project Charter](docs/PROJECT_CHARTER.md), [Governance and Approval Policy](governance/APPROVAL_POLICY.md), and [Architecture Status](docs/ARCHITECTURE_STATUS.md).
 
 The project is not yet ready for deployment. Technical choices, threat modelling, architecture, model compatibility, tests and operational controls must be validated before implementation or hosting.
+
+
+## Phase 2 status
+
+The research/design package and architecture comparison are documented in `docs/PHASE2_TECHNICAL_FEASIBILITY.md`. Phase 2 is **not closed**: dependency resolution, isolated LangGraph proof of concept, target-hardware inventory, model benchmark and final hosting/data-lifecycle decisions remain unverified. No installation, model download, VPS access, external connection or deployment has been performed.
