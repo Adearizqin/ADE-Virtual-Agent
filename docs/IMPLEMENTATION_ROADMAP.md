@@ -1,0 +1,208 @@
+# ADE Virtual Agent — Gated Implementation Roadmap
+
+**Status:** Execution plan proposal derived from the accepted requirements.  
+**Current stage:** Requirements and architecture documentation.  
+**Execution boundary:** No deployment, paid services, existing ADE integration, VPS access or live trading.
+
+## Delivery principles
+
+- Build the standalone project independently.
+- Use RM0/free-first options and disclose hidden/recurring costs.
+- Keep all external tools disabled until the permission and approval controls are implemented and tested.
+- Do not promote self-generated code, agents, models or policies into a trusted environment without review and exact approval.
+- Every stage has measurable exit criteria. A stage is not complete because files were created.
+
+## Phase 0 — Repository foundation
+
+**Purpose:** Establish project identity, source control and safety boundaries.
+
+Deliverables:
+- Private repository and initial documentation/configuration.
+- Project charter, decision log and approval baseline.
+- Standalone boundary recorded.
+
+Exit criteria:
+- Repository contents are verified.
+- No secrets committed.
+- No connection to existing ADE systems.
+- Initial documentation is internally consistent.
+
+**Current assessment:** Foundation exists. Initial files and documentation have been added. This does not constitute a working agent.
+
+## Phase 1 — Requirements and architecture audit
+
+**Purpose:** Translate accepted requirements into testable engineering scope.
+
+Deliverables:
+- 70-capability register.
+- Additional mission, ethics, family, financial, domain and autonomy requirements.
+- Traceability/gap audit.
+- Capability acceptance criteria.
+- Threat model.
+- Architecture proposal.
+- Open-decision register.
+
+Exit criteria:
+- Every source requirement has a stable ID.
+- Every requirement maps to a subsystem and acceptance evidence.
+- Confirmed decisions, proposals and unresolved questions are clearly separated.
+- Trust boundaries and threat mitigations are documented.
+- No source requirement has been silently dropped or narrowed.
+
+**Current assessment:** Documentation baseline is substantially captured. Remaining work is cross-checking every source statement and completing decision traceability.
+
+## Phase 2 — Technical feasibility and design validation
+
+**Purpose:** Validate technical choices before committing to runtime architecture.
+
+Work:
+- Compare LangGraph with suitable alternatives for graph orchestration, human approval, persistence, streaming, testing and portability.
+- Validate supported Python versions and dependency compatibility.
+- Evaluate Qwen model variants and Ollama requirements using synthetic/non-sensitive data in an isolated environment.
+- Evaluate whether Vercel fits workflow duration, state persistence, background processing and operational requirements.
+- Compare alternatives where constraints do not fit.
+- Estimate total cost, including compute, storage, bandwidth, logs, backups, model inference and maintenance.
+
+Exit criteria:
+- Architecture decision records contain evidence, alternatives and trade-offs.
+- A minimal proof of concept is reproducible.
+- Security and isolation requirements are met.
+- No paid resource or external system is provisioned without exact approval.
+
+## Phase 3 — Minimal safe runtime
+
+**Purpose:** Build a functioning but non-executing agent workflow.
+
+Work:
+- Define typed request, task, state and result schemas.
+- Implement a minimal LangGraph candidate workflow (or approved alternative).
+- Implement deterministic routing and task-state transitions.
+- Add structured logs with secret redaction.
+- Keep external tools, network egress, trading and production actions disabled.
+- Add unit, integration, failure and regression tests.
+
+Exit criteria:
+- Workflow runs reproducibly in an isolated test environment.
+- Invalid inputs and state transitions fail safely.
+- No external action can be invoked.
+- Test results and dependency versions are recorded.
+
+## Phase 4 — Governance and independent guard
+
+**Purpose:** Make authorization enforceable before enabling any consequential tools.
+
+Work:
+- Implement policy evaluator and approval state machine.
+- Bind approvals to exact tool, action, target, parameters, cost ceiling and expiry.
+- Implement revocation and replay protection.
+- Implement independent guard checks and distinct outcomes: hard block, warning, uncertainty and technical inability.
+- Implement human override and fail-closed behaviour.
+- Add adversarial and negative tests.
+
+Exit criteria:
+- Unauthorized, expired, replayed and scope-modified approvals are rejected.
+- Guard/policy outage prevents consequential execution.
+- The guard cannot grant itself permissions or rewrite founder authority.
+- All decisions are auditable and testable.
+
+## Phase 5 — Memory and research
+
+**Purpose:** Add evidence-grounded knowledge capabilities.
+
+Work:
+- Implement source registry and provenance model.
+- Implement memory categories with access control and correction workflows.
+- Define retention, export, deletion, encryption and backup policy before storing persistent sensitive information.
+- Add retrieval evaluation, memory poisoning tests and citation verification.
+
+Exit criteria:
+- Retrieved facts retain provenance.
+- Conflicting and stale sources are surfaced.
+- Memory corrections and deletion behave as specified.
+- Sensitive data is not sent to unapproved providers.
+
+## Phase 6 — Specialist multi-agent organisation
+
+**Purpose:** Add controlled specialist collaboration.
+
+Work:
+- Introduce a small number of specialist roles based on measured needs.
+- Define each agent's role, tools, permissions, inputs and outputs.
+- Add supervisor review, disagreement preservation and arbitration.
+- Measure quality, latency, resource use and cost per role.
+
+Exit criteria:
+- Multi-agent workflows outperform or materially complement a single-agent baseline on defined tasks.
+- No specialist can escalate permissions or bypass approvals.
+- Failures and dissent are visible.
+
+## Phase 7 — Sandboxed engineering and self-evolution
+
+**Purpose:** Allow safe experimentation without autonomous production changes.
+
+Work:
+- Build isolated code-generation and test sandbox.
+- Add dependency scanning, static analysis, test execution and benchmark comparison.
+- Version agent generations and retain known-good baselines.
+- Require approval for promotion and rollback.
+
+Exit criteria:
+- Sandbox cannot access production secrets or existing ADE systems.
+- Candidate improvements show reproducible evidence.
+- Failed changes are contained and rollback is tested.
+
+## Phase 8 — Domain capability validation
+
+**Purpose:** Validate FinTech, Trading Intelligence and Business Intelligence as additive priority domains.
+
+Work:
+- Build domain-specific source, data-quality and evaluation standards.
+- Validate analytical outputs and uncertainty reporting.
+- Keep trading research and simulation separate from live execution.
+- Keep live orders, financial transactions and broker-account changes disabled.
+
+Exit criteria:
+- Domain benchmarks pass.
+- Deterministic risk logic is independent of LLM reasoning.
+- No live financial capability exists without a separate approved design and authorization.
+
+## Phase 9 — Reliability, security and operations
+
+**Purpose:** Prove operational readiness.
+
+Work:
+- Complete penetration/adversarial testing.
+- Validate monitoring, rate limits, cost controls and failure handling.
+- Test backup restoration and recovery objectives.
+- Establish incident response and versioned release process.
+
+Exit criteria:
+- Critical/high risks have mitigations and test evidence.
+- Restore tests meet approved recovery objectives.
+- Costs remain within explicit limits.
+- Operational runbooks are complete.
+
+## Phase 10 — Hosting decision
+
+**Purpose:** Decide whether and where to deploy.
+
+Vercel is a candidate, not a commitment. Compare hosting options against runtime duration, persistence, network controls, secrets, observability, cost and reliability.
+
+Exit criteria:
+- Deployment design and cost are documented.
+- Security review passes.
+- Founder explicitly approves the exact deployment target, configuration, cost and scope.
+
+No deployment is authorized by this roadmap.
+
+## Phase 11 — Future integration assessment
+
+Only after standalone validation may a separate proposal assess any integration with the existing ADE Ecosystem. It must include data-flow maps, credentials, permissions, isolation, threat analysis, rollback and exact approval. Until then, no integration is permitted.
+
+## Current next engineering tasks
+
+1. Complete requirement-to-subsystem-to-test traceability.
+2. Finalize the open-decision register without inventing founder answers.
+3. Complete framework/model/hosting feasibility research.
+4. Draft the detailed data classification and approval state machine.
+5. Only then propose a minimal isolated proof of concept.
