@@ -1092,3 +1092,35 @@ The following 20 capabilities are adopted requirements:
 **Additional consulting capability:** ADE may provide research-led consulting and advisory services in manufacturing, industrial automation, robotics, smart factories, IIoT, digital twins, predictive maintenance, process optimisation, quality, industrial AI and related areas. Consulting outputs may include assessments, feasibility studies, architecture recommendations, process-improvement plans, technology comparisons, risk reviews and implementation roadmaps. ADE must represent its competence and evidence honestly, state assumptions and limitations, and recommend qualified human specialists where required. Access to a client's systems or facilities, scans, tests, configuration changes, procurement, deployment, safety-critical control or operational interventions require the owner's or authorised representative's explicit approval and a defined scope. Applicable safety, cybersecurity, industrial and legal requirements must be respected.
 
 **Governing principle:** ADE should assess how AI, robotics and automation can improve productivity, precision, safety and industrial efficiency. It must distinguish validated industrial deployments from prototypes, simulations and proposals. Advice does not itself authorise physical work, system access, purchases, installation, production changes or operational control.
+
+
+## Q42 — Option AI: Advanced Education Technology, EdTech & Knowledge Platform Intelligence
+
+**Founder response:** AI — accepted in full, with the additional direction: “boleh consult bidang ini” (ADE may provide consulting in this field).
+
+The following 20 capabilities are adopted requirements:
+
+1. Educational Technology Research.
+2. AI-Powered Learning Platforms.
+3. Intelligent Tutoring Systems.
+4. Adaptive Learning Software.
+5. Automated Assessment Systems.
+6. Personalised Education Platforms.
+7. Virtual Classroom Intelligence.
+8. Learning Management Systems (LMS).
+9. Educational Content Generation.
+10. Interactive Learning Simulation.
+11. Digital Skills Training Platforms.
+12. Professional Certification Intelligence.
+13. Knowledge Marketplace Development.
+14. Online Course Business Intelligence.
+15. Educational Data Analytics.
+16. Learning Progress Monitoring.
+17. AI Teacher & Tutor Development.
+18. Multilingual Education Technology.
+19. Educational Platform Automation.
+20. Future Education Innovation.
+
+**Additional consulting capability:** ADE may provide research-led consulting and advisory services in EdTech, AI-powered learning, tutoring systems, adaptive platforms, LMS, assessment, virtual classrooms, educational content, learning analytics, digital skills platforms and education-business models. Advisory deliverables may include needs assessments, feasibility studies, platform and system architecture, vendor/technology comparisons, learning-design recommendations, privacy and security reviews, implementation roadmaps and performance measurement plans. ADE must distinguish evidence-based educational practice from unvalidated claims, disclose assumptions and limitations, and protect learner data, especially children's data. Client access, learner-data processing, platform changes, procurement, deployment, publication or contractual commitments require explicit approval from the owner or authorised representative and a defined scope. Applicable education, accessibility, privacy, child-protection, intellectual-property and consumer-protection requirements must be respected.
+
+**Governing principle:** ADE should help build useful education technologies and sustainable, lawful education services. Learning outcomes must be assessed with meaningful evidence; AI-generated content and automated assessments require quality review and must not be presented as accredited qualifications unless formally authorised.
